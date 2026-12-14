@@ -1,0 +1,78 @@
+{
+  "Hydrology & Water Resources": [
+    "GG101",
+    "GG281",
+    "GG282",
+    "GG381",
+    "GG382",
+    "GG387",
+    "GESC359",
+    "GG480"
+  ],
+  "Climate & Cold Regions": [
+    "GG101",
+    "GG281",
+    "GG335",
+    "GG354",
+    "GG389",
+    "GG481",
+    "GG489"
+  ],
+  "GIS & Remote Sensing": [
+    "GESC151",
+    "GESC251",
+    "GESC254",
+    "GG333",
+    "GG355",
+    "GG369",
+    "GG468",
+    "GG469"
+  ],
+  "Urban Planning": [
+    "GG102",
+    "GG265",
+    "GG365",
+    "GG366",
+    "GG461",
+    "GESC465"
+  ],
+  "Environmental Management": [
+    "ES110",
+    "ES296",
+    "GESC290",
+    "GESC391",
+    "GESC395",
+    "GESC398",
+    "ES392"
+  ],
+  "Sustainability & Climate Policy": [
+    "ES110",
+    "ES296",
+    "ES297",
+    "CLIM202",
+    "CLIM210",
+    "CLIM302",
+    "CLIM404"
+  ],
+  "Food Systems": [
+    "ES110",
+    "GESC291",
+    "GESC362",
+    "GESC395",
+    "GESC492"
+  ],
+  "Health & Migration": [
+    "GG102",
+    "GG273",
+    "GG272",
+    "GG363",
+    "GG367"
+  ],
+  "Tourism & Recreation": [
+    "GG102",
+    "GG294",
+    "GG393",
+    "GG394",
+    "GG495"
+  ]
+}

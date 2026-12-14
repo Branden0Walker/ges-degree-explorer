@@ -1,0 +1,100 @@
+[
+  {
+    "id": "es",
+    "name": "Honours BA Environmental Studies",
+    "calendarUrl": "https://academic-calendar.wlu.ca/program.php?cal=1&d=3242&p=7507&s=1170&y=93",
+    "coreExamples": [
+      "ES110",
+      "GG101",
+      "GG102",
+      "ES296",
+      "ES297",
+      "GESC251",
+      "GESC254",
+      "GESC258",
+      "GESC290",
+      "ES392",
+      "GG369",
+      "GESC399"
+    ],
+    "creditTarget": 20,
+    "coreExamplesNote": "Selected required courses only; not a complete requirement audit"
+  },
+  {
+    "id": "ba",
+    "name": "Honours BA Geography",
+    "calendarUrl": "https://academic-calendar.wlu.ca/program.php?cal=1&d=3243&p=7516&s=1170&y=93",
+    "coreExamples": [
+      "ES110",
+      "GG101",
+      "GG102",
+      "GESC251",
+      "GESC254",
+      "GESC258",
+      "GESC290",
+      "GG260",
+      "GG270",
+      "GG281",
+      "GG282",
+      "GESC399",
+      "GG369"
+    ],
+    "creditTarget": 20,
+    "coreExamplesNote": "Selected required courses only; not a complete requirement audit"
+  },
+  {
+    "id": "bsc",
+    "name": "Honours BSc Geography",
+    "calendarUrl": "https://academic-calendar.wlu.ca/program.php?cal=1&d=3243&p=7519&s=1170&y=93",
+    "coreExamples": [
+      "GG101",
+      "GG102",
+      "GL101",
+      "GL102",
+      "MA100",
+      "MA101",
+      "GESC251",
+      "GESC254",
+      "GESC258",
+      "GG281",
+      "GG282",
+      "GESC399",
+      "GG369"
+    ],
+    "creditTarget": 20,
+    "coreExamplesNote": "Selected required courses only; not a complete requirement audit"
+  },
+  {
+    "id": "geom",
+    "name": "Honours BSc Geography and Geomatics",
+    "calendarUrl": "https://academic-calendar.wlu.ca/program.php?cal=1&d=3243&p=7520&s=1170&y=93",
+    "coreExamples": [],
+    "creditTarget": 20,
+    "coreExamplesNote": "Selected required courses only; not a complete requirement audit"
+  },
+  {
+    "id": "sci",
+    "name": "Honours BSc Environmental Science",
+    "calendarUrl": "https://academic-calendar.wlu.ca/program.php?cal=1&d=3261&p=7606&s=1170&y=93",
+    "coreExamples": [
+      "BI111",
+      "CH110",
+      "CH111",
+      "ES110",
+      "GG101",
+      "GL101",
+      "GESC251",
+      "GESC254",
+      "GESC258",
+      "GG281",
+      "GG282",
+      "MA100",
+      "ENVX120",
+      "ENVX240",
+      "ENVX340",
+      "ENVX460"
+    ],
+    "creditTarget": 20,
+    "coreExamplesNote": "Selected required courses only; not a complete requirement audit"
+  }
+]
