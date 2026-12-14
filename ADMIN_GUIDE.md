@@ -73,3 +73,23 @@ This is a public, client-side static website. It does **not** save plans to a se
 - https://students.wlu.ca/programs/science/geography-and-environmental-studies/programs-and-courses/index.html#undergraduate
 
 **Status:** deployable advisory prototype, not a certified degree-audit or complete course database.
+
+## Version 2 additions
+
+### Suggested four-year plans
+Students choose a degree and interest pathway, then click **Generate four-year example**. The generator places selected named required courses and recommended pathway courses into eight semester boxes, respecting the verified prerequisite rules in the local dataset where possible. Remaining capacity is displayed as **unassigned elective spaces**, not invented courses. It does not know live term schedules, course exclusions, or all prerequisites, so every suggested semester must be checked by an academic advisor.
+
+### Requirements overview
+`data/programs.json` now includes `requiredCourses` and `requirementGroups`. The student interface shows required-course coverage and **potential** matches for restricted-elective groups. These groups may overlap and are not automatically allocated. Do not present the counts as an official degree audit. Full program requirements, category exclusivity, upper-year thresholds, GPA and minor/option rules require a formal rules engine and independent review.
+
+### Course descriptions
+`data/courses.json` contains short summaries for a small set of individually checked course entries. These are paraphrases, not reproduced calendar text. All other course descriptions remain pending and should be reviewed and summarized by staff. The course inspector always links to the official calendar page when its URL is verified.
+
+### Browser-based staff editor
+Open `admin.html` from the deployed website. Select a course, edit fields, click **Apply changes locally**, then **Download courses.json**. Upload the downloaded file to `data/courses.json` on GitHub through a pull request. The editor **does not write to GitHub**, does not provide authentication, and cannot safely edit complex prerequisite expressions. All changes require academic approval before publication. For non-course datasets use a JSON-aware editor or a GitHub web edit.
+
+### Critical review items
+- The five program summaries are a starting transcription of the 2026/27 calendar, not complete executable degree rules. In particular, group credits, electives outside the major, level limits, and overlapping requirements require manual validation.
+- The BSc Environmental Science supporting BI/CH/ENVX course titles and direct links remain incomplete; do not use its generated pathway for advising without completing those records.
+- Historical syllabus PDFs and actual term offerings remain unpopulated.
+- For new academic years, create a new version of the datasets and program requirements rather than silently overwriting an earlier cohort's calendar.

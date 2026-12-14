@@ -6,10 +6,13 @@
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79124",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
-    "exclusions": [],
+    "exclusions": [
+      "GG100"
+    ],
     "syllabi": [],
-    "description": "",
-    "tags": []
+    "description": "Introduction to weather and climate, hydrology, geomorphology and biogeography, with laboratory exercises and human–environment case studies.",
+    "tags": [],
+    "descriptionStatus": "calendar-summarized"
   },
   {
     "code": "GG102",
@@ -21,7 +24,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG260",
@@ -33,7 +37,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG265",
@@ -45,7 +50,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG270",
@@ -57,7 +63,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG272",
@@ -69,7 +76,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG273",
@@ -81,7 +89,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG281",
@@ -93,7 +102,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG282",
@@ -105,7 +115,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG294",
@@ -117,7 +128,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG333",
@@ -132,8 +144,9 @@
     },
     "exclusions": [],
     "syllabi": [],
-    "description": "",
-    "tags": []
+    "description": "Measurement of angles, levelling, traverses, total stations, coordinate geometry, topographic surveying, RTK GPS and UAV-based surveying; includes outdoor fieldwork.",
+    "tags": [],
+    "descriptionStatus": "calendar-summarized"
   },
   {
     "code": "GG335",
@@ -145,7 +158,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG336",
@@ -157,7 +171,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG354",
@@ -169,7 +184,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG355",
@@ -181,7 +197,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG361",
@@ -193,7 +210,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG363",
@@ -205,7 +223,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG365",
@@ -217,7 +236,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG366",
@@ -229,7 +249,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG367",
@@ -241,7 +262,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG369",
@@ -257,8 +279,9 @@
     },
     "exclusions": [],
     "syllabi": [],
-    "description": "",
-    "tags": []
+    "description": "GIS concepts and techniques applied to geographic and environmental problems, including hands-on GIS software analysis.",
+    "tags": [],
+    "descriptionStatus": "calendar-summarized"
   },
   {
     "code": "GG381",
@@ -273,8 +296,9 @@
     },
     "exclusions": [],
     "syllabi": [],
-    "description": "",
-    "tags": []
+    "description": "Hydrological cycle, surface and groundwater hydrology, measurement techniques and Canadian applications.",
+    "tags": [],
+    "descriptionStatus": "calendar-summarized"
   },
   {
     "code": "GG382",
@@ -286,7 +310,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG384",
@@ -298,7 +323,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG385",
@@ -310,7 +336,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG387",
@@ -322,7 +349,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG389",
@@ -334,7 +362,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG393",
@@ -346,7 +375,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG394",
@@ -358,7 +388,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG396",
@@ -370,7 +401,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG452",
@@ -382,7 +414,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG461",
@@ -394,7 +427,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG468",
@@ -406,7 +440,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG469",
@@ -418,7 +453,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG480",
@@ -430,7 +466,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG481",
@@ -442,7 +479,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG489",
@@ -454,7 +492,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GG495",
@@ -466,7 +505,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GESC151",
@@ -478,7 +518,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GESC251",
@@ -490,7 +531,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GESC254",
@@ -505,8 +547,9 @@
       "GG254"
     ],
     "syllabi": [],
-    "description": "",
-    "tags": []
+    "description": "Computer-based manipulation, analysis and presentation of geographic information, introductory descriptive statistics and exploratory data analysis.",
+    "tags": [],
+    "descriptionStatus": "calendar-summarized"
   },
   {
     "code": "GESC258",
@@ -518,7 +561,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GESC290",
@@ -530,7 +574,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GESC291",
@@ -542,7 +587,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GESC359",
@@ -554,7 +600,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GESC362",
@@ -566,7 +613,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GESC391",
@@ -578,7 +626,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GESC395",
@@ -590,7 +639,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GESC398",
@@ -602,7 +652,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GESC399",
@@ -614,7 +665,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GESC449",
@@ -626,7 +678,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GESC450",
@@ -638,7 +691,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GESC465",
@@ -650,7 +704,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GESC492",
@@ -662,7 +717,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GESC494",
@@ -674,7 +730,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "CLIM202",
@@ -686,7 +743,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "CLIM210",
@@ -698,7 +756,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "CLIM302",
@@ -710,7 +769,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "CLIM404",
@@ -722,48 +782,34 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "ES296",
     "title": "Introduction to Sustainability",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79094&cal=1&d=3242&s=1170&y=93",
-    "prerequisiteStatus": "verified",
-    "prerequisites": {
-      "any": [
-        {
-          "all": [
-            "ES110"
-          ]
-        },
-        {
-          "all": [
-            "ES101"
-          ],
-          "any": [
-            "ES102",
-            "UU101"
-          ]
-        }
-      ]
-    },
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": []
-  },
-  {
-    "code": "ES110",
-    "title": "Environment, Sustainability and Society",
-    "credits": 0.5,
-    "calendarUrl": "",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "ES110",
+    "title": "Environment, Sustainability and Society",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79112&cal=1&d=3242&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "ES297",
@@ -775,7 +821,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "ES392",
@@ -787,7 +834,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "ES393",
@@ -799,7 +847,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "ES371",
@@ -811,19 +860,21 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GL101",
     "title": "The Anatomy of Earth",
     "credits": 0.5,
-    "calendarUrl": "",
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79204&cal=1&d=3244&s=1170&y=93",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "GL102",
@@ -835,31 +886,34 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "MA100",
     "title": "Introductory Calculus for the Natural Sciences",
     "credits": 0.5,
-    "calendarUrl": "",
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79592&cal=1&d=3251&s=1170&y=93",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "MA101",
     "title": "Calculus I for the Natural Sciences",
     "credits": 0.5,
-    "calendarUrl": "",
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79593&cal=1&d=3251&s=1170&y=93",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "BI111",
@@ -871,7 +925,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "CH110",
@@ -883,7 +938,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "CH111",
@@ -895,7 +951,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "ENVX120",
@@ -907,7 +964,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "ENVX240",
@@ -919,7 +977,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "ENVX340",
@@ -931,7 +990,8 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
   },
   {
     "code": "ENVX460",
@@ -943,6 +1003,241 @@
     "exclusions": [],
     "syllabi": [],
     "description": "",
-    "tags": []
+    "tags": [],
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "GG351",
+    "title": "Thematic Cartography and Geovisualization",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79147",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "GG368",
+    "title": "Computer Applications in Geography",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79156",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "GESC360",
+    "title": "Research Methods and Thesis Preparation",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79150",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "GESC493",
+    "title": "Problems in Land Resources Management",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79188",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "GESC466",
+    "title": "Capstone Nature Conservation",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=81985",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "GESC498",
+    "title": "Development of Environmental Thought",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=81975",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "GG261",
+    "title": "Powering Earth",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79135",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "GG250",
+    "title": "Canada",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79128",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "CP102",
+    "title": "Information Processing with Microcomputer Systems",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79427&cal=1&d=3249&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "CP104",
+    "title": "Introduction to Programming",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79428&cal=1&d=3249&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "DATA100",
+    "title": "Introduction to Data Analytics",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79656&cal=1&d=3262&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "BI206",
+    "title": "BI206 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "BI256",
+    "title": "BI256 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "BI266",
+    "title": "BI266 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "BI276",
+    "title": "BI276 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "CH233",
+    "title": "CH233 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "CH234",
+    "title": "CH234 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending"
+  },
+  {
+    "code": "CH261",
+    "title": "CH261 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending"
   }
 ]

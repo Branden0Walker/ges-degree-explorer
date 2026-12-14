@@ -18,7 +18,59 @@
       "GESC399"
     ],
     "creditTarget": 20,
-    "coreExamplesNote": "Selected required courses only; not a complete requirement audit"
+    "coreExamplesNote": "Selected required courses only; not a complete requirement audit",
+    "requiredCourses": [
+      "ES110",
+      "GG101",
+      "GG102",
+      "ES296",
+      "ES297",
+      "GESC251",
+      "GESC254",
+      "GESC258",
+      "GESC290",
+      "ES392",
+      "GG369",
+      "GESC399"
+    ],
+    "requirementsStatus": "calendar-based summary; manual review still required",
+    "seniorMinimum": 14,
+    "juniorMaximum": 6,
+    "requirementGroups": [
+      {
+        "id": "ges-electives",
+        "name": "Additional ES/GG/GESC electives",
+        "credits": 4,
+        "eligiblePrefixes": [
+          "ES",
+          "GG",
+          "GESC"
+        ],
+        "note": "Calendar states 4.0 to 7.0 credits, with at least 1.0 at 300/400 level."
+      },
+      {
+        "id": "non-ges",
+        "name": "Courses outside ES/GESC (minimum)",
+        "credits": 6,
+        "excludedPrefixes": [
+          "ES",
+          "GESC"
+        ],
+        "note": "Calendar language is outside ES or GESC; check GG treatment with advising."
+      },
+      {
+        "id": "capstone",
+        "name": "400-level ES/GG/GESC or GESC450",
+        "credits": 1,
+        "eligiblePrefixes": [
+          "ES",
+          "GG",
+          "GESC"
+        ],
+        "minLevel": 400,
+        "note": "Either GESC450 or 1.0 credits at 400 level; choice rules require advisor review."
+      }
+    ]
   },
   {
     "id": "ba",
@@ -40,7 +92,48 @@
       "GG369"
     ],
     "creditTarget": 20,
-    "coreExamplesNote": "Selected required courses only; not a complete requirement audit"
+    "coreExamplesNote": "Selected required courses only; not a complete requirement audit",
+    "requiredCourses": [
+      "ES110",
+      "GG101",
+      "GG102",
+      "GESC251",
+      "GESC254",
+      "GESC258",
+      "GESC290",
+      "GG260",
+      "GG270",
+      "GG281",
+      "GG282",
+      "GESC399",
+      "GG369"
+    ],
+    "requirementsStatus": "calendar-based summary; manual review still required",
+    "seniorMinimum": 14,
+    "juniorMaximum": 6,
+    "requirementGroups": [
+      {
+        "id": "ges-electives",
+        "name": "Additional GESC/GG electives",
+        "credits": 3.5,
+        "eligiblePrefixes": [
+          "GG",
+          "GESC"
+        ],
+        "note": "Calendar range 3.5–5.5, at least 1.0 at 300/400 level."
+      },
+      {
+        "id": "capstone",
+        "name": "400-level ES/GG/GESC or GESC450",
+        "credits": 1,
+        "eligiblePrefixes": [
+          "ES",
+          "GG",
+          "GESC"
+        ],
+        "minLevel": 400
+      }
+    ]
   },
   {
     "id": "bsc",
@@ -62,15 +155,188 @@
       "GG369"
     ],
     "creditTarget": 20,
-    "coreExamplesNote": "Selected required courses only; not a complete requirement audit"
+    "coreExamplesNote": "Selected required courses only; not a complete requirement audit",
+    "requiredCourses": [
+      "GG101",
+      "GG102",
+      "GL101",
+      "GL102",
+      "MA100",
+      "MA101",
+      "GESC251",
+      "GESC254",
+      "GESC258",
+      "GG281",
+      "GG282",
+      "GESC399",
+      "GG369"
+    ],
+    "requirementsStatus": "calendar-based summary; manual review still required",
+    "seniorMinimum": 14,
+    "juniorMaximum": 6,
+    "requirementGroups": [
+      {
+        "id": "methods",
+        "name": "Approved methods electives",
+        "credits": 1.5,
+        "eligibleCodes": [
+          "GG333",
+          "GG351",
+          "GG355",
+          "GESC360",
+          "GG361",
+          "GG368",
+          "GG380"
+        ]
+      },
+      {
+        "id": "physical",
+        "name": "Physical processes electives",
+        "credits": 2,
+        "eligibleCodes": [
+          "GG335",
+          "GG336",
+          "GG381",
+          "GG382",
+          "GG384",
+          "GG385",
+          "GG387",
+          "GG389",
+          "GESC395",
+          "GG396",
+          "GG480",
+          "GG481",
+          "GG486",
+          "GG489"
+        ]
+      },
+      {
+        "id": "additional",
+        "name": "Additional GG/GESC electives",
+        "credits": 2,
+        "eligiblePrefixes": [
+          "GG",
+          "GESC"
+        ]
+      },
+      {
+        "id": "capstone",
+        "name": "Senior GG/GESC or GESC450",
+        "credits": 1,
+        "eligiblePrefixes": [
+          "GG",
+          "GESC"
+        ],
+        "minLevel": 300,
+        "note": "Actual rule specifies senior GG/GESC or GESC450; check exact level and overlap."
+      }
+    ]
   },
   {
     "id": "geom",
     "name": "Honours BSc Geography and Geomatics",
     "calendarUrl": "https://academic-calendar.wlu.ca/program.php?cal=1&d=3243&p=7520&s=1170&y=93",
-    "coreExamples": [],
+    "coreExamples": [
+      "GG101",
+      "GG102",
+      "GL101",
+      "CP102",
+      "CP104",
+      "MA100",
+      "MA101",
+      "DATA100",
+      "GESC251",
+      "GESC254",
+      "GESC258",
+      "GG281",
+      "GG282",
+      "GESC399",
+      "GG369"
+    ],
     "creditTarget": 20,
-    "coreExamplesNote": "Selected required courses only; not a complete requirement audit"
+    "coreExamplesNote": "Selected required courses only; not a complete requirement audit",
+    "requiredCourses": [
+      "GG101",
+      "GG102",
+      "GL101",
+      "CP102",
+      "CP104",
+      "MA100",
+      "MA101",
+      "DATA100",
+      "GESC251",
+      "GESC254",
+      "GESC258",
+      "GG281",
+      "GG282",
+      "GESC399",
+      "GG369"
+    ],
+    "requirementsStatus": "calendar-based summary; manual review still required",
+    "seniorMinimum": 14,
+    "juniorMaximum": 6,
+    "requirementGroups": [
+      {
+        "id": "methods",
+        "name": "Approved methods electives",
+        "credits": 2,
+        "eligibleCodes": [
+          "GG333",
+          "GG351",
+          "GG355",
+          "GESC360",
+          "GG361",
+          "GG368",
+          "GG380",
+          "GG461",
+          "GG468",
+          "GG469",
+          "GESC493",
+          "GG495"
+        ]
+      },
+      {
+        "id": "physical",
+        "name": "Physical processes electives",
+        "credits": 2,
+        "eligibleCodes": [
+          "GG335",
+          "GG336",
+          "GG381",
+          "GG382",
+          "GG384",
+          "GG385",
+          "GG387",
+          "GG389",
+          "GESC395",
+          "GG396",
+          "GG480",
+          "GG481",
+          "GG486",
+          "GG489"
+        ]
+      },
+      {
+        "id": "additional",
+        "name": "Additional GG/GESC electives",
+        "credits": 1.5,
+        "eligiblePrefixes": [
+          "GG",
+          "GESC"
+        ]
+      },
+      {
+        "id": "capstone",
+        "name": "Senior GG/GESC or GESC450",
+        "credits": 1,
+        "eligiblePrefixes": [
+          "GG",
+          "GESC"
+        ],
+        "minLevel": 300,
+        "note": "Actual rule specifies senior GG/GESC or GESC450; check exact level and overlap."
+      }
+    ]
   },
   {
     "id": "sci",
@@ -78,8 +344,15 @@
     "calendarUrl": "https://academic-calendar.wlu.ca/program.php?cal=1&d=3261&p=7606&s=1170&y=93",
     "coreExamples": [
       "BI111",
+      "BI206",
+      "BI256",
+      "BI266",
+      "BI276",
       "CH110",
       "CH111",
+      "CH233",
+      "CH234",
+      "CH261",
       "ES110",
       "GG101",
       "GL101",
@@ -95,6 +368,123 @@
       "ENVX460"
     ],
     "creditTarget": 20,
-    "coreExamplesNote": "Selected required courses only; not a complete requirement audit"
+    "coreExamplesNote": "Selected required courses only; not a complete requirement audit",
+    "requiredCourses": [
+      "BI111",
+      "BI206",
+      "BI256",
+      "BI266",
+      "BI276",
+      "CH110",
+      "CH111",
+      "CH233",
+      "CH234",
+      "CH261",
+      "ES110",
+      "GG101",
+      "GL101",
+      "GESC251",
+      "GESC254",
+      "GESC258",
+      "GG281",
+      "GG282",
+      "MA100",
+      "ENVX120",
+      "ENVX240",
+      "ENVX340",
+      "ENVX460"
+    ],
+    "requirementsStatus": "calendar-based summary; manual review still required",
+    "seniorMinimum": 14,
+    "juniorMaximum": 6,
+    "requirementGroups": [
+      {
+        "id": "lab",
+        "name": "Group 1: Lab and field methods",
+        "credits": 0.5,
+        "eligibleCodes": [
+          "GESC399",
+          "GG333"
+        ]
+      },
+      {
+        "id": "quant",
+        "name": "Group 2: Quantitative methods",
+        "credits": 0.5,
+        "eligibleCodes": [
+          "GG351",
+          "GG355",
+          "GG361",
+          "GG368",
+          "GG389",
+          "GG468",
+          "GG469"
+        ]
+      },
+      {
+        "id": "policy",
+        "name": "Group 3: Policy",
+        "credits": 0.5,
+        "eligibleCodes": [
+          "CLIM302",
+          "CLIM404",
+          "ES392",
+          "GESC359",
+          "GESC391",
+          "GESC395",
+          "GESC398"
+        ]
+      },
+      {
+        "id": "ecology",
+        "name": "Group 4: Natural environments",
+        "credits": 0.5,
+        "eligibleCodes": [
+          "GG385",
+          "GG387"
+        ]
+      },
+      {
+        "id": "physio",
+        "name": "Group 5: Environmental physiology",
+        "credits": 0.5,
+        "eligibleCodes": []
+      },
+      {
+        "id": "process",
+        "name": "Group 6: Geographical processes",
+        "credits": 0.5,
+        "eligibleCodes": [
+          "GG335",
+          "GG336",
+          "GG381",
+          "GG382",
+          "GG384",
+          "GG389",
+          "GG481"
+        ]
+      },
+      {
+        "id": "senior-other",
+        "name": "Additional senior program electives",
+        "credits": 2,
+        "eligiblePrefixes": [
+          "BI",
+          "CH",
+          "GG",
+          "GESC",
+          "ES",
+          "CLIM",
+          "WASC"
+        ],
+        "note": "Official program has additional group-distribution constraints; consult calendar."
+      },
+      {
+        "id": "degree-electives",
+        "name": "Degree electives",
+        "credits": 3,
+        "note": "At least 1.0 senior and 0.5 outside Faculty of Science."
+      }
+    ]
   }
 ]
