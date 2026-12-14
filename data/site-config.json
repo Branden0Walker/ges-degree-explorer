@@ -1,0 +1,14 @@
+{
+  "siteTitle": "Geography & Environmental Studies",
+  "subtitle": "Explore your interests. Build your four-year plan.",
+  "theme": {
+    "primary": "#55008C",
+    "secondary": "#3B6B59",
+    "accent": "#E4B645",
+    "background": "#F6F4F9",
+    "card": "#FFFFFF",
+    "text": "#24313C",
+    "muted": "#52606D",
+    "border": "#D8D2DF"
+  }
+}

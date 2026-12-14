@@ -1,0 +1,12 @@
+/* Loaded after styles.css. Colours are driven by data/site-config.json. */
+:root{--ges-primary:#55008C;--ges-secondary:#3B6B59;--ges-accent:#E4B645;--ges-bg:#F6F4F9;--ges-card:#FFFFFF;--ges-text:#24313C;--ges-muted:#52606D;--ges-border:#D8D2DF}
+body{background:var(--ges-bg);color:var(--ges-text)}
+header{background:var(--ges-primary);color:#fff}
+.card{background:var(--ges-card);border-color:var(--ges-border)}
+button:not(.secondary){background:var(--ges-primary);border-color:var(--ges-primary);color:#fff}
+button.secondary{background:var(--ges-card);border-color:var(--ges-primary);color:var(--ges-primary)}
+a,.code{color:var(--ges-primary)}
+.hint,footer{color:var(--ges-muted)}
+select,input,textarea{border-color:var(--ges-border)}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--ges-accent);outline-offset:2px}
+.notice{border-left-color:var(--ges-accent)}
