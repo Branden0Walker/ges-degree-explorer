@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GES Areas of Interest Editor</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="theme.css">
+  <style>
+    .pathway-admin-main{max-width:1050px;margin:24px auto;padding:0 16px}
+    .pathway-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .pathway-admin-main label{display:block;font-weight:600;margin:10px 0}
+    .pathway-admin-main input[type=text],.pathway-admin-main select{display:block;width:100%;padding:9px;border:1px solid #a9a0b3;border-radius:6px;margin-top:5px;background:#fff;color:#25313d}
+    .pathway-checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+    .pathway-checks label{display:flex;align-items:center;gap:8px;border:1px solid #d7d1de;border-radius:7px;padding:10px;margin:0;font-weight:400}
+    .pathway-checks input{width:auto;margin:0;accent-color:#55008c}
+    .pathway-row{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:12px 0}
+    .pathway-notice{background:#fff1d5;border-left:4px solid #e4b645;padding:13px;border-radius:6px}
+    .pathway-list{list-style:none;padding:0}.pathway-list li{border-bottom:1px solid #ddd;padding:9px 0;display:flex;justify-content:space-between;gap:12px;align-items:center}
+    .pathway-admin-main button{cursor:pointer}.pathway-admin-main button:focus-visible,.pathway-admin-main a:focus-visible{outline:3px solid #e4b645;outline-offset:2px}
+    .pathway-admin-main .hint{font-size:.85rem;line-height:1.5}
+    @media(max-width:650px){.pathway-grid,.pathway-checks{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><p class="eyebrow">GES · LOCAL ADMINISTRATION UTILITY</p><h1>Areas of Interest Editor</h1><p class="subtitle">Assign courses to pathways and manage academic themes.</p></div></header>
+<main class="pathway-admin-main">
+  <div class="pathway-notice"><strong>Changes are local until published.</strong> This page edits a copy of <code>data/pathways.json</code> in your browser. Download the result and commit it through GitHub review. It does not alter course requirements, prerequisites, or student records.</div>
+  <section class="card">
+    <h2>1. Assign themes to a course</h2>
+    <div class="pathway-grid">
+      <label>Course <select id="courseSelect"></select></label>
+      <label>Find a course <input type="text" id="courseSearch" placeholder="e.g. GG333"></label>
+    </div>
+    <p id="courseInfo" class="hint"></p>
+    <p>Select all relevant Areas of Interest:</p>
+    <div id="themeChecks" class="pathway-checks"></div>
+    <div class="pathway-row"><button id="applyCourse" type="button">Apply course assignments</button></div>
+    <p id="courseMessage" role="status" aria-live="polite"></p>
+  </section>
+  <section class="card">
+    <h2>2. Manage Areas of Interest</h2>
+    <div class="pathway-grid">
+      <label>Existing theme <select id="themeSelect"></select></label>
+      <label>Create a new theme <input type="text" id="newTheme" maxlength="100" placeholder="e.g. Cold Regions & Northern Environments"></label>
+    </div>
+    <div class="pathway-row"><button id="createTheme" type="button">Create theme</button></div>
+    <label>Rename selected theme <input type="text" id="renameTheme" maxlength="100"></label>
+    <div class="pathway-row"><button id="renameButton" type="button">Rename theme</button><button id="deleteButton" class="secondary" type="button">Delete selected theme</button></div>
+    <p class="hint">Renaming a theme changes its name in the student dropdown. Deleting a theme removes the entire course list for that theme. Neither action changes individual course records.</p>
+    <h3>Courses assigned to selected theme</h3>
+    <ul id="themeCourses" class="pathway-list"></ul>
+    <p id="themeMessage" role="status" aria-live="polite"></p>
+  </section>
+  <section class="card">
+    <h2>3. Publish reviewed assignments</h2>
+    <p id="summary" class="hint"></p>
+    <div class="pathway-row"><button id="download" type="button">Download pathways.json</button><button id="reset" class="secondary" type="button">Discard local changes</button></div>
+    <p id="downloadMessage" role="status" aria-live="polite"></p>
+    <ol><li>Review course assignments and theme names.</li><li>Click <strong>Download pathways.json</strong>.</li><li>Replace <code>data/pathways.json</code> in your GitHub repository with the downloaded file.</li><li>Commit after departmental review. Verify the Areas of Interest dropdown on the student explorer.</li></ol>
+    <p><a href="admin.html">Return to course administration</a> · <a href="index.html">Student explorer</a></p>
+  </section>
+</main>
+<script src="theme.js" defer></script>
+<script src="pathway-admin.js" defer></script>
+</body>
+</html>
