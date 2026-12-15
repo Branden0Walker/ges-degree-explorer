@@ -1178,16 +1178,22 @@
     },
     "exclusions": [],
     "syllabi": [],
-    "description": "test",
+    "description": "",
     "tags": [],
     "descriptionStatus": "department-authored",
     "contactHours": {
-      "lecture": 40,
-      "lab": 40,
+      "lecture": 2,
+      "lab": 2,
       "tutorial": null,
-      "source": "2099 Calendar",
-      "verified": true
-    }
+      "source": "2026/27 academic calendar",
+      "verified": false
+    },
+    "legacySummary": "test",
+    "officialDescription": "This course examines the characteristics of landforms and soils and the processes that are responsible for their development. Emphasis is placed on examples from Canada. (Physical Geography).",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79142",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "One of: GG101 , GL102 .",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "GG294",
