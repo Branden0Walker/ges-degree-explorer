@@ -1,51 +1,106 @@
-/* Loaded after styles.css. Colours are driven by data/site-config.json. */
-:root{--ges-primary:#55008C;--ges-secondary:#3B6B59;--ges-accent:#E4B645;--ges-bg:#F6F4F9;--ges-card:#FFFFFF;--ges-text:#24313C;--ges-muted:#52606D;--ges-border:#D8D2DF}
-body {
-    background-image: url("contour-background.png");
-    background-repeat: repeat;
-    background-position: center top;
-    background-size: 500px auto;
-    background-attachment: fixed;
+/* ==========================================
+   LAURIER GEOGRAPHY & ENVIRONMENTAL STUDIES
+   WEBSITE THEME
+   ========================================== */
+
+/* Colour palette */
+:root {
+    --ges-primary: #55008C;
+    --ges-secondary: #3B6B59;
+    --ges-accent: #E4B645;
+    --ges-bg: #F6F4F9;
+    --ges-card: #FFFFFF;
+    --ges-text: #24313C;
+    --ges-muted: #52606D;
+    --ges-border: #D8D2DF;
 }
-/* Slightly translucent content panels */
-.card {
-    background: rgba(255, 255, 255, 0.94);
-    backdrop-filter: blur(3px);
-}
-/* Keep the main header Laurier purple */
-header {
-    background: var(--ges-primary, #55008C);
-    color: white;
-}
-button:not(.secondary){background:var(--ges-primary);border-color:var(--ges-primary);color:#fff}
-button.secondary{background:var(--ges-card);border-color:var(--ges-primary);color:var(--ges-primary)}
-a,.code{color:var(--ges-primary)}
-.hint,footer{color:var(--ges-muted)}
-select,input,textarea{border-color:var(--ges-border)}
-button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--ges-accent);outline-offset:2px}
-.notice{border-left-color:var(--ges-accent)}
-/* ===================================
+
+/* ==========================================
    TOPOGRAPHIC BACKGROUND
-   =================================== */
+   ========================================== */
 
 body {
+    background-color: var(--ges-bg);
     background-image: url("contour-background.png");
     background-repeat: repeat;
     background-position: center top;
     background-size: 500px auto;
     background-attachment: fixed;
+    color: var(--ges-text);
 }
 
-/* Slightly translucent content panels */
+/* ==========================================
+   CONTENT CARDS
+   ========================================== */
 
 .card {
     background: rgba(255, 255, 255, 0.94);
     backdrop-filter: blur(3px);
+    border-color: var(--ges-border);
 }
 
-/* Keep the main header Laurier purple */
+/* ==========================================
+   HEADER
+   ========================================== */
 
 header {
-    background: var(--ges-primary, #55008C);
+    background: var(--ges-primary);
     color: white;
+}
+
+/* ==========================================
+   BUTTONS
+   ========================================== */
+
+button:not(.secondary) {
+    background: var(--ges-primary);
+    border-color: var(--ges-primary);
+    color: white;
+}
+
+button.secondary {
+    background: var(--ges-card);
+    border-color: var(--ges-primary);
+    color: var(--ges-primary);
+}
+
+/* ==========================================
+   LINKS AND TEXT
+   ========================================== */
+
+a, .code {
+    color: var(--ges-primary);
+}
+
+.hint, footer {
+    color: var(--ges-muted);
+}
+
+/* ==========================================
+   FORM ELEMENTS
+   ========================================== */
+
+select, input, textarea {
+    border-color: var(--ges-border);
+}
+
+/* ==========================================
+   ACCESSIBILITY
+   ========================================== */
+
+button:focus-visible,
+a:focus-visible,
+select:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--ges-accent);
+    outline-offset: 2px;
+}
+
+/* ==========================================
+   NOTICES
+   ========================================== */
+
+.notice {
+    border-left-color: var(--ges-accent);
 }
