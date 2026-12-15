@@ -10,5 +10,14 @@
     "text": "#24313C",
     "muted": "#52606D",
     "border": "#D8D2DF"
+  },
+  "backgroundImage": {
+    "enabled": true,
+    "file": "contour-background.png",
+    "size": "500px auto",
+    "position": "center top",
+    "repeat": "repeat",
+    "attachment": "fixed",
+    "cardOpacity": 0.94
   }
 }

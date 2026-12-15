@@ -1,68 +1,51 @@
-# Laurier purple theme and appearance editor
+# Background-image theme editor: installation
 
-This is a **small additive update** for your existing GES Explorer v2 GitHub Pages repository. It does not replace the course planner, academic data, or JavaScript.
+This is a targeted replacement for the existing theme system, not the course planner. It retains Laurier purple `#55008C` and adds background-image controls to `data/site-config.json`.
 
-## 1. Add five files
-Upload to the repository root:
+## Upload to GitHub
+Replace these existing files in your repository root:
 - `theme.css`
 - `theme.js`
 - `theme-editor.html`
 - `theme-editor.js`
 
-Upload `data/site-config.json` inside the existing `data/` folder.
+Replace `data/site-config.json` with the included example **only if you have not made other theme edits**. Otherwise copy the `backgroundImage` object from the included file into your existing config and preserve your colours/title.
 
-## 2. Update `index.html`
-In the `<head>`, directly after `<link rel="stylesheet" href="styles.css">`, add:
+Upload `contour-background.png` to the repository root, alongside `index.html`. This is a renamed copy of your supplied contour image.
 
-```html
-<link rel="stylesheet" href="theme.css">
+Your `index.html`, `admin.html`, and `theme-editor.html` should load `styles.css` followed by `theme.css`. The student and admin pages should also load `theme.js` (after other scripts is fine). If the old contour `body` CSS is still in a different stylesheet, remove that old duplicate rule to avoid conflicts.
+
+## Edit in the browser
+Open `https://branden0walker.github.io/ges-degree-explorer/theme-editor.html` after deployment.
+- Enable or disable the background image.
+- Change the image filename, size, repeat, position and scrolling.
+- Change content-card opacity from 75% to 100%.
+- Preview changes live and click **Download site-config.json**.
+- Upload the downloaded JSON to `data/site-config.json` through GitHub and commit.
+
+The editor cannot upload a new image or directly commit changes. To use a different image, first upload it to the repository root with a simple filename such as `contour-background.png` or `watershed.jpg`, then select that filename in the editor.
+
+## Data schema
+```
+"backgroundImage": {
+  "enabled": true,
+  "file": "contour-background.png",
+  "size": "500px auto",
+  "position": "center top",
+  "repeat": "repeat",
+  "attachment": "fixed",
+  "cardOpacity": 0.94
+}
 ```
 
-Before the closing `</body>`, add:
+The `background` theme colour remains a fallback behind the image. The header remains purple. On small screens, the image scrolls with the page for better browser compatibility.
 
-```html
-<script src="theme.js" defer></script>
-```
+## Test
+1. The student page shows contour lines behind translucent cards.
+2. `admin.html` and `theme-editor.html` use the same background when their `theme.css` and `theme.js` references are present.
+3. Disable the image in the editor and verify the fallback colour appears.
+4. Change card opacity and verify readability.
+5. Download the JSON and verify the new `backgroundImage` object is present.
+6. Commit it to GitHub and hard-refresh the public site.
 
-Keep the existing `app.js` script tag intact. The theme script does not replace it.
-
-## 3. Update `admin.html` (optional but recommended)
-After its `styles.css` link add:
-
-```html
-<link rel="stylesheet" href="theme.css">
-```
-
-Before `</body>` add:
-
-```html
-<script src="theme.js" defer></script>
-```
-
-Add a link anywhere in the administrator instructions:
-
-```html
-<p><a href="theme-editor.html">Edit website appearance</a></p>
-```
-
-## 4. Preview
-After GitHub Pages redeploys, open `/theme-editor.html` at the end of your site's URL. Choose colours, title and subtitle. The initial primary colour is **#55008C**. The editor previews changes immediately, but **does not publish them**.
-
-## 5. Publish changes
-Click **Download site-config.json**. In GitHub, open `data/site-config.json`, click Edit, paste the downloaded file's contents, and commit through your usual review process. The student page reads this configuration on each page load.
-
-## Files and roles
-- `data/site-config.json`: only file staff normally need to change for colours and site title.
-- `theme.css`: CSS mappings to the configuration variables.
-- `theme.js`: reads the JSON and applies the colours to the published website.
-- `theme-editor.html` and `theme-editor.js`: public, local-only visual editor; cannot commit to GitHub.
-
-## Quality checks
-1. On the student site, the header and primary buttons should use purple `#55008C`.
-2. The course selector, semester planner and export should work exactly as before.
-3. The theme editor should display eight colour inputs and editable title/subtitle.
-4. Download a config, upload it to GitHub, and verify that the student site reflects the new palette after redeployment.
-5. Test both mobile and desktop, including keyboard focus outlines and colour contrast.
-6. If the theme doesn't update, hard refresh and check that `data/site-config.json` is valid JSON and `theme.js` loads.
-
-**Note:** Do not put credentials, student data, private URLs, or unpublished syllabus materials in the public configuration. The editor is intentionally not an authenticated CMS.
+**Note:** This is a local-only public editor, not an authenticated CMS. No student data or passwords should be included in the configuration.

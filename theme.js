@@ -1,13 +1,21 @@
-/* Public theme loader. No credentials, storage, or network beyond same-origin site-config.json. */
 (()=>{'use strict';
-const properties={primary:'--ges-primary',secondary:'--ges-secondary',accent:'--ges-accent',background:'--ges-bg',card:'--ges-card',text:'--ges-text',muted:'--ges-muted',border:'--ges-border'};
+const colors={primary:'--ges-primary',secondary:'--ges-secondary',accent:'--ges-accent',background:'--ges-bg',card:'--ges-card',text:'--ges-text',muted:'--ges-muted',border:'--ges-border'};
 const defaults={primary:'#55008C',secondary:'#3B6B59',accent:'#E4B645',background:'#F6F4F9',card:'#FFFFFF',text:'#24313C',muted:'#52606D',border:'#D8D2DF'};
-const valid=v=>typeof v==='string'&&/^#[0-9a-fA-F]{6}$/.test(v);
-function apply(config){const t=config?.theme||{};for(const [key,cssVar] of Object.entries(properties)){const v=valid(t[key])?t[key]:defaults[key];document.documentElement.style.setProperty(cssVar,v)}
-const title=document.querySelector('header h1');const subtitle=document.querySelector('header .subtitle');
-if(title&&typeof config.siteTitle==='string'&&config.siteTitle.trim())title.textContent=config.siteTitle.slice(0,120);
-if(subtitle&&typeof config.subtitle==='string')subtitle.textContent=config.subtitle.slice(0,240);
+const defaultBg={enabled:true,file:'contour-background.png',size:'500px auto',position:'center top',repeat:'repeat',attachment:'fixed',cardOpacity:.94};
+const validColor=v=>typeof v==='string'&&/^#[0-9a-fA-F]{6}$/.test(v);
+const validFile=v=>typeof v==='string'&&/^[a-zA-Z0-9_-]+\.(png|jpg|jpeg|webp)$/i.test(v);
+function apply(config){config=config&&typeof config==='object'?config:{};const t=config.theme||{},bg={...defaultBg,...(config.backgroundImage||{})};const style=document.documentElement.style;
+for(const [k,css] of Object.entries(colors))style.setProperty(css,validColor(t[k])?t[k]:defaults[k]);
+const title=document.querySelector('header h1'),subtitle=document.querySelector('header .subtitle');if(title&&typeof config.siteTitle==='string'&&config.siteTitle.trim())title.textContent=config.siteTitle.slice(0,120);if(subtitle&&typeof config.subtitle==='string')subtitle.textContent=config.subtitle.slice(0,240);
+const filename=validFile(bg.file)?bg.file:defaultBg.file;
+style.setProperty('--ges-background-image',bg.enabled===true?'url("'+filename+'")':'none');
+style.setProperty('--ges-background-size',/^(?:\d{2,4}px auto|cover|contain)$/.test(bg.size)?bg.size:defaultBg.size);
+style.setProperty('--ges-background-position',['center top','center center','left top','right top'].includes(bg.position)?bg.position:defaultBg.position);
+style.setProperty('--ges-background-repeat',['repeat','no-repeat','repeat-x','repeat-y'].includes(bg.repeat)?bg.repeat:defaultBg.repeat);
+style.setProperty('--ges-background-attachment',['fixed','scroll'].includes(bg.attachment)?bg.attachment:defaultBg.attachment);
+const opacity=Number(bg.cardOpacity);const alpha=Number.isFinite(opacity)?Math.max(.75,Math.min(1,opacity)):.94;
+const hex=validColor(t.card)?t.card:defaults.card;const rgb=[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16));style.setProperty('--ges-card-surface',`rgba(${rgb.join(',')},${alpha})`);
 }
-window.GESTheme={apply,defaults,properties};
-fetch('data/site-config.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Config HTTP '+r.status);return r.json()}).then(apply).catch(err=>{console.warn('Theme config unavailable; using default Laurier purple.',err);apply({theme:defaults})});
+window.GESTheme={apply,defaults,defaultBg};
+fetch('data/site-config.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(apply).catch(err=>{console.warn('Theme config unavailable; using defaults',err);apply({theme:defaults,backgroundImage:defaultBg})});
 })();
