@@ -9,8 +9,43 @@
   {
     "code": "GG369",
     "year": 2026,
+    "term": "Fall",
+    "file": "syllabi/GG369_2026f.pdf",
+    "approved": false
+  },
+  {
+    "code": "GG369",
+    "year": 2026,
+    "term": "Spring",
+    "file": "syllabi/GG369_2026s.pdf",
+    "approved": false
+  },
+  {
+    "code": "GG369",
+    "year": 2026,
     "term": "Winter",
     "file": "syllabi/GG369_Winter_2025.pdf",
     "approved": true
+  },
+  {
+    "code": "GG399",
+    "year": 2026,
+    "term": "Fall",
+    "file": "syllabi/GG399_2026f.pdf",
+    "approved": false
+  },
+  {
+    "code": "GL101",
+    "year": 2026,
+    "term": "Fall",
+    "file": "syllabi/GL101_2026f.pdf",
+    "approved": false
+  },
+  {
+    "code": "GL102",
+    "year": 2026,
+    "term": "Winter",
+    "file": "syllabi/GL102_2026w.pdf",
+    "approved": false
   }
 ]
