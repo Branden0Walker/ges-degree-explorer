@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "code": "GG333",
+    "year": 2026,
+    "term": "Fall",
+    "file": "syllabi/GG333_2026f.pdf",
+    "approved": true
+  },
+  {
+    "code": "GG369",
+    "year": 2026,
+    "term": "Winter",
+    "file": "syllabi/GG369_Winter_2025.pdf",
+    "approved": true
+  }
+]
