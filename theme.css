@@ -10,3 +10,28 @@ a,.code{color:var(--ges-primary)}
 select,input,textarea{border-color:var(--ges-border)}
 button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--ges-accent);outline-offset:2px}
 .notice{border-left-color:var(--ges-accent)}
+/* ===================================
+   TOPOGRAPHIC BACKGROUND
+   =================================== */
+
+body {
+    background-image: url("contour-background.png");
+    background-repeat: repeat;
+    background-position: center top;
+    background-size: 500px auto;
+    background-attachment: fixed;
+}
+
+/* Slightly translucent content panels */
+
+.card {
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(3px);
+}
+
+/* Keep the main header Laurier purple */
+
+header {
+    background: var(--ges-primary, #55008C);
+    color: white;
+}
