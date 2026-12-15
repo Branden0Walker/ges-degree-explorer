@@ -1,6 +1,25 @@
 {
   "academicYear": "2026-2027",
-  "lastVerified": null,
-  "records": [],
+  "lastVerified": "2026-12-15",
+  "records": [
+    {
+      "code": "GG281",
+      "year": 2027,
+      "term": "Fall",
+      "status": "historical",
+      "deliveryMode": "in-person",
+      "source": "",
+      "verifiedOn": "2026-12-15"
+    },
+    {
+      "code": "GG282",
+      "year": 2027,
+      "term": "Winter",
+      "status": "historical",
+      "deliveryMode": "in-person",
+      "source": "",
+      "verifiedOn": "2026-12-15"
+    }
+  ],
   "note": "No confirmed timetable imported. Do not interpret missing records as not offered."
 }
