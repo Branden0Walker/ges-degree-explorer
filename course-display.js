@@ -1,0 +1,10 @@
+/* Reads descriptions from the single existing courses.json database.
+   Safe additive patch: replaces only the old short-description paragraph if present. */
+(()=>{'use strict';let courses={};const root=document.getElementById('detail');if(!root)return;
+async function load(){try{const r=await fetch('data/courses.json',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);const arr=await r.json();courses=Object.fromEntries(arr.map(c=>[c.code,c]));watch()}catch(e){console.warn('Course display enhancement unavailable:',e)}}
+function update(){const h=root.querySelector('h3');const code=h?.textContent.match(/\b[A-Z]{2,6}\d{2,4}\b/)?.[0];const c=courses[code];if(!c)return;root.querySelector('#gesUnifiedDescription')?.remove();const description=(c.description&&c.description.trim())||(c.officialDescription&&c.officialDescription.trim());if(!description)return;const box=document.createElement('section');box.id='gesUnifiedDescription';box.style.cssText='padding:12px;margin:10px 0;border:1px solid #d8d2df;border-radius:8px;background:rgba(255,255,255,.94)';const heading=document.createElement('h4');heading.textContent=c.description?.trim()?'Departmental course description':'Official calendar course description';const p=document.createElement('p');p.textContent=description;p.style.whiteSpace='pre-line';box.append(heading,p);const link=document.createElement('a');link.href=c.calendarUrl||'#';link.textContent='View official calendar entry ↗';link.target='_blank';link.rel='noopener noreferrer';if(c.calendarUrl)box.append(link);
+// Hide only the exact legacy summary paragraph, preserving every other inspector control.
+const old=[...root.children].find(e=>e.tagName==='P'&&e.textContent===c.description&&e!==p);if(old)old.remove();
+const target=root.querySelector('.course-hours')||root.querySelector('h4');if(target)target.before(box);else root.append(box)}
+function watch(){const observer=new MutationObserver(()=>{if(!root.querySelector('#gesUnifiedDescription'))update()});observer.observe(root,{childList:true});update()}load();
+})();

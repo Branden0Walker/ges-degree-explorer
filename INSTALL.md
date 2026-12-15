@@ -1,36 +1,53 @@
-# Course descriptions: GitHub Pages upgrade
+# Laurier GES: Single-course-database calendar import
 
-## What it does
-- Adds a **Course Description Editor** at `description-admin.html`.
-- Shows imported calendar descriptions in the student's **3. Course Information** panel via `course-description.js`.
-- Allows departmental replacement descriptions without changing the imported source field.
-- Provides an optional GitHub Actions import process from the exact calendar URLs in your current `data/courses.json`.
+## Purpose
+Keep `data/courses.json` as the **single source** for course descriptions and prerequisite information. This is a targeted, additive GitHub update. It does not replace the planner, syllabus index, term offerings, background theme, or existing administrator pages.
 
-## Install (do not replace existing app.js or admin.js)
-1. Upload `course-description.js`, `description-admin.html`, `description-admin.js` to the repository root.
-2. Upload `data/course-descriptions.json` to `data/` **only if it does not exist**; otherwise preserve the existing file.
-3. In `index.html`, before `</body>`, add `<script src="course-description.js" defer></script>` after the existing `app.js` script.
-4. In `admin.html`, add `<p><a href="description-admin.html">Review and edit course descriptions</a></p>`.
-5. Commit and verify the student inspector and description editor load.
+## Step 1: Upload four files
+Upload these paths exactly, preserving folders:
+- `scripts/import_calendar.py`
+- `.github/workflows/import-calendar.yml`
+- `calendar-review.html`
+- `calendar-review.js`
+- `course-display.js`
 
-## Import full calendar descriptions for review
-1. Upload `scripts/sync_course_descriptions.py` and `.github/workflows/sync-course-descriptions.yml` preserving directories.
-2. Open GitHub **Actions > Import calendar descriptions for review > Run workflow**.
-3. After completion, open the run's **Artifacts** and download `course-descriptions-for-review`.
-4. Review the extracted text carefully against the official calendar. The script uses a generic HTML parser and may occasionally include unrelated text or miss a description. Check reuse/publication permissions for full calendar text before publishing it on your site.
-5. Replace `data/course-descriptions.json` with the reviewed file and commit. The workflow intentionally **does not auto-publish** scraped text.
-6. Re-run after the calendar changes, and update `calendarYear` and course URLs to the correct year. Do not silently replace historical calendar records used by earlier student cohorts.
+## Step 2: Connect the student course inspector
+In `index.html`, add `<script src="course-display.js" defer></script>` after `app.js` and before `</body>`.
 
-## Admin editing
-- Open `/description-admin.html` on your GitHub Pages website.
-- Select a course. The imported official description is read-only; the editable **Departmental replacement description** is a separate field.
-- If an override is present, the student panel displays it with a clear **Departmental course description** label and a link to the authoritative calendar.
-- Click **Apply local edit**, then **Download course-descriptions.json**, and commit the downloaded file to `data/course-descriptions.json`.
-- Clearing the override restores the imported description.
+**Remove** `<script src="course-description.js" defer></script>` after confirming the new unified display works. Otherwise two description systems may display duplicate text. Keep your `theme.js`, `fourth-year.js`, and other scripts.
 
-## Important limitations
-- The browser cannot reliably scrape the external academic calendar because cross-origin restrictions may apply. The import runs in GitHub Actions instead.
-- The import workflow has `contents: read` only. It produces a reviewable artifact and cannot overwrite your repository.
-- Full text reuse may require university authorization; if not authorized, publish departmental summaries and link directly to the official calendar for the complete description.
-- The existing short description stored in `courses.json` is preserved for compatibility. The new inspector section is displayed in addition to it; if you want **only one description**, remove the legacy description paragraph from `app.js` after testing.
-- If you have customized your current app, use the additive scripts rather than replacing existing files.
+In `admin.html`, add a link: `<a href="calendar-review.html">Review imported academic-calendar information</a>`.
+
+## Step 3: Run GitHub Actions
+1. Commit the new files to `main`.
+2. Open **Actions** > **Prepare Laurier calendar updates** > **Run workflow** > `main`.
+3. Open the completed run. Download the **calendar-proposals** artifact ZIP.
+4. Extract `calendar-proposals.json` from that ZIP.
+
+The workflow uses the official `calendarUrl` already stored for each course in `data/courses.json`. It produces proposals only; it never changes your live course database. Failed extractions are listed in the proposal file under `errors`.
+
+## Step 4: Review and publish
+1. Open `/calendar-review.html` on your GitHub Pages website.
+2. Choose `calendar-proposals.json` from your computer.
+3. Search GG282 or GG333 and compare the proposed description, prerequisites and hours with the linked calendar entry.
+4. Tick the fields you have verified. The prerequisite wording checkbox **does not change structured prerequisite eligibility rules**; it stores the official wording for manual interpretation.
+5. Click **Download reviewed courses.json**.
+6. In GitHub, replace `data/courses.json` with this reviewed file, preferably through a pull request.
+7. After deployment, inspect GG282 and confirm its description appears in section 3.
+
+## Data behaviour
+- `officialDescription`: approved imported description.
+- `description`: optional departmental replacement. If populated, it takes precedence in the student view.
+- `prerequisiteText`: calendar wording, preserved for academic review.
+- `prerequisites`: structured rule used by the planner; **not automatically overwritten** by the importer.
+- `contactHours`: proposed values only marked `verified:false` until a staff member verifies them.
+
+## Accuracy and permissions
+The HTML importer is a first-pass extractor. Calendar layouts and course restrictions vary. It may fail or capture extra material. Do not bulk-approve unreviewed descriptions or automatically convert prerequisite wording to an AND-list. Confirm the current calendar year and that you have university permission to republish full descriptions. Otherwise use department-authored summaries and link to the official calendar.
+
+## Troubleshooting
+- Workflow missing: check `.github/workflows/import-calendar.yml` is on `main` and Actions is enabled.
+- No artifact: inspect the Action log for network or parser errors.
+- Blank GG282: confirm the reviewed `courses.json` has `officialDescription` for GG282 and that `course-display.js` loads.
+- Duplicate descriptions: remove the old `course-description.js` script tag from `index.html`.
+- Changes lost: download from the latest published `courses.json`, and don't replace it with an older file while other staff are editing.
