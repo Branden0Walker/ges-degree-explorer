@@ -2,28 +2,3 @@
 
 .course-hours{background:#f6f4f9;border:1px solid #d8d2df;border-radius:8px;padding:12px;margin:14px 0}.course-hours p{margin:5px 0}
 
-/* ===================================
-   TOPOGRAPHIC BACKGROUND
-   =================================== */
-
-body {
-    background-image: url("contour-background.png");
-    background-repeat: repeat;
-    background-position: center top;
-    background-size: 500px auto;
-    background-attachment: fixed;
-}
-
-/* Slightly translucent content panels */
-
-.card {
-    background: rgba(255, 255, 255, 0.94);
-    backdrop-filter: blur(3px);
-}
-
-/* Keep the main header Laurier purple */
-
-header {
-    background: var(--ges-primary, #55008C);
-    color: white;
-}
