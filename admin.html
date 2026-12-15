@@ -1,1 +1,697 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GES Staff Data Editor</title><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="theme.css"></head><body><header><div class="wrap"><p class="eyebrow">LOCAL STAFF UTILITY · NO LOGIN OR SERVER WRITE ACCESS</p><h1>Course data editor</h1><p>Review course metadata, save a replacement JSON file, and publish through GitHub review.</p></div></header><main class="wrap"><div class="notice"><strong>Important:</strong> This is a public-page utility, not a secure administrator portal. Changes remain in your browser until you download the JSON. Anyone can open this page, but it cannot change the live site. Do not enter confidential data.</div><section class="card"><h2>1. Select a course</h2><label>Course<select id="course"></select></label><label>Course title<input id="title"></label><label>Credits<input id="credits" type="number" min="0.25" max="3" step="0.25"></label><label>Verified calendar URL<input id="url"></label><label>Short department-authored course summary<textarea id="description" rows="4" style="display:block;width:100%;padding:10px"></textarea></label><h3>Calendar contact hours per week</h3><p class="hint">Enter weekly scheduled hours, not semester totals. Leave blank when the calendar does not specify a value. A value of 0 means explicitly none.</p><div class="fields"><label>Lecture / discussion hours<input id="lectureHours" type="number" min="0" max="40" step="0.5" placeholder="Not specified"></label><label>Lab hours<input id="labHours" type="number" min="0" max="40" step="0.5" placeholder="Not specified"></label><label>Tutorial / seminar hours<input id="tutorialHours" type="number" min="0" max="40" step="0.5" placeholder="Not specified"></label><label>Hours source / verification note<input id="hoursSource" type="text" maxlength="200" placeholder="2026/27 academic calendar"></label></div><label><input id="hoursVerified" type="checkbox" style="display:inline;width:auto;margin-right:8px">Verified against official course calendar</label><label>Prerequisite verification<select id="status"><option value="unreviewed">Unreviewed</option><option value="verified">Verified against official calendar</option></select></label><label>Required prerequisite course codes (AND; comma-separated)<input id="prereqs" placeholder="GESC251, GESC254"></label><p class="hint">For alternatives, corequisites, minimum grades or standing requirements, edit the JSON directly and obtain academic review. This form supports simple AND rules only and will refuse to overwrite complex rules.</p><button id="save">Apply changes locally</button> <button id="export" class="secondary">Download courses.json</button><p id="message" aria-live="polite"></p></section><section class="card"><h2>2. Manage course offerings</h2><p class="hint">Record individual confirmed or historical offerings by calendar year and term. This does not connect to LORIS automatically.</p><div class="fields"><label>Course<select id="offerCourse"></select></label><label>Calendar year<input type="number" id="offerYear" min="2020" max="2100" value="2027"></label><label>Term<select id="offerTerm"><option>Fall</option><option>Winter</option><option>Spring</option></select></label><label>Delivery mode<select id="offerMode"><option value="in-person">In-person</option><option value="virtual">Virtual</option><option value="hybrid">Hybrid</option><option value="unknown">Not verified</option></select></label><label>Offering status<select id="offerStatus"><option value="confirmed">Confirmed in official timetable</option><option value="historical">Historically offered (not confirmed)</option><option value="not_offered">Confirmed not offered</option></select></label><label>Source / verification note<input id="offerSource" placeholder="e.g. LORIS Fall 2027 timetable"></label></div><div class="row"><button id="saveOffer" type="button">Add or update offering</button><button id="downloadOffers" class="secondary" type="button">Download offerings.json</button></div><p id="offerMessage" aria-live="polite"></p><div id="offerRecords"></div></section><section class="card"><h2>3. Administrative publishing checklist</h2><ol><li>Compare the record with the correct entry-year academic calendar.</li><li>Review and save local changes, then download <code>courses.json</code>.</li><li>Upload the file to the GitHub repository's <code>data/</code> folder, replacing the previous file.</li><li>Use a pull request and academic coordinator approval before merging.</li><li>After GitHub Pages redeploys, verify the course inspector and links.</li></ol><p>For program requirements edit <code>data/programs.json</code>; for pathways edit <code>data/pathways.json</code>; for prepopulated core choices edit <code>data/templates.json</code>; for timetable records edit <code>data/offerings.json</code>. These are reviewed JSON files, not live spreadsheets.</p><p><a href="theme-editor.html">Edit website appearance</a> · <a href="index.html">Return to student explorer</a></p></section></main><script src="admin.js" defer></script><script src="offerings-admin.js" defer></script><script src="theme.js" defer></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+
+    <title>GES Staff Data Editor</title>
+
+    <!-- Website styles -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="theme.css">
+
+</head>
+
+<body>
+
+    <!-- ==========================================
+         HEADER
+         ========================================== -->
+
+    <header>
+        <div class="wrap">
+
+            <p class="eyebrow">
+                LOCAL STAFF UTILITY · NO LOGIN OR SERVER WRITE ACCESS
+            </p>
+
+            <h1>Course Data Editor</h1>
+
+            <p>
+                Review course metadata, update academic information,
+                and prepare approved changes for publication through GitHub.
+            </p>
+
+        </div>
+    </header>
+
+
+    <!-- ==========================================
+         MAIN CONTENT
+         ========================================== -->
+
+    <main class="wrap">
+
+        <!-- Important notice -->
+
+        <div class="notice">
+
+            <strong>Important:</strong>
+
+            This is a public-page utility, not a secure administrator
+            portal. Changes remain in your browser until you download
+            the updated JSON files.
+
+            Anyone can access this page, but only authorized GitHub
+            contributors can publish changes.
+
+            Do not enter confidential information.
+
+        </div>
+
+
+        <!-- ======================================
+             SECTION 1: COURSE INFORMATION
+             ====================================== -->
+
+        <section class="card">
+
+            <h2>1. Course Information</h2>
+
+            <p class="hint">
+                Select a course to update its basic information,
+                contact hours, and prerequisite requirements.
+            </p>
+
+
+            <!-- Course selection -->
+
+            <label>
+                Course
+
+                <select id="course"></select>
+            </label>
+
+
+            <!-- Course title -->
+
+            <label>
+                Course title
+
+                <input
+                    id="title"
+                    type="text"
+                >
+            </label>
+
+
+            <!-- Course credits -->
+
+            <label>
+                Credits
+
+                <input
+                    id="credits"
+                    type="number"
+                    min="0.25"
+                    max="3"
+                    step="0.25"
+                >
+            </label>
+
+
+            <!-- Official calendar link -->
+
+            <label>
+                Verified calendar URL
+
+                <input
+                    id="url"
+                    type="url"
+                >
+            </label>
+
+
+            <!-- Short course summary -->
+
+            <label>
+                Short department-authored course summary
+
+                <textarea
+                    id="description"
+                    rows="4"
+                    style="display: block; width: 100%; padding: 10px;"
+                ></textarea>
+            </label>
+
+            <p class="hint">
+                This is the short departmental summary.
+
+                To edit the full course description displayed
+                in the student explorer, use the Course
+                Description Editor linked below.
+            </p>
+
+
+            <!-- ==================================
+                 CONTACT HOURS
+                 ================================== -->
+
+            <h3>Calendar Contact Hours per Week</h3>
+
+            <p class="hint">
+                Enter weekly scheduled hours, not semester totals.
+
+                Leave a field blank when the academic calendar
+                does not specify a value.
+
+                Enter 0 only when the calendar explicitly
+                indicates no hours.
+            </p>
+
+
+            <div class="fields">
+
+                <!-- Lecture hours -->
+
+                <label>
+                    Lecture / discussion hours
+
+                    <input
+                        id="lectureHours"
+                        type="number"
+                        min="0"
+                        max="40"
+                        step="0.5"
+                        placeholder="Not specified"
+                    >
+                </label>
+
+
+                <!-- Laboratory hours -->
+
+                <label>
+                    Lab hours
+
+                    <input
+                        id="labHours"
+                        type="number"
+                        min="0"
+                        max="40"
+                        step="0.5"
+                        placeholder="Not specified"
+                    >
+                </label>
+
+
+                <!-- Tutorial hours -->
+
+                <label>
+                    Tutorial / seminar hours
+
+                    <input
+                        id="tutorialHours"
+                        type="number"
+                        min="0"
+                        max="40"
+                        step="0.5"
+                        placeholder="Not specified"
+                    >
+                </label>
+
+
+                <!-- Verification source -->
+
+                <label>
+                    Hours source / verification note
+
+                    <input
+                        id="hoursSource"
+                        type="text"
+                        maxlength="200"
+                        placeholder="2026/27 academic calendar"
+                    >
+                </label>
+
+            </div>
+
+
+            <!-- Contact hour verification -->
+
+            <label>
+
+                <input
+                    id="hoursVerified"
+                    type="checkbox"
+                    style="display: inline; width: auto; margin-right: 8px;"
+                >
+
+                Verified against official course calendar
+
+            </label>
+
+
+            <!-- ==================================
+                 PREREQUISITES
+                 ================================== -->
+
+            <h3>Prerequisite Requirements</h3>
+
+
+            <label>
+                Prerequisite verification
+
+                <select id="status">
+
+                    <option value="unreviewed">
+                        Unreviewed
+                    </option>
+
+                    <option value="verified">
+                        Verified against official calendar
+                    </option>
+
+                </select>
+            </label>
+
+
+            <label>
+                Required prerequisite course codes
+                (AND; comma-separated)
+
+                <input
+                    id="prereqs"
+                    type="text"
+                    placeholder="GESC251, GESC254"
+                >
+            </label>
+
+
+            <p class="hint">
+                For alternative prerequisites, corequisites,
+                minimum grades, or standing requirements,
+                edit the JSON directly and obtain academic review.
+
+                This form supports simple AND rules only.
+                It will not overwrite complex prerequisite rules.
+            </p>
+
+
+            <!-- Course information controls -->
+
+            <div class="row">
+
+                <button
+                    id="save"
+                    type="button"
+                >
+                    Apply changes locally
+                </button>
+
+                <button
+                    id="export"
+                    class="secondary"
+                    type="button"
+                >
+                    Download courses.json
+                </button>
+
+            </div>
+
+
+            <!-- Status message -->
+
+            <p
+                id="message"
+                aria-live="polite"
+            ></p>
+
+        </section>
+
+
+        <!-- ======================================
+             SECTION 2: COURSE DESCRIPTIONS
+             ====================================== -->
+
+        <section class="card">
+
+            <h2>2. Course Description Management</h2>
+
+            <p>
+                Review full course descriptions imported from
+                Laurier's Undergraduate Academic Calendar.
+
+                Departmental staff can also provide alternative
+                descriptions for display in the student explorer.
+            </p>
+
+            <p class="hint">
+                Official calendar descriptions are maintained
+                separately from departmental edits.
+
+                Changes made through the description editor
+                are saved to course-descriptions.json.
+            </p>
+
+            <a href="description-admin.html">
+                Review and edit course descriptions
+            </a>
+
+        </section>
+
+
+        <!-- ======================================
+             SECTION 3: COURSE OFFERINGS
+             ====================================== -->
+
+        <section class="card">
+
+            <h2>3. Manage Course Offerings</h2>
+
+            <p class="hint">
+                Record confirmed or historical course offerings
+                by calendar year and academic term.
+
+                This information is maintained manually
+                and is not automatically connected to LORIS.
+            </p>
+
+
+            <div class="fields">
+
+                <!-- Course -->
+
+                <label>
+                    Course
+
+                    <select id="offerCourse"></select>
+                </label>
+
+
+                <!-- Calendar year -->
+
+                <label>
+                    Calendar year
+
+                    <input
+                        id="offerYear"
+                        type="number"
+                        min="2020"
+                        max="2100"
+                        value="2027"
+                    >
+                </label>
+
+
+                <!-- Academic term -->
+
+                <label>
+                    Term
+
+                    <select id="offerTerm">
+
+                        <option>Fall</option>
+                        <option>Winter</option>
+                        <option>Spring</option>
+
+                    </select>
+                </label>
+
+
+                <!-- Delivery mode -->
+
+                <label>
+                    Delivery mode
+
+                    <select id="offerMode">
+
+                        <option value="in-person">
+                            In-person
+                        </option>
+
+                        <option value="virtual">
+                            Virtual
+                        </option>
+
+                        <option value="hybrid">
+                            Hybrid
+                        </option>
+
+                        <option value="unknown">
+                            Not verified
+                        </option>
+
+                    </select>
+                </label>
+
+
+                <!-- Offering status -->
+
+                <label>
+                    Offering status
+
+                    <select id="offerStatus">
+
+                        <option value="confirmed">
+                            Confirmed in official timetable
+                        </option>
+
+                        <option value="historical">
+                            Historically offered (not confirmed)
+                        </option>
+
+                        <option value="not_offered">
+                            Confirmed not offered
+                        </option>
+
+                    </select>
+                </label>
+
+
+                <!-- Verification source -->
+
+                <label>
+                    Source / verification note
+
+                    <input
+                        id="offerSource"
+                        type="text"
+                        placeholder="e.g. LORIS Fall 2027 timetable"
+                    >
+                </label>
+
+            </div>
+
+
+            <!-- Offering controls -->
+
+            <div class="row">
+
+                <button
+                    id="saveOffer"
+                    type="button"
+                >
+                    Add or update offering
+                </button>
+
+                <button
+                    id="downloadOffers"
+                    class="secondary"
+                    type="button"
+                >
+                    Download offerings.json
+                </button>
+
+            </div>
+
+
+            <!-- Status message -->
+
+            <p
+                id="offerMessage"
+                aria-live="polite"
+            ></p>
+
+
+            <!-- Existing offering records -->
+
+            <div id="offerRecords"></div>
+
+        </section>
+
+
+        <!-- ======================================
+             SECTION 4: SYLLABUS MANAGEMENT
+             ====================================== -->
+
+        <section class="card">
+
+            <h2>4. Historical Syllabus Management</h2>
+
+            <p>
+                Review and approve historical course syllabi
+                before they are displayed in the student explorer.
+            </p>
+
+            <p class="hint">
+                New syllabi are indexed automatically through
+                GitHub Actions.
+
+                Administrators can review the PDFs and manage
+                their approval status through the dashboard.
+            </p>
+
+            <a href="syllabus-approval.html">
+                Open Syllabus Approval Dashboard
+            </a>
+
+        </section>
+
+
+        <!-- ======================================
+             SECTION 5: WEBSITE APPEARANCE
+             ====================================== -->
+
+        <section class="card">
+
+            <h2>5. Website Appearance</h2>
+
+            <p>
+                Customize the Degree Explorer's visual appearance,
+                including colours, background images, and website text.
+            </p>
+
+            <p class="hint">
+                The current theme uses Laurier purple (#55008C)
+                and supports the topographic contour background.
+            </p>
+
+            <a href="theme-editor.html">
+                Open Website Appearance Editor
+            </a>
+
+        </section>
+
+
+        <!-- ======================================
+             SECTION 6: PUBLISHING CHECKLIST
+             ====================================== -->
+
+        <section class="card">
+
+            <h2>6. Administrative Publishing Checklist</h2>
+
+            <ol>
+
+                <li>
+                    Compare course information with the
+                    appropriate academic calendar.
+                </li>
+
+                <li>
+                    Review and save changes locally.
+                </li>
+
+                <li>
+                    Download the updated JSON file.
+                </li>
+
+                <li>
+                    Upload the file to the corresponding
+                    location in the GitHub repository.
+                </li>
+
+                <li>
+                    Use a pull request and academic coordinator
+                    approval before merging.
+                </li>
+
+                <li>
+                    After GitHub Pages redeploys, verify
+                    the updated information in the student explorer.
+                </li>
+
+            </ol>
+
+
+            <h3>Administrative Data Files</h3>
+
+            <p>
+                The following files control the website's
+                academic and administrative information:
+            </p>
+
+            <ul>
+
+                <li>
+                    <code>data/courses.json</code>
+                    : Course metadata, contact hours, and prerequisites
+                </li>
+
+                <li>
+                    <code>data/course-descriptions.json</code>
+                    : Full calendar and departmental descriptions
+                </li>
+
+                <li>
+                    <code>data/offerings.json</code>
+                    : Course availability and delivery formats
+                </li>
+
+                <li>
+                    <code>data/syllabi.json</code>
+                    : Historical syllabus records and approval status
+                </li>
+
+                <li>
+                    <code>data/programs.json</code>
+                    : Degree program requirements
+                </li>
+
+                <li>
+                    <code>data/pathways.json</code>
+                    : Recommended academic pathways
+                </li>
+
+                <li>
+                    <code>data/templates.json</code>
+                    : Example four-year course sequences
+                </li>
+
+                <li>
+                    <code>data/site-config.json</code>
+                    : Website colours, background, and title
+                </li>
+
+            </ul>
+
+
+            <p class="hint">
+                These are reviewed JSON files, not live spreadsheets.
+                Administrative changes do not appear publicly
+                until the updated files are committed to GitHub.
+            </p>
+
+
+            <p>
+                <a href="index.html">
+                    Return to Student Degree Explorer
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==========================================
+         JAVASCRIPT
+         ========================================== -->
+
+    <!-- Course information editor -->
+    <script src="admin.js" defer></script>
+
+    <!-- Course offering management -->
+    <script src="offerings-admin.js" defer></script>
+
+    <!-- Website theme -->
+    <script src="theme.js" defer></script>
+
+</body>
+
+</html>
