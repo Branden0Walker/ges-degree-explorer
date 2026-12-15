@@ -13,3 +13,6 @@ Not an official Laurier degree audit. Student plans are not transmitted or store
 - Inspect required courses and restricted-elective categories (advisory, not an audit).
 - See staff-reviewed course summaries alongside official calendar links.
 - Edit course records using `admin.html` and download replacement JSON without touching JavaScript.
+
+
+Integrated update: contact hours, Fall/Winter/Spring offering records and delivery mode, and Laurier purple theme editor. See ADMIN_GUIDE.md.

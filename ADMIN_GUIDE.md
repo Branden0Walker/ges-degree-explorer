@@ -93,3 +93,13 @@ Open `admin.html` from the deployed website. Select a course, edit fields, click
 - The BSc Environmental Science supporting BI/CH/ENVX course titles and direct links remain incomplete; do not use its generated pathway for advising without completing those records.
 - Historical syllabus PDFs and actual term offerings remain unpopulated.
 - For new academic years, create a new version of the datasets and program requirements rather than silently overwriting an earlier cohort's calendar.
+
+
+## Course contact hours and offerings (integrated update)
+In `admin.html`, select a course and enter its **lecture/discussion, lab and optional tutorial/seminar hours per week**. Blank means not specified; 0 means explicitly no hours. Mark verified only after checking the official calendar, then click **Apply changes locally** and **Download courses.json**. Replace `data/courses.json` in GitHub through review. The student course inspector displays the hours.
+
+Initially verified from the 2026/27 calendar: GG333 (1 lecture, 3 lab), GG369 (2 lecture, 2 lab), GESC254 (3 lecture, 2 lab). All other records remain unverified; do not infer missing hours as zero.
+
+The same admin page has a separate **Manage course offerings** section. Choose course, year, Fall/Winter/Spring, delivery mode and status; click **Add or update offering** and **Download offerings.json**. Replace `data/offerings.json` in GitHub. Spring offerings appear in course information, but the four-year planner still models Fall and Winter only.
+
+The Laurier purple theme (`#55008C`) is included. Edit appearance via `theme-editor.html` and publish `data/site-config.json`. This is a local editor, not a protected CMS.

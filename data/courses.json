@@ -12,7 +12,14 @@
     "syllabi": [],
     "description": "Introduction to weather and climate, hydrology, geomorphology and biogeography, with laboratory exercises and human–environment case studies.",
     "tags": [],
-    "descriptionStatus": "calendar-summarized"
+    "descriptionStatus": "calendar-summarized",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG102",
@@ -25,7 +32,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG260",
@@ -38,7 +52,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG265",
@@ -51,7 +72,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG270",
@@ -64,7 +92,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG272",
@@ -77,7 +112,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG273",
@@ -90,7 +132,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG281",
@@ -103,7 +152,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG282",
@@ -116,7 +172,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG294",
@@ -129,7 +192,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG333",
@@ -146,7 +216,14 @@
     "syllabi": [],
     "description": "Measurement of angles, levelling, traverses, total stations, coordinate geometry, topographic surveying, RTK GPS and UAV-based surveying; includes outdoor fieldwork.",
     "tags": [],
-    "descriptionStatus": "calendar-summarized"
+    "descriptionStatus": "calendar-summarized",
+    "contactHours": {
+      "lecture": 1,
+      "lab": 3,
+      "tutorial": null,
+      "source": "2026/27 academic calendar",
+      "verified": true
+    }
   },
   {
     "code": "GG335",
@@ -159,7 +236,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG336",
@@ -172,7 +256,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG354",
@@ -185,7 +276,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG355",
@@ -198,7 +296,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG361",
@@ -211,7 +316,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG363",
@@ -224,7 +336,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG365",
@@ -237,7 +356,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG366",
@@ -250,7 +376,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG367",
@@ -263,7 +396,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG369",
@@ -281,7 +421,14 @@
     "syllabi": [],
     "description": "GIS concepts and techniques applied to geographic and environmental problems, including hands-on GIS software analysis.",
     "tags": [],
-    "descriptionStatus": "calendar-summarized"
+    "descriptionStatus": "calendar-summarized",
+    "contactHours": {
+      "lecture": 2,
+      "lab": 2,
+      "tutorial": null,
+      "source": "2026/27 academic calendar",
+      "verified": true
+    }
   },
   {
     "code": "GG381",
@@ -298,7 +445,14 @@
     "syllabi": [],
     "description": "Hydrological cycle, surface and groundwater hydrology, measurement techniques and Canadian applications.",
     "tags": [],
-    "descriptionStatus": "calendar-summarized"
+    "descriptionStatus": "calendar-summarized",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG382",
@@ -311,7 +465,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG384",
@@ -324,7 +485,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG385",
@@ -337,7 +505,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG387",
@@ -350,7 +525,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG389",
@@ -363,7 +545,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG393",
@@ -376,7 +565,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG394",
@@ -389,7 +585,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG396",
@@ -402,7 +605,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG452",
@@ -415,7 +625,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG461",
@@ -428,7 +645,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG468",
@@ -441,7 +665,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG469",
@@ -454,7 +685,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG480",
@@ -467,7 +705,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG481",
@@ -480,7 +725,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG489",
@@ -493,7 +745,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG495",
@@ -506,7 +765,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GESC151",
@@ -519,7 +785,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GESC251",
@@ -532,7 +805,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GESC254",
@@ -549,7 +829,14 @@
     "syllabi": [],
     "description": "Computer-based manipulation, analysis and presentation of geographic information, introductory descriptive statistics and exploratory data analysis.",
     "tags": [],
-    "descriptionStatus": "calendar-summarized"
+    "descriptionStatus": "calendar-summarized",
+    "contactHours": {
+      "lecture": 3,
+      "lab": 2,
+      "tutorial": null,
+      "source": "2026/27 academic calendar",
+      "verified": true
+    }
   },
   {
     "code": "GESC258",
@@ -562,7 +849,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GESC290",
@@ -575,7 +869,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GESC291",
@@ -588,7 +889,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GESC359",
@@ -601,7 +909,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GESC362",
@@ -614,7 +929,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GESC391",
@@ -627,7 +949,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GESC395",
@@ -640,7 +969,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GESC398",
@@ -653,7 +989,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GESC399",
@@ -666,7 +1009,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GESC449",
@@ -679,7 +1029,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GESC450",
@@ -692,7 +1049,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GESC465",
@@ -705,7 +1069,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GESC492",
@@ -718,7 +1089,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GESC494",
@@ -731,7 +1109,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "CLIM202",
@@ -744,7 +1129,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "CLIM210",
@@ -757,7 +1149,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "CLIM302",
@@ -770,7 +1169,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "CLIM404",
@@ -783,7 +1189,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "ES296",
@@ -796,7 +1209,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "ES110",
@@ -809,7 +1229,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "ES297",
@@ -822,7 +1249,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "ES392",
@@ -835,7 +1269,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "ES393",
@@ -848,7 +1289,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "ES371",
@@ -861,7 +1309,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GL101",
@@ -874,7 +1329,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GL102",
@@ -887,7 +1349,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "MA100",
@@ -900,7 +1369,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "MA101",
@@ -913,7 +1389,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "BI111",
@@ -926,7 +1409,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "CH110",
@@ -939,7 +1429,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "CH111",
@@ -952,7 +1449,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "ENVX120",
@@ -965,7 +1469,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "ENVX240",
@@ -978,7 +1489,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "ENVX340",
@@ -991,7 +1509,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "ENVX460",
@@ -1004,7 +1529,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG351",
@@ -1017,7 +1549,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG368",
@@ -1030,7 +1569,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GESC360",
@@ -1043,7 +1589,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GESC493",
@@ -1056,7 +1609,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GESC466",
@@ -1069,7 +1629,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GESC498",
@@ -1082,7 +1649,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG261",
@@ -1095,7 +1669,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "GG250",
@@ -1108,7 +1689,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "CP102",
@@ -1121,7 +1709,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "CP104",
@@ -1134,7 +1729,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "DATA100",
@@ -1147,7 +1749,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "BI206",
@@ -1160,7 +1769,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "BI256",
@@ -1173,7 +1789,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "BI266",
@@ -1186,7 +1809,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "BI276",
@@ -1199,7 +1829,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "CH233",
@@ -1212,7 +1849,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "CH234",
@@ -1225,7 +1869,14 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   },
   {
     "code": "CH261",
@@ -1238,6 +1889,13 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending"
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   }
 ]
