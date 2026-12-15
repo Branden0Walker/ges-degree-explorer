@@ -1,5 +1,969 @@
 [
   {
+    "code": "BI111",
+    "title": "Biological Diversity and Evolution",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI206",
+    "title": "BI206 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI256",
+    "title": "BI256 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI266",
+    "title": "BI266 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI276",
+    "title": "BI276 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "CH110",
+    "title": "Fundamentals of Chemistry I",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "CH111",
+    "title": "Fundamentals of Chemistry II",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "CH233",
+    "title": "CH233 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "CH234",
+    "title": "CH234 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "CH261",
+    "title": "CH261 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "CLIM202",
+    "title": "Fundamentals of Planning for Climate Change",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79200",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "CLIM210",
+    "title": "Vulnerability and Adaptation to Climate Change",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79201",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "CLIM302",
+    "title": "Climate Change Project Management",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79202",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "CLIM404",
+    "title": "Greenhouse Gas Accounting",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79203",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "CP102",
+    "title": "Information Processing with Microcomputer Systems",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79427&cal=1&d=3249&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "CP104",
+    "title": "Introduction to Programming",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79428&cal=1&d=3249&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "DATA100",
+    "title": "Introduction to Data Analytics",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79656&cal=1&d=3262&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "ENVX120",
+    "title": "Environmental Science Core I",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "ENVX240",
+    "title": "Environmental Science Core II",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "ENVX340",
+    "title": "Environmental Science Core III",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "ENVX460",
+    "title": "Environmental Science Capstone",
+    "credits": 1,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "ES110",
+    "title": "Environment, Sustainability and Society",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79112&cal=1&d=3242&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "ES296",
+    "title": "Introduction to Sustainability",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79094&cal=1&d=3242&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "ES297",
+    "title": "Climate Change and Collective Action",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "ES371",
+    "title": "Indigenous Ecological Knowledge",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "ES392",
+    "title": "Environmental Impact Assessment",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "ES393",
+    "title": "Environmental Migration",
+    "credits": 0.5,
+    "calendarUrl": "",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GESC151",
+    "title": "Our Digital Earth",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79197",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GESC251",
+    "title": "Cartography",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79129",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GESC254",
+    "title": "Geographic Information and Analysis",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79130",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": []
+    },
+    "exclusions": [
+      "GG254"
+    ],
+    "syllabi": [],
+    "description": "Computer-based manipulation, analysis and presentation of geographic information, introductory descriptive statistics and exploratory data analysis.",
+    "tags": [],
+    "descriptionStatus": "calendar-summarized",
+    "contactHours": {
+      "lecture": 3,
+      "lab": 2,
+      "tutorial": null,
+      "source": "2026/27 academic calendar",
+      "verified": true
+    }
+  },
+  {
+    "code": "GESC258",
+    "title": "Geographical Research Methods",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79133",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GESC290",
+    "title": "Natural Resources Management",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79143",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GESC291",
+    "title": "Development and the Environment",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79149",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GESC359",
+    "title": "Water, Equity, and Sustainability",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79122",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GESC360",
+    "title": "Research Methods and Thesis Preparation",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79150",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GESC362",
+    "title": "Global Food Systems",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79186",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GESC391",
+    "title": "Wildlife and Resource Management",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79164",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GESC395",
+    "title": "Political Ecology: Nature, Society and Space",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79167",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GESC398",
+    "title": "Parks and Protected Areas",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79169",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GESC399",
+    "title": "Third Year Field Studies",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79170",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GESC449",
+    "title": "Degrowth: Alternative Development",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79198",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GESC450",
+    "title": "Thesis",
+    "credits": 1,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79171",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GESC465",
+    "title": "Capstone Urban Sustainability Project",
+    "credits": 1,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79194",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GESC466",
+    "title": "Capstone Nature Conservation",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=81985",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GESC492",
+    "title": "Food Systems",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79199",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GESC493",
+    "title": "Problems in Land Resources Management",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79188",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GESC494",
+    "title": "Northern Resources and Environments",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79181",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GESC498",
+    "title": "Development of Environmental Thought",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=81975",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
     "code": "GG101",
     "title": "Introduction to Physical Geography",
     "credits": 0.5,
@@ -42,10 +1006,50 @@
     }
   },
   {
+    "code": "GG250",
+    "title": "Canada",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79128",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
     "code": "GG260",
     "title": "Geographies of Consumption and the Global Economy",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79134",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GG261",
+    "title": "Powering Earth",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79135",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
     "exclusions": [],
@@ -166,19 +1170,23 @@
     "title": "Geomorphology and Soils",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79142",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG101"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
-    "description": "",
+    "description": "test",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
-      "lecture": null,
-      "lab": null,
+      "lecture": 40,
+      "lab": 40,
       "tutorial": null,
-      "source": "",
-      "verified": false
+      "source": "2099 Calendar",
+      "verified": true
     }
   },
   {
@@ -250,6 +1258,26 @@
     "title": "Coastal Processes and Landforms",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79145",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GG351",
+    "title": "Thematic Cartography and Geovisualization",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79147",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
     "exclusions": [],
@@ -390,6 +1418,26 @@
     "title": "Geographies of Human Development",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79155",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GG368",
+    "title": "Computer Applications in Geography",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79156",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
     "exclusions": [],
@@ -775,550 +1823,6 @@
     }
   },
   {
-    "code": "GESC151",
-    "title": "Our Digital Earth",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79197",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GESC251",
-    "title": "Cartography",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79129",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GESC254",
-    "title": "Geographic Information and Analysis",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79130",
-    "prerequisiteStatus": "verified",
-    "prerequisites": {
-      "all": []
-    },
-    "exclusions": [
-      "GG254"
-    ],
-    "syllabi": [],
-    "description": "Computer-based manipulation, analysis and presentation of geographic information, introductory descriptive statistics and exploratory data analysis.",
-    "tags": [],
-    "descriptionStatus": "calendar-summarized",
-    "contactHours": {
-      "lecture": 3,
-      "lab": 2,
-      "tutorial": null,
-      "source": "2026/27 academic calendar",
-      "verified": true
-    }
-  },
-  {
-    "code": "GESC258",
-    "title": "Geographical Research Methods",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79133",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GESC290",
-    "title": "Natural Resources Management",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79143",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GESC291",
-    "title": "Development and the Environment",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79149",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GESC359",
-    "title": "Water, Equity, and Sustainability",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79122",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GESC362",
-    "title": "Global Food Systems",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79186",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GESC391",
-    "title": "Wildlife and Resource Management",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79164",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GESC395",
-    "title": "Political Ecology: Nature, Society and Space",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79167",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GESC398",
-    "title": "Parks and Protected Areas",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79169",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GESC399",
-    "title": "Third Year Field Studies",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79170",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GESC449",
-    "title": "Degrowth: Alternative Development",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79198",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GESC450",
-    "title": "Thesis",
-    "credits": 1,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79171",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GESC465",
-    "title": "Capstone Urban Sustainability Project",
-    "credits": 1,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79194",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GESC492",
-    "title": "Food Systems",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79199",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GESC494",
-    "title": "Northern Resources and Environments",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79181",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "CLIM202",
-    "title": "Fundamentals of Planning for Climate Change",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79200",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "CLIM210",
-    "title": "Vulnerability and Adaptation to Climate Change",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79201",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "CLIM302",
-    "title": "Climate Change Project Management",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79202",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "CLIM404",
-    "title": "Greenhouse Gas Accounting",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79203",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "ES296",
-    "title": "Introduction to Sustainability",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79094&cal=1&d=3242&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "ES110",
-    "title": "Environment, Sustainability and Society",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79112&cal=1&d=3242&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "ES297",
-    "title": "Climate Change and Collective Action",
-    "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "ES392",
-    "title": "Environmental Impact Assessment",
-    "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "ES393",
-    "title": "Environmental Migration",
-    "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "ES371",
-    "title": "Indigenous Ecological Knowledge",
-    "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
     "code": "GL101",
     "title": "The Anatomy of Earth",
     "credits": 0.5,
@@ -1383,506 +1887,6 @@
     "title": "Calculus I for the Natural Sciences",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79593&cal=1&d=3251&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI111",
-    "title": "Biological Diversity and Evolution",
-    "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "CH110",
-    "title": "Fundamentals of Chemistry I",
-    "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "CH111",
-    "title": "Fundamentals of Chemistry II",
-    "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "ENVX120",
-    "title": "Environmental Science Core I",
-    "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "ENVX240",
-    "title": "Environmental Science Core II",
-    "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "ENVX340",
-    "title": "Environmental Science Core III",
-    "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "ENVX460",
-    "title": "Environmental Science Capstone",
-    "credits": 1,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GG351",
-    "title": "Thematic Cartography and Geovisualization",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79147",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GG368",
-    "title": "Computer Applications in Geography",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79156",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GESC360",
-    "title": "Research Methods and Thesis Preparation",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79150",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GESC493",
-    "title": "Problems in Land Resources Management",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79188",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GESC466",
-    "title": "Capstone Nature Conservation",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=81985",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GESC498",
-    "title": "Development of Environmental Thought",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=81975",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GG261",
-    "title": "Powering Earth",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79135",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GG250",
-    "title": "Canada",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79128",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "CP102",
-    "title": "Information Processing with Microcomputer Systems",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79427&cal=1&d=3249&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "CP104",
-    "title": "Introduction to Programming",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79428&cal=1&d=3249&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "DATA100",
-    "title": "Introduction to Data Analytics",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79656&cal=1&d=3262&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI206",
-    "title": "BI206 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI256",
-    "title": "BI256 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI266",
-    "title": "BI266 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI276",
-    "title": "BI276 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "CH233",
-    "title": "CH233 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "CH234",
-    "title": "CH234 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "CH261",
-    "title": "CH261 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
     "exclusions": [],
