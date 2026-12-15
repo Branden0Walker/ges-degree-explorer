@@ -212,12 +212,17 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "The goal of this course is to provide students with a fundamental understanding of different urban forms and planning practices and how these have evolved in response to the challenges posed by climate change.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79200",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "ES110 Academic & Related Dates 2026/2027 All Dates Other Calendars Undergraduate Academic Calendar (2025/2026) Undergraduate Academic Calendar (2024/2025) Undergraduate Academic Calendar (2023/2024) Undergraduate Academic Calendar (2022/2023) more...",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "CLIM210",
@@ -232,12 +237,17 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course will introduce students to the concepts associated with vulnerability and adaptation to climate change. A strong focus will be on the understanding and application of methods and tools to assess vulnerability to climate change and enhance the adaptive capacity of socio-ecological systems.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79201",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "ES110 Academic & Related Dates 2026/2027 All Dates Other Calendars Undergraduate Academic Calendar (2025/2026) Undergraduate Academic Calendar (2024/2025) Undergraduate Academic Calendar (2023/2024) Undergraduate Academic Calendar (2022/2023) more...",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "CLIM302",
@@ -252,12 +262,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course teaches the essentials of project management with a strong focus on climate change, allowing students to discover and understand the critical concepts needed to plan, implement, control, and close any type of project.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79202",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "CLIM404",
@@ -272,12 +285,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course examines the evolution of rules, regulations, and standards for greenhouse gas accounting.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79203",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "CP102",
@@ -292,12 +308,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "An introduction to the concepts of microcomputer hardware and software applications in a hands-on environment. Topics include the history of technological innovation in microcomputer systems, design and operation, input/output devices, storage media and techniques, communications, operating systems, word processors, spreadsheets, presentation software, database management and system utilities. (Online Learning only)",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=79427&cal=1&d=3249&s=1170&y=93",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "CP104",
@@ -312,12 +331,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
-      "lab": null,
+      "lecture": 3,
+      "lab": 2,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "An introductory course designed to familiarize the student with modern software development techniques. Emphasis is on problem-solving and structured program design methodologies. Programming projects are implemented in a widely used high-level language.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=79428&cal=1&d=3249&s=1170&y=93",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "DATA100",
@@ -332,12 +354,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
-      "lab": null,
+      "lecture": 3,
+      "lab": 1.5,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course provides a broad overview of modern methods and\r\ntools for big data analytics. Different stages of data analytics\r\nlifecycle, including diagnosing, cleaning, preparing,\r\ntransforming, visualizing and modelling data, are considered.\r\nNumerical and graphical methods of descriptive statistics are\r\nintroduced. Data analytic methods are demonstrated using the\r\nstatistical computing software R.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=79656&cal=1&d=3262&s=1170&y=93",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "ENVX120",
@@ -432,12 +457,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "An interdisciplinary introduction to humans’ interactions with the natural environment. Pressing environmental challenges\r\nare explored, and creative sustainable responses, using Canadian and\r\ninternational examples, are proposed. Topics include food,\r\nwater and energy systems; climate change adaptation; environmental management;\r\nand, policy-making.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=79112&cal=1&d=3242&s=1170&y=93",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "ES296",
@@ -452,12 +480,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "Considers and integrates issues related to environmental resilience, community well-being and economic prosperity. Topics explored may include governance, land use, alternative energy, urban systems and technology through a sustainability lens.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=79094&cal=1&d=3242&s=1170&y=93",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "ES297",
@@ -552,12 +583,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "The purpose of this course is to explore the Digital Earth: how our environment is represented in digital spaces and how these are used to plan cities, manage epidemics, and create a more sustainable world.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79197",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GESC251",
@@ -572,12 +606,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
-      "lab": null,
+      "lecture": 2,
+      "lab": 2,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "An introduction to the theory, practice and critique of cartography, emphasizing the basics that should be understood by all map users and map makers. Topics will include: the history of mapping, the purpose of maps, mental mapping, cartographic design, map projections, thematic map types, online mapping and virtual globes.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79129",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GESC254",
@@ -592,7 +629,7 @@
       "GG254"
     ],
     "syllabi": [],
-    "description": "Computer-based manipulation, analysis and presentation of geographic information, introductory descriptive statistics and exploratory data analysis.",
+    "description": "",
     "tags": [],
     "descriptionStatus": "calendar-summarized",
     "contactHours": {
@@ -600,8 +637,12 @@
       "lab": 2,
       "tutorial": null,
       "source": "2026/27 academic calendar",
-      "verified": true
-    }
+      "verified": false
+    },
+    "legacySummary": "Computer-based manipulation, analysis and presentation of geographic information, introductory descriptive statistics and exploratory data analysis.",
+    "officialDescription": "This course provides hands-on experience with the application of computers in geography and environmental studies to the manipulation, analysis and graphic presentation of geographic information. Students are introduced to elementary descriptive statistics and to techniques of exploratory data analysis as well as to geographic information and its properties, acquisition and analysis.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79130",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GESC258",
@@ -616,12 +657,17 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
-      "lab": null,
+      "lecture": 3,
+      "lab": 2,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "Research design, data collection, sampling and the application of descriptive and univariate inferential statistics in spatial studies.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79133",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "GG254 or GESC254",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "GESC290",
@@ -636,12 +682,17 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course explores diverse perspectives on human environment relationships with a focus on natural resource policy, planning, and management in Canada. Through case studies and hand-on projects, students will examine principles and practices for responsible management and sustainable natural resource systems (e.g. forests, water, wildlife, minerals, and energy).",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79143",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "GG101 and GG102 , or ES110 , or both ES101 and ES102.",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "GESC291",
@@ -659,9 +710,14 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "An examination of the interface between development and the natural environment in the Global North and Global South. Cultural, political, economic and ecological perspectives are drawn upon to understand relationships between society and nature, development processes, and environmental change. Case examples may include climate change, forests, wildlife, water supply, hazardous waste, mining, agriculture, and energy production.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79149",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "GG102 ; and ES110 (or both ES101 and ES102).",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "GESC359",
@@ -676,12 +732,17 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "Centres on equity and justice for sustainable freshwater management and\r\ndevelopment. Core themes may include: Indigenous peoples and water\r\ngovernance; dominant policies and their alternatives; demand management and\r\nsanitation inequalities; water-security and human rights; and the\r\ncommodification and privatization of water services.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79122",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "ES110 , or both ES101 and ES102, or GG101 , or GG102",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "GESC360",
@@ -696,12 +757,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "Introduces skills for independently conducting geographic research, including problem identification, literature review, hypothesis generation, concept mapping, research design, ethics, and proper choice of field/lab/analytical methods, culminating in the writing of a thesis proposal †",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79150",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GESC362",
@@ -716,12 +780,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course examines global economic, socio-cultural, environmental and political influences on food systems. Topics may include various threats to, and impacts on, food systems and sustainable food projects.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79186",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GESC391",
@@ -736,12 +803,17 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "Explores human-wildlife relations and the resulting\r\nchallenges and opportunities for land and water resource\r\nmanagement. Discussions include human-wildlife\r\ncoexistence, rewilding, resource use conflicts, co-\r\nmanagement, Indigenous knowledge integration,\r\nproperty regimes, and wildlife animal ethics.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79164",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "ES110 , or both ES101 and ES102, or GG101 , or GG102 .",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "GESC395",
@@ -759,9 +831,14 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "Through a political ecology lens, the influence of social,\r\npolitical, and economic systems on nature-society\r\nrelations is explored. Dominant themes include: the\r\nsocial construction of nature, sacred ecology and the co-\r\nproduction of Indigenous and scientific knowledge,\r\ndegradation and marginalization, conservation and\r\ndevelopment, environmental conflict, social movements,\r\nand non-human nature.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79167",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "ES110 , or both ES101 and ES102, or GG101 , or GG102",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "GESC398",
@@ -781,7 +858,12 @@
       "tutorial": null,
       "source": "",
       "verified": false
-    }
+    },
+    "officialDescription": "This course analyzes the origins, types and purposes of protected areas as part of integrated resource and environmental management.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79169",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "ES110 or both ES101 and ES102, or GESC290 (or ES290/GG290).",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "GESC399",
@@ -796,12 +878,17 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course provides an introduction to field research. Students will work in the classroom learning how to design, undertake and report on a comprehensive research project. Data will be collected outside the local region and this will involve extended field research.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79170",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "GESC251 , GESC254 , and GESC258 , plus Year 3 or Year 4 Registration Status in one of the following programs: Honours BA or BSc Geography; Honours BSc Geography and Geomatics; Honours BA Geography in combination, Honours BA Environmental Studies; Honours BA Environmental Studies in combination; Honours BSc Environmental Science; or Honours BSc Physical Geography and Biology.",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "GESC449",
@@ -816,12 +903,14 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "prerequisiteText": "ES110 , or both ES101 and ES102, or GG101 , or GG102 Academic & Related Dates 2026/2027 All Dates Other Calendars Undergraduate Academic Calendar (2025/2026) Undergraduate Academic Calendar (2024/2025) Undergraduate Academic Calendar (2023/2024) Undergraduate Academic Calendar (2022/2023) more...",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "GESC450",
@@ -839,9 +928,14 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "Directed study and research on a topic appropriate to the student 's specialization presented in formal written form.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79171",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "GESC360 and registration status: Year 4 honours program.",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "GESC465",
@@ -856,12 +950,17 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "In this capstone course students will work on a project within a problem-based learning context that deals with aspects of urban planning and development. Students will research, analyze and resolve a local issue identified by a community partner and propose solutions grounded in principles of sustainability.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79194",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "Registration status: Year 3 or Year 4 department honours program",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "GESC466",
@@ -876,12 +975,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This applied capstone course examines key dimensions of nature protection and conservation in Canada, including legal, policy, and management frameworks. Students will explore diverse approaches to planning, governance, and stewardship through a variety of experiential learning activities that may include projects, case studies, and engagement with conservation professionals. Emphasis is placed on interdisciplinary perspectives and the complex challenges of nature conservation in Canada and globally.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=81985",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GESC492",
@@ -896,12 +998,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "Food Systems examines how food can be a lever for lasting and meaningful change.\r\nThrough food, students explore the three key dimensions of sustainability—environment\r\n(e.g., biodiversity, climate change), social justice (e.g., fair livelihoods and work, food\r\naccess), and local/regional economies (e.g., circular economies, direct and global food\r\nsupply chains).",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79199",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GESC493",
@@ -916,12 +1021,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "An in-depth study of land use problems of interest and significance \r\nto the geographer specializing in the resources management field of \r\ngeography. Using the seminar approach, the course will include discussion of the social, economic, ecological and political implication of land use conflicts and issues.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79188",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GESC494",
@@ -939,9 +1047,12 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "An examination of northern ecosystems and environments in the context of resources management. The primary focus is on Canada and Alaska. †",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79181",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GESC498",
@@ -956,12 +1067,17 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course explores the foundations and frontiers of geographical and environmental thought. Students will examine the theories of knowledge that shape their practice, and the distinguishing characteristics of the discipline , including the interplay between human and physical geography. The seminar also investigates the origins, diversity, and relevance of environmental philosophies, literature, and politics in addressing contemporary environmental challenges. Through critical discussion and analysis, students will gain a deeper understanding of how geographical inquiry and environmental thought inform our responses to pressing global issues.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=81975",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "Registration Status: Year 3 or Year 4 departmental Honours program",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "GG101",
@@ -974,16 +1090,20 @@
       "GG100"
     ],
     "syllabi": [],
-    "description": "Introduction to weather and climate, hydrology, geomorphology and biogeography, with laboratory exercises and human–environment case studies.",
+    "description": "",
     "tags": [],
     "descriptionStatus": "calendar-summarized",
     "contactHours": {
-      "lecture": null,
-      "lab": null,
+      "lecture": 2,
+      "lab": 2,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "legacySummary": "Introduction to weather and climate, hydrology, geomorphology and biogeography, with laboratory exercises and human–environment case studies.",
+    "officialDescription": "This course provides an introduction to physical geography. Topics include weather and climate, hydrology, geomorphology and biogeography. Laboratory exercises address geographic methods and techniques and illustrate human-environment relations through case studies.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79124",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG102",
@@ -998,12 +1118,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
-      "lab": null,
+      "lecture": 2,
+      "lab": 2,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course focuses on the relationship between people, place, space and their environment. Key themes may include population and migration; culture; economic, urban, and political geographies; development; globalization; people and nature; agriculture; and cartography and GIS. Laboratory exercises provide hands-on experience applying key concepts to our human world.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79125",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG250",
@@ -1021,9 +1144,12 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "Studies of the geographical basis of Canada and Canadian issues. Topics for specific attention will be drawn from the following areas: regional and resources development, agriculture, urbanization, industrialization.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79128",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG260",
@@ -1038,12 +1164,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "The course will examine our role as consumers to understand changes in the geography of the global economy. Issues explored will draw upon various examples including anti-sweatshop movement, second hand goods, fair trade, buycotting, hyper-consumption and the role of social processes in the circulation, use and demand for commodities.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79134",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG261",
@@ -1058,12 +1187,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "Analysis of the changing needs for different energy sources. Special emphasis will be placed on the distribution of various forms of energy on a world scale and the problems associated with the inequality of this distribution.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79135",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG265",
@@ -1078,12 +1210,17 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "A human geographical perspective to how we learn and experience the city. A range of topics are examined including urban imageability, cityscapes, public spaces, place attachment, public transit, way finding and walkability.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79136",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "GG102",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "GG270",
@@ -1101,9 +1238,14 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course examines the major concepts and methods used by cultural geographers.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79137",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "GG102 .",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "GG272",
@@ -1118,12 +1260,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "In this course , students will examine the factors underlying global population change including fertility (sex), mortality (patterns of death and disease) and migration (especially linked to urbanization). The course material will illustrate these issues at the global, national and regional scale.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79139",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG273",
@@ -1141,9 +1286,12 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course introduces theories, concepts, methods and public health issues pertaining to the geographies of health, illness and disease, including the emergence of new infectious diseases.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79140",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG281",
@@ -1158,12 +1306,17 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
-      "lab": null,
+      "lecture": 2,
+      "lab": 2,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course systematically examines the major concepts of climatology and hydrology. (Physical Geography).",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79141",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "GG101 or GL102 .",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "GG282",
@@ -1211,9 +1364,12 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "Consideration of tourism in terms of its functional system; study of the impacts of tourism on regions, communities and landscapes; introduction to development and management of resources for tourism and tourism planning.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79144",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG333",
@@ -1228,7 +1384,7 @@
     },
     "exclusions": [],
     "syllabi": [],
-    "description": "Measurement of angles, levelling, traverses, total stations, coordinate geometry, topographic surveying, RTK GPS and UAV-based surveying; includes outdoor fieldwork.",
+    "description": "",
     "tags": [],
     "descriptionStatus": "calendar-summarized",
     "contactHours": {
@@ -1236,8 +1392,14 @@
       "lab": 3,
       "tutorial": null,
       "source": "2026/27 academic calendar",
-      "verified": true
-    }
+      "verified": false
+    },
+    "legacySummary": "Measurement of angles, levelling, traverses, total stations, coordinate geometry, topographic surveying, RTK GPS and UAV-based surveying; includes outdoor fieldwork.",
+    "officialDescription": "The course begins with basic measurement of vertical and horizontal angles, differential and profile levelling, closed traverse and total station surveying, coordinate geometry, and topographic surveys. The students are then introduced to GPS and unmanned aerial vehicles (UAV) based surveying methods. Students will gain practical experience in the use of automatic and laser levels, theodolites, total station, RTK GPS systems, and UAV. (Physical Geography).",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79193",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "GESC251 .",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "GG335",
@@ -1252,12 +1414,14 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 2,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "prerequisiteText": "GG281 , GESC254 . Academic & Related Dates 2026/2027 All Dates Other Calendars Undergraduate Academic Calendar (2025/2026) Undergraduate Academic Calendar (2024/2025) Undergraduate Academic Calendar (2023/2024) Undergraduate Academic Calendar (2022/2023) more...",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "GG336",
@@ -1275,9 +1439,12 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "The course provides students with knowledge of the processes active in the coastal environment. Waves, tides and currents and their effects on the development of landforms on hard and soft coastlines will be the focus of study. (Physical Geography).",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79145",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG351",
@@ -1292,12 +1459,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
-      "lab": null,
+      "lecture": 2,
+      "lab": 2,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "An elaboration on cartographic principles with an emphasis given to designing thematic maps as part of a communication system. Topics will include map visualization and communication, treatment and exploration of cartographic data, elements of thematic map design, terrain models, ethics and uncertainty, map animation and virtual mapping. (Physical Geography).",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79147",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG354",
@@ -1312,12 +1482,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course examines the geographical factors that make the Canadian North a unique region. Physical, economic and cultural/historical themes will be considered in light of current environmental and social issues.\r\n(Online Learning only)",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79184",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG355",
@@ -1332,12 +1505,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
-      "lab": null,
+      "lecture": 2,
+      "lab": 2,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "An introduction to the range of earth-focused remote-sensing processes and products, and their utilization for geographic and environmental research. Particular emphasis will be given to the integration of imagery with GIS and to earth cover-type classification using multi-spectral sensor data. † (Physical Geography).",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79148",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG361",
@@ -1352,12 +1528,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
-      "lab": null,
+      "lecture": 1.5,
+      "lab": 1.5,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course provides an introduction to the characteristics of different types of spatial data and examines how they may be represented and analyzed. Emphasis is placed on procedures which can be implemented in a GIS environment and on their application to real world problems.† (Physical Geography).",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79151",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG363",
@@ -1372,12 +1551,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course examines the role of migration and labour mobility in the contemporary global economy, with a focus on social and spatial labour market inequalities.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79152",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG365",
@@ -1395,9 +1577,12 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course examines the social, economic, political and environmental processes affecting the Canadian urban system and the internal structure of cities.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79153",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG366",
@@ -1412,12 +1597,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course examines spatial analytical methods and techniques appropriate to a range of urban problems including market analysis, consumer behaviour and location analysis, commercial structure, crime mapping, residential segregation and transportation modelling. The method of instruction involves lectures, problem-based exercises and a research project. (Physical Geography).",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79154",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG367",
@@ -1435,9 +1623,14 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "Focusing on Africa, Latin America, and South and South East Asia, this course will examine spatial variations in the forms, processes and challenges posed by contemporary economic, socio-cultural and political change (including gender and human rights) in developing regions of the world.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79155",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "GG102",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "GG368",
@@ -1455,9 +1648,12 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "Additional topics involving the use of computers by geographers including programming techniques, data manipulation and storage, spatial statistical analysis, spatial simulation modelling and computer graphics. † (Physical Geography).",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79156",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG369",
@@ -1473,7 +1669,7 @@
     },
     "exclusions": [],
     "syllabi": [],
-    "description": "GIS concepts and techniques applied to geographic and environmental problems, including hands-on GIS software analysis.",
+    "description": "",
     "tags": [],
     "descriptionStatus": "calendar-summarized",
     "contactHours": {
@@ -1481,8 +1677,12 @@
       "lab": 2,
       "tutorial": null,
       "source": "2026/27 academic calendar",
-      "verified": true
-    }
+      "verified": false
+    },
+    "legacySummary": "GIS concepts and techniques applied to geographic and environmental problems, including hands-on GIS software analysis.",
+    "officialDescription": "The purpose of this course is to develop skills and knowledge in concepts and techniques of GIS by studying its application to a variety of geographic and environmental problems (e.g., resource management, crime, business, public facilities, health and disease). For each application, the topics studied include the sources and properties of the data contained in the GIS, the functions and analysis used in the application, as well as the types and uses of graphic, tabular and data products of the application. Students will gain hands-on experience in the use of GIS software including ArcGIS.(Physical Geography).",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79157",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG381",
@@ -1497,16 +1697,20 @@
     },
     "exclusions": [],
     "syllabi": [],
-    "description": "Hydrological cycle, surface and groundwater hydrology, measurement techniques and Canadian applications.",
+    "description": "",
     "tags": [],
     "descriptionStatus": "calendar-summarized",
     "contactHours": {
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "legacySummary": "Hydrological cycle, surface and groundwater hydrology, measurement techniques and Canadian applications.",
+    "officialDescription": "An overview of hydrological processes with emphasis on Canadian examples; the hydrological cycle; surface hydrology; groundwater hydrology; measurement techniques. (Physical Geography).",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79159",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG382",
@@ -1521,12 +1725,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
-      "lab": null,
+      "lecture": 2,
+      "lab": 1,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course examines processes and landforms associated with rivers. (Physical Geography)†.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79160",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG384",
@@ -1541,12 +1748,17 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
-      "lab": null,
+      "lecture": 2,
+      "lab": 1,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course examines the distribution and nature of glacial environments including: the features, mechanics and hydrology of glaciers; glacial erosional and depositional processes and landforms; temporal fluctuations in glacial ice cover, their causes and consequences. (Physical Geography)†.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79161",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "GG281 and GG282 .",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "GG385",
@@ -1564,9 +1776,12 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course is an in-depth examination of geoecology, the distribution and geophysical characteristics of habitats: relation to energy, moisture and materials availability and circulations; ecosystemic properties of the major biomes; concept of the \"natural regions''; background to the distribution of natural resources and hazards. (Physical Geography).",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79162",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG387",
@@ -1581,12 +1796,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "An in-depth examination of biogeochemistry at global and catchment scales. Biogeochemistry is the study of the biological, geological, and physical processes and reactions of biologically important elements, such as carbon and nitrogen, through the natural environment. Topics such as the global carbon cycle and the fate of nutrients in rivers and lakes will be addressed. Students learn about how the ‘small watershed technique' and ‘whole-ecosystem manipulation' are used to predict the many ways human impacts will affect large-scale biogeochemical cycles. (Physical Geography).",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79192",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG389",
@@ -1601,12 +1819,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course examines the natural and anthropogenic means by which global climate changes. (Physical Geography).",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79163",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG393",
@@ -1624,9 +1845,12 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "Study of the supply, location, distribution, use, management, and impact of recreational facilities and activities in both urban and rural situations.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79165",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG394",
@@ -1644,9 +1868,12 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course applies marketing concepts to the tourism industry, examines tourist image and consumer spatial behaviour, and analyzes public and private sector strategies of market segmentation and marketing mix.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79166",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG396",
@@ -1664,9 +1891,12 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "The nature and distribution of risk from geo-physical processes including floods, earthquakes, storms and droughts. Emphasis upon the incidence of damaging events and their relation to ecological setting, settlement patterns, land-use and contemporary socio-economic conditions. (Physical Geography).",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79168",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG452",
@@ -1684,9 +1914,12 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This seminar course will address such issues as what geographers study, the theories of knowledge which shape their practice, distinguishing characteristics of the discipline , and connections between human and physical geography.†",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79173",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG461",
@@ -1704,9 +1937,12 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "In this seminar course , students investigate a selection of sociospatial processes and transformations that affect everyday life in urban places.†",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79174",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG468",
@@ -1721,12 +1957,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
-      "lab": null,
+      "lecture": 1.5,
+      "lab": 1.5,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "An examination of a selection of techniques which can be used in association with GIS to undertake spatial analysis. Emphasis will be placed on the application of the techniques to real world problems. (Physical Geography).",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79175",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG469",
@@ -1744,9 +1983,12 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "An examination of selected geographical information systems and their applications. Under the direction of the instructor, students will undertake a GIS application project.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79176",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG480",
@@ -1764,9 +2006,12 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "Students will undertake an in-depth, individual field project focusing on major areas of physical geography. (Physical Geography)†.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79178",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG481",
@@ -1784,9 +2029,14 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course examines periglacial, permafrost, hydrological, oceanographic, and landscape processes active in the cold regions ecosystems. (Physical Geography)†.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79179",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "GG281 and GG282 ; and registration status: Year 3 or Year 4 departmental honours programs.",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "GG489",
@@ -1804,9 +2054,12 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course surveys methods and applications in the reconstruction of past climate and environments. (Physical Geography).",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79190",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GG495",
@@ -1824,9 +2077,12 @@
       "lecture": null,
       "lab": null,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "An investigation of tourism analysis, theory and practice. Emphasis is placed on research tools and design. †",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79182",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GL101",
@@ -1841,12 +2097,15 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
-      "lab": null,
+      "lecture": 2,
+      "lab": 2,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course provides an introduction to the geological processes operating inside Earth. Topics include the identification of minerals and rocks, their structural arrangement and tectonic processes responsible for their global distributions. Human use of earth materials and the environmental impact of geophysical processes will also be addressed.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=79204&cal=1&d=3244&s=1170&y=93",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "GL102",
@@ -1881,12 +2140,17 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
-      "lab": null,
+      "lecture": 3,
+      "lab": 1.5,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "This course concentrates on developing mastery of pre-calculus and introductory calculus skills and techniques. Pre-calculus topics include: solving equations and inequalities; algebraic, trigonometric, logarithmic and exponential functions and their properties. Calculus topics include: rates of change and tangents; differentiation of algebraic, trigonometric, exponential and logarithmic functions; integration; and techniques of integration.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=79592&cal=1&d=3251&s=1170&y=93",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "SC101 , or a minimum score of 50% on the Calculus Preparation Evaluation (CPE) and 12U Advanced Functions.",
+    "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
     "code": "MA101",
@@ -1901,11 +2165,16 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
-      "lab": null,
+      "lecture": 3,
+      "lab": 1.5,
       "tutorial": null,
-      "source": "",
+      "source": "2026/27 academic calendar",
       "verified": false
-    }
+    },
+    "officialDescription": "Review of algebra and trigonometry. Differential calculus of the algebraic, exponential, logarithmic, trigonometric and inverse trigonometric functions of a single variable; introduction to integral calculus; techniques of integration. Introduction to ordinary differential equations. Polar coordinates. Complex numbers. Applications to problems in the natural sciences are emphasized.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=79593&cal=1&d=3251&s=1170&y=93",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "MA100 or permission of the department.",
+    "prerequisiteTextStatus": "requires-manual-verification"
   }
 ]
