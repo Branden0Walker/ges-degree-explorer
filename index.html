@@ -1,1 +1,362 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Geography & Environmental Studies | Degree Explorer</title><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="theme.css"></head><body><header><div class="wrap"><p class="eyebrow">WILFRID LAURIER UNIVERSITY · DEPARTMENTAL PROTOTYPE</p><h1>Geography & Environmental Studies</h1><p class="subtitle">Explore your interests. Build your four-year plan.</p></div></header><main class="wrap"><div class="notice"><strong>Advisory prototype, not an official degree audit.</strong> Course sequences are hypothetical. Check your entry-year academic calendar, prerequisites, exclusions and current LORIS timetable before registration. No student data is transmitted.</div><section class="card"><h2>1. Choose your direction</h2><div class="fields"><label>Degree program<select id="degree"></select></label><label>Area of interest<select id="path"></select></label><label>Minor or option to explore<select id="minor"><option>None</option><option>Geomatics Option</option><option>Sustainability Option</option><option>Climate Change Management Option</option><option>Geography Minor</option><option>Environmental Studies Minor</option><option>Management Minor</option></select></label><label>Find a course<input id="search" placeholder="Code or title, e.g. GG333"></label></div><p id="programInfo" class="hint"></p><p class="hint">Minors and options are exploratory only. Eligibility, overlap and credit requirements are not automatically validated.</p></section><div class="columns"><section class="card"><h2>2. Explore courses</h2><div class="row"><button id="showPath" class="secondary">Suggested pathway</button><button id="showAll" class="secondary">All courses</button></div><div id="catalog" class="scroll"></div></section><section class="card"><h2>3. Course information</h2><div id="detail" aria-live="polite">Select a course to inspect it.</div></section></div><section class="card"><div class="row"><h2>4. My four-year plan</h2><div><button id="download">Export JSON</button> <button id="print" class="secondary">Print</button> <button id="clear" class="secondary">Clear</button></div></div><div class="notice"><strong>Suggested schedules:</strong> <button id="generate">Generate four-year example</button> <span class="hint">Replaces your current selections. Unfilled elective spaces are shown separately; courses are not guaranteed to run in the suggested term.</span></div><div id="terms" class="years"></div><div id="totals" class="notice" aria-live="polite"></div></section><section class="card"><h2>5. Planning checks</h2><div id="requirements"></div><div id="audit" aria-live="polite"></div><p class="hint">A green prerequisite result applies only to individually verified rules. Course availability remains unknown unless an official timetable record has been entered. GPA, degree electives, residence rules, exclusions outside this dataset, and minors require advising review.</p></section><footer><p><a href="admin.html">Staff data editor (local export only)</a></p><p>Academic data: <a href="https://academic-calendar.wlu.ca/department.php?cal=1&amp;d=3243&amp;s=1170&amp;y=93" target="_blank" rel="noopener">2026/27 Geography calendar</a> · <a href="https://students.wlu.ca/programs/science/geography-and-environmental-studies/programs-and-courses/index.html#undergraduate" target="_blank" rel="noopener">Department programs and course offerings</a> · <a href="https://loris.wlu.ca/" target="_blank" rel="noopener">LORIS</a></p><p>Unofficial prototype. Not affiliated with the university's official registration system.</p></footer></main><script src="app.js" defer></script><script src="theme.js" defer></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Geography & Environmental Studies | Degree Explorer</title>
+
+    <!-- Website styles -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="theme.css">
+</head>
+
+<body>
+
+    <!-- ==========================================
+         WEBSITE HEADER
+         ========================================== -->
+
+    <header>
+        <div class="wrap">
+
+            <p class="eyebrow">
+                WILFRID LAURIER UNIVERSITY · DEPARTMENTAL PROTOTYPE
+            </p>
+
+            <h1>Geography & Environmental Studies</h1>
+
+            <p class="subtitle">
+                Explore your interests. Build your four-year plan.
+            </p>
+
+        </div>
+    </header>
+
+
+    <!-- ==========================================
+         MAIN WEBSITE CONTENT
+         ========================================== -->
+
+    <main class="wrap">
+
+        <!-- Advisory notice -->
+
+        <div class="notice">
+            <strong>
+                Advisory prototype, not an official degree audit.
+            </strong>
+
+            Course sequences are hypothetical. Check your entry-year
+            academic calendar, prerequisites, exclusions and current
+            LORIS timetable before registration. No student data
+            is transmitted.
+        </div>
+
+
+        <!-- ======================================
+             SECTION 1: DEGREE SELECTION
+             ====================================== -->
+
+        <section class="card">
+
+            <h2>1. Choose your direction</h2>
+
+            <div class="fields">
+
+                <!-- Degree program -->
+                <label>
+                    Degree program
+                    <select id="degree"></select>
+                </label>
+
+                <!-- Academic pathway -->
+                <label>
+                    Area of interest
+                    <select id="path"></select>
+                </label>
+
+                <!-- Minor or option -->
+                <label>
+                    Minor or option to explore
+
+                    <select id="minor">
+                        <option>None</option>
+                        <option>Geomatics Option</option>
+                        <option>Sustainability Option</option>
+                        <option>Climate Change Management Option</option>
+                        <option>Geography Minor</option>
+                        <option>Environmental Studies Minor</option>
+                        <option>Management Minor</option>
+                    </select>
+                </label>
+
+                <!-- Course search -->
+                <label>
+                    Find a course
+
+                    <input
+                        id="search"
+                        type="search"
+                        placeholder="Code or title, e.g. GG333"
+                    >
+                </label>
+
+            </div>
+
+            <!-- Program information populated by JavaScript -->
+            <p id="programInfo" class="hint"></p>
+
+            <p class="hint">
+                Minors and options are exploratory only.
+                Eligibility, overlap and credit requirements
+                are not automatically validated.
+            </p>
+
+        </section>
+
+
+        <!-- ======================================
+             SECTIONS 2 AND 3: COURSE EXPLORER
+             ====================================== -->
+
+        <div class="columns">
+
+            <!-- SECTION 2: COURSE CATALOGUE -->
+
+            <section class="card">
+
+                <h2>2. Explore courses</h2>
+
+                <div class="row">
+
+                    <button
+                        id="showPath"
+                        class="secondary"
+                        type="button"
+                    >
+                        Suggested pathway
+                    </button>
+
+                    <button
+                        id="showAll"
+                        class="secondary"
+                        type="button"
+                    >
+                        All courses
+                    </button>
+
+                </div>
+
+                <!-- Course list populated by JavaScript -->
+                <div id="catalog" class="scroll"></div>
+
+            </section>
+
+
+            <!-- SECTION 3: COURSE INFORMATION -->
+
+            <section class="card">
+
+                <h2>3. Course information</h2>
+
+                <!--
+                    Populated by app.js and course-description.js.
+
+                    Includes:
+                    - Course title and credits
+                    - Official calendar description
+                    - Lecture and laboratory hours
+                    - Prerequisites
+                    - Course offerings
+                    - Historical syllabi
+                    - Add-to-plan controls
+                -->
+
+                <div id="detail" aria-live="polite">
+                    Select a course to inspect it.
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- ======================================
+             SECTION 4: FOUR-YEAR DEGREE PLANNER
+             ====================================== -->
+
+        <section class="card">
+
+            <div class="row">
+
+                <h2>4. My four-year plan</h2>
+
+                <!-- Planner controls -->
+                <div>
+
+                    <button id="download" type="button">
+                        Export JSON
+                    </button>
+
+                    <button
+                        id="print"
+                        class="secondary"
+                        type="button"
+                    >
+                        Print
+                    </button>
+
+                    <button
+                        id="clear"
+                        class="secondary"
+                        type="button"
+                    >
+                        Clear
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Suggested degree schedules -->
+
+            <div class="notice">
+
+                <strong>Suggested schedules:</strong>
+
+                <button id="generate" type="button">
+                    Generate four-year example
+                </button>
+
+                <span class="hint">
+                    Replaces your current selections.
+                    Unfilled elective spaces are shown separately;
+                    courses are not guaranteed to run in the
+                    suggested term.
+                </span>
+
+            </div>
+
+
+            <!-- Eight-semester planner -->
+            <div id="terms" class="years"></div>
+
+
+            <!-- Credit totals -->
+            <div
+                id="totals"
+                class="notice"
+                aria-live="polite"
+            ></div>
+
+        </section>
+
+
+        <!-- ======================================
+             SECTION 5: DEGREE PLANNING CHECKS
+             ====================================== -->
+
+        <section class="card">
+
+            <h2>5. Planning checks</h2>
+
+            <!-- Program requirements -->
+            <div id="requirements"></div>
+
+            <!-- Prerequisite and scheduling audit -->
+            <div id="audit" aria-live="polite"></div>
+
+            <p class="hint">
+                A green prerequisite result applies only to
+                individually verified rules.
+
+                Course availability remains unknown unless
+                an official timetable record has been entered.
+
+                GPA, degree electives, residence rules,
+                exclusions outside this dataset, and minors
+                require advising review.
+            </p>
+
+        </section>
+
+
+        <!-- ======================================
+             WEBSITE FOOTER
+             ====================================== -->
+
+        <footer>
+
+            <!-- Administration -->
+            <p>
+                <a href="admin.html">
+                    Staff data editor (local export only)
+                </a>
+            </p>
+
+
+            <!-- Academic resources -->
+            <p>
+                Academic data:
+
+                <a
+                    href="https://academic-calendar.wlu.ca/department.php?cal=1&amp;d=3243&amp;s=1170&amp;y=93"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    2026/27 Geography calendar
+                </a>
+
+                ·
+
+                <a
+                    href="https://students.wlu.ca/programs/science/geography-and-environmental-studies/programs-and-courses/index.html#undergraduate"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Department programs and course offerings
+                </a>
+
+                ·
+
+                <a
+                    href="https://loris.wlu.ca/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    LORIS
+                </a>
+            </p>
+
+
+            <!-- Disclaimer -->
+            <p>
+                Unofficial prototype. Not affiliated with the
+                university's official registration system.
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- ==========================================
+         JAVASCRIPT
+         ========================================== -->
+
+    <!-- Main course catalogue and degree planner -->
+    <script src="app.js" defer></script>
+
+    <!-- Laurier colour theme and background settings -->
+    <script src="theme.js" defer></script>
+
+    <!-- Official calendar course descriptions -->
+    <script src="course-description.js" defer></script>
+
+</body>
+
+</html>
