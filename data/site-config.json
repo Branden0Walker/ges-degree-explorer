@@ -2,14 +2,14 @@
   "siteTitle": "Geography & Environmental Studies",
   "subtitle": "Explore your interests. Build your four-year plan.",
   "theme": {
-    "primary": "#55008C",
-    "secondary": "#3B6B59",
-    "accent": "#E4B645",
-    "background": "#F6F4F9",
-    "card": "#FFFFFF",
-    "text": "#24313C",
-    "muted": "#52606D",
-    "border": "#D8D2DF"
+    "primary": "#590094",
+    "secondary": "#3b6b59",
+    "accent": "#e4b645",
+    "background": "#f6f4f9",
+    "card": "#ffffff",
+    "text": "#24313c",
+    "muted": "#52606d",
+    "border": "#d8d2df"
   },
   "backgroundImage": {
     "enabled": true,
@@ -18,6 +18,6 @@
     "position": "center top",
     "repeat": "repeat",
     "attachment": "fixed",
-    "cardOpacity": 0.94
+    "cardOpacity": 0.8
   }
 }
