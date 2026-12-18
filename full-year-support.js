@@ -25,22 +25,63 @@
  generateExample=function(){
    if(plan.flat().length&&!confirm('Replace your current plan with a suggested four-year example?'))return;
    const prog=programs.find(p=>p.id===document.getElementById('degree').value);if(!prog)return;
-   const name=(prog.name||'').toLowerCase(),id=(prog.id||'').toLowerCase();
-   const matches=tag=>tag==='BSc'?(/bsc|bachelor of science/.test(name+' '+id)):tag==='BA Geography'?(/geography/.test(name+' '+id)&&/\bba\b|arts/.test(name+' '+id)):name.includes(tag.toLowerCase());
-   const base=templates.coreByProgram?.[prog.id]||[];
-   const suggestions=paths[document.getElementById('path').value]||[];
+   const label=((prog.name||'')+' '+(prog.id||'')).toLowerCase();
+   const matches=tag=>tag==='BSc'?(/bsc|bachelor of science/.test(label)):tag==='BA Geography'?(/geography/.test(label)&&/\bba\b|arts/.test(label)):label.includes(tag.toLowerCase());
    const preferred=Object.keys(extras.courses||{}).filter(code=>isFull(code)&&by[code]&&extra(code).suggestedPrograms?.some(matches));
-   const next=Array.from({length:8},()=>[]),unplaced=[];
+   const base=templates.coreByProgram?.[prog.id]||[],suggestions=paths[document.getElementById('path').value]||[];
+   const priority=code=>{if(['ES110','GG101','GG102','GL101','GL102','MA100','MA101','CP102','CP104'].includes(code))return 0;if(['GESC251','GESC254','GESC258','GESC290','GG260','GG270','GG281','GG282','ES296','ES297'].includes(code))return 2;if(['GG369','GESC399','ES392'].includes(code))return 4;return Number((code.match(/\d/)||['3'])[0])>=4?6:4};
+   const next=Array.from({length:8},()=>[]),failures=[],autoAdded=new Set();
    const load=i=>next[i].reduce((n,k)=>n+partCredits(k),0);
-   const earlier=x=>next.some((arr,j)=>j<current&&arr.includes(x));let current=0;
-   const ruleOK=x=>!x||(typeof x==='string'?earlier(x):Array.isArray(x)?x.every(ruleOK):typeof x==='object'&&(!x.all||x.all.every(ruleOK))&&(!x.any||x.any.some(ruleOK)));
-   const fits=(code,i)=>{const c=by[code];current=i;return termAllowed(code,i)&&load(i)+partCredits(code)<=2.5&&(c.prerequisiteStatus!=='verified'||ruleOK(c.prerequisites))};
-   // Reserve recommended full-year courses before optional electives.
-   for(const code of preferred){let done=false;for(const i of [6,4,2,0]){if(fits(code,i)&&termAllowed(code,i+1)&&load(i+1)+partCredits(code)<=2.5){next[i].push(code);next[i+1].push(code);done=true;break}}if(!done)unplaced.push(code+' (preferred full-year course)')}
-   const unique=[...new Set([...base,...suggestions])].filter(code=>by[code]&&!preferred.includes(code));
-   const priority=code=>{if(['ES110','GG101','GG102','GL101','GL102','MA100','MA101','CP102','CP104','DATA100','BI111','CH110','CH111','ENVX120'].includes(code))return 0;if(['GESC251','GESC254','GESC258','GESC290','GG260','GG270','GG281','GG282','ES296','ES297','ENVX240'].includes(code))return 2;if(['GG369','GESC399','ES392','ENVX340'].includes(code))return 4;return Number((code.match(/\d/)||['3'])[0])>=4?6:4};
-   for(const code of unique.sort((a,b)=>priority(a)-priority(b))){let done=false;for(let i=priority(code);i<8;i++){if(isFull(code)){if(i%2||i+1>=8||!fits(code,i)||!termAllowed(code,i+1)||load(i+1)+partCredits(code)>2.5)continue;next[i].push(code);next[i+1].push(code);done=true;break}if(fits(code,i)){next[i].push(code);done=true;break}}if(!done)unplaced.push(code)}
-   plan=next;renderPlan();renderDetail();const msg=preferred.length?'Preferred full-year suggestions considered: '+preferred.join(', ')+'. ':'No preferred full-year courses configured for this program. ';document.getElementById('totals').append(el('p',msg+(unplaced.length?'Not placed: '+unplaced.join(', '):'All selected suggestions placed.')+' Verify official offerings and unreviewed prerequisites.','hint'));
+   const placed=code=>next.some(arr=>arr.includes(code));
+   const firstTerm=code=>next.findIndex(arr=>arr.includes(code));
+   const canPlace=(code,i)=>{if(!by[code]||!termAllowed(code,i)||load(i)+partCredits(code)>2.5+1e-8)return false;if(isFull(code)&&(i%2||i+1>=8||!termAllowed(code,i+1)||load(i+1)+partCredits(code)>2.5+1e-8))return false;return true};
+   const put=(code,i)=>{next[i].push(code);if(isFull(code))next[i+1].push(code)};
+   // All mutations made while placing a target are rolled back together on failure.
+   function schedule(code,latest,stack,dependency){
+     if(placed(code))return firstTerm(code)<latest;
+     if(!by[code])return false;
+     if(stack.includes(code))return false; // circular prerequisite
+     const c=by[code],branch=[...stack,code];
+     // Missing/unverified prerequisite rules cannot safely be inferred.
+     const rule=c.prerequisiteStatus==='verified'?c.prerequisites:null;
+     const ruleFor=(r,before)=>{
+       if(!r)return true;
+       if(typeof r==='string')return schedule(r,before,branch,true);
+       if(Array.isArray(r))return r.every(x=>ruleFor(x,before));
+       if(typeof r!=='object')return false;
+       if(Object.keys(r).some(k=>!['all','any'].includes(k)))return false;
+       if(r.all&&!r.all.every(x=>ruleFor(x,before)))return false;
+       if(r.any?.length){
+         let success=false;
+         for(const alternative of r.any){
+           const snap=next.map(a=>a.slice()),old=new Set(autoAdded);
+           if(ruleFor(alternative,before)){success=true;break}
+           snap.forEach((a,j)=>next[j]=a);autoAdded.clear();old.forEach(x=>autoAdded.add(x));
+         }
+         if(!success)return false;
+       }
+       return true;
+     };
+     const preferredStart=isFull(code)?6:priority(code);
+     const candidates=[];
+     for(let i=Math.min(preferredStart,latest-1);i>=0;i--)if(canPlace(code,i))candidates.push(i);
+     // For normal courses, prefer early eligible semesters; thesis prefers Year 4.
+     if(!isFull(code))candidates.reverse();
+     for(const i of candidates){
+       const snap=next.map(a=>a.slice()),old=new Set(autoAdded);
+       if(ruleFor(rule,i)&&canPlace(code,i)){
+         put(code,i);if(dependency)autoAdded.add(code);return true;
+       }
+       snap.forEach((a,j)=>next[j]=a);autoAdded.clear();old.forEach(x=>autoAdded.add(x));
+     }
+     return false;
+   }
+   // Preferred thesis/research courses first, so dependencies get reserved before electives.
+   const targets=[...new Set([...preferred,...base,...suggestions])].filter(code=>by[code]);
+   for(const code of targets){if(placed(code))continue;if(!schedule(code,8,[],false))failures.push(code)}
+   plan=next;renderPlan();renderDetail();
+   const summary='Preferred full-year suggestions: '+(preferred.join(', ')||'none')+'. Auto-added prerequisites: '+([...autoAdded].join(', ')||'none')+'. '+(failures.length?'Could not schedule: '+failures.join(', ')+'. ':'')+'Unverified prerequisites and actual future offerings still require review.';
+   document.getElementById('totals').append(el('p',summary,'hint'));
  };
  // Avoid stale functions captured by initSelectors: handlers resolve global functions at click time.
  fetch('data/course-extras.json').then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(x=>{extras=x;renderDetail();renderPlan()}).catch(e=>console.warn('Course extras unavailable:',e.message));
