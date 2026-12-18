@@ -2,9 +2,22 @@
   "courses": {
     "GESC450": {
       "duration": "full-year",
-      "termSequence": ["Fall", "Winter"],
-      "suggestedPrograms": ["BSc", "BA Geography"],
+      "termSequence": [
+        "Fall",
+        "Winter"
+      ],
+      "suggestedPrograms": [
+        "BSc",
+        "BA Geography"
+      ],
       "image": "",
+      "imageAlt": ""
+    },
+    "GG333": {
+      "duration": "single",
+      "termSequence": [],
+      "suggestedPrograms": [],
+      "image": "GG333-icon.png",
       "imageAlt": ""
     }
   },
