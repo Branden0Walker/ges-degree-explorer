@@ -204,13 +204,17 @@
     "title": "Fundamentals of Planning for Climate Change",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79200",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "ES110"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -229,13 +233,17 @@
     "title": "Vulnerability and Adaptation to Climate Change",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79201",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "ES110"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -254,13 +262,17 @@
     "title": "Climate Change Project Management",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79202",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "ES110"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -277,13 +289,17 @@
     "title": "Greenhouse Gas Accounting",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79203",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "ES110"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -368,16 +384,16 @@
     "code": "ENVX120",
     "title": "Environmental Science Core I",
     "credits": 0.5,
-    "calendarUrl": "",
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=82011&cal=1&d=3261&s=1170&y=93",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
       "source": "",
@@ -388,16 +404,20 @@
     "code": "ENVX240",
     "title": "Environmental Science Core II",
     "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=82012&cal=1&d=3261&s=1170&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "ENVX120"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
       "source": "",
@@ -408,16 +428,20 @@
     "code": "ENVX340",
     "title": "Environmental Science Core III",
     "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=82013&cal=1&d=3261&s=1170&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "ENVX240"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
       "source": "",
@@ -428,17 +452,21 @@
     "code": "ENVX460",
     "title": "Environmental Science Capstone",
     "credits": 1,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=82014&cal=1&d=3261&s=1170&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "ENVX340"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
-      "lecture": null,
-      "lab": null,
+      "lecture": 1.5,
+      "lab": 6,
       "tutorial": null,
       "source": "",
       "verified": false
@@ -478,7 +506,7 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -494,16 +522,16 @@
     "code": "ES297",
     "title": "Climate Change and Collective Action",
     "credits": 0.5,
-    "calendarUrl": "",
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79114&cal=1&d=3242&s=1170&y=93",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
       "source": "",
@@ -514,16 +542,20 @@
     "code": "ES371",
     "title": "Indigenous Ecological Knowledge",
     "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79111&cal=1&d=3242&s=1170&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "ES110"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
       "source": "",
@@ -534,16 +566,20 @@
     "code": "ES392",
     "title": "Environmental Impact Assessment",
     "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79089&cal=1&d=3242&s=1170&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "ES110"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
       "source": "",
@@ -554,16 +590,20 @@
     "code": "ES393",
     "title": "Environmental Migration",
     "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79095&cal=1&d=3242&s=1170&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "ES110"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
       "source": "",
@@ -575,13 +615,15 @@
     "title": "Our Digital Earth",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79197",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": []
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -598,13 +640,15 @@
     "title": "Cartography",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79129",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": []
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 2,
       "lab": 2,
@@ -631,7 +675,7 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "calendar-summarized",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": 2,
@@ -649,13 +693,17 @@
     "title": "Geographical Research Methods",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79133",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GESC254"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": 2,
@@ -674,13 +722,19 @@
     "title": "Natural Resources Management",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79143",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG101",
+        "GG102",
+        "ES110"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -699,13 +753,18 @@
     "title": "Development and the Environment",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79149",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG102",
+        "ES110"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
@@ -724,13 +783,17 @@
     "title": "Water, Equity, and Sustainability",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79122",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "ES110"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -749,13 +812,17 @@
     "title": "Research Methods and Thesis Preparation",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79150",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GESC258"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -772,13 +839,18 @@
     "title": "Global Food Systems",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79186",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG102",
+        "ES110"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -795,13 +867,17 @@
     "title": "Wildlife and Resource Management",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79164",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "ES110"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -820,13 +896,17 @@
     "title": "Political Ecology: Nature, Society and Space",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79167",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "ES110"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
@@ -870,13 +950,19 @@
     "title": "Third Year Field Studies",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79170",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GESC251",
+        "GESC254",
+        "GESC258"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -895,13 +981,17 @@
     "title": "Degrowth: Alternative Development",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79198",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "ES110"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -917,13 +1007,17 @@
     "title": "Thesis",
     "credits": 1,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79171",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GESC360"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
@@ -967,13 +1061,17 @@
     "title": "Capstone Nature Conservation",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=81985",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GESC398"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -990,13 +1088,18 @@
     "title": "Food Systems",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79199",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "ES110",
+        "GESC362"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -1013,13 +1116,17 @@
     "title": "Problems in Land Resources Management",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79188",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GESC290"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -1036,13 +1143,17 @@
     "title": "Northern Resources and Environments",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79181",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GESC290"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
@@ -1059,13 +1170,15 @@
     "title": "Development of Environmental Thought",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=81975",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": []
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -1084,15 +1197,17 @@
     "title": "Introduction to Physical Geography",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79124",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": []
+    },
     "exclusions": [
       "GG100"
     ],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "calendar-summarized",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 2,
       "lab": 2,
@@ -1110,13 +1225,15 @@
     "title": "Introduction to Human Geography",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79125",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": []
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 2,
       "lab": 2,
@@ -1133,13 +1250,15 @@
     "title": "Canada",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79128",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": []
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
@@ -1156,13 +1275,17 @@
     "title": "Geographies of Consumption and the Global Economy",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79134",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG102"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -1179,13 +1302,15 @@
     "title": "Powering Earth",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79135",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": []
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -1202,13 +1327,17 @@
     "title": "Experiencing the City",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79136",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG102"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -1227,13 +1356,17 @@
     "title": "Cultural Geographies",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79137",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG102"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
@@ -1252,13 +1385,15 @@
     "title": "Sex, Death and the City: Population Geography",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79139",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": []
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -1298,13 +1433,17 @@
     "title": "Atmosphere and Hydrosphere",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79141",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG101"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 2,
       "lab": 2,
@@ -1353,13 +1492,15 @@
     "title": "Geography of Tourism",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79144",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": []
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
@@ -1386,7 +1527,7 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "calendar-summarized",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 1,
       "lab": 3,
@@ -1428,13 +1569,18 @@
     "title": "Coastal Processes and Landforms",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79145",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG281",
+        "GG282"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
@@ -1451,13 +1597,17 @@
     "title": "Thematic Cartography and Geovisualization",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79147",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GESC251"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 2,
       "lab": 2,
@@ -1474,13 +1624,18 @@
     "title": "The Canadian North",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79184",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG101",
+        "GG102"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -1497,13 +1652,18 @@
     "title": "Remote Sensing for Geography and Environmental Studies",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79148",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GESC254",
+        "GESC258"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 2,
       "lab": 2,
@@ -1520,13 +1680,18 @@
     "title": "Spatial Analysis",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79151",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GESC254",
+        "GESC258"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 1.5,
       "lab": 1.5,
@@ -1543,13 +1708,17 @@
     "title": "Geographies of Labour and Migration in the Global Economy",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79152",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG260"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -1566,13 +1735,17 @@
     "title": "Canadian Urban Spaces",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79153",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG102"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
@@ -1589,13 +1762,17 @@
     "title": "Urban Spatial Analysis",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79154",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG260"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -1612,13 +1789,17 @@
     "title": "Geographies of Human Development",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79155",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG102"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
@@ -1637,13 +1818,17 @@
     "title": "Computer Applications in Geography",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79156",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GESC258"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
@@ -1671,7 +1856,7 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "calendar-summarized",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 2,
       "lab": 2,
@@ -1699,7 +1884,7 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "calendar-summarized",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
@@ -1717,13 +1902,18 @@
     "title": "Fluvial Geomorphology",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79160",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG281",
+        "GG282"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 2,
       "lab": 1,
@@ -1740,13 +1930,18 @@
     "title": "Glacial Processes and Landforms",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79161",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG281",
+        "GG282"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 2,
       "lab": 1,
@@ -1765,13 +1960,17 @@
     "title": "Natural Environments",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79162",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG281"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
@@ -1788,13 +1987,17 @@
     "title": "Catchment and Global Biogeochemistry",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79192",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG281"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -1811,13 +2014,17 @@
     "title": "Climate Change",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79163",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG281"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 3,
       "lab": null,
@@ -1834,13 +2041,17 @@
     "title": "Geography of Recreation",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79165",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG260"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
@@ -1857,13 +2068,17 @@
     "title": "Geography of Tourism Marketing",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79166",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG294"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
@@ -1880,13 +2095,18 @@
     "title": "Natural Hazards",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79168",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GESC231",
+        "GG281"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
@@ -1926,13 +2146,17 @@
     "title": "Seminar in Urban Geography",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79174",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG365"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
@@ -1949,13 +2173,19 @@
     "title": "Advanced Spatial Analysis",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79175",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GESC254",
+        "GESC258",
+        "GG361"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 1.5,
       "lab": 1.5,
@@ -1972,13 +2202,17 @@
     "title": "Advanced Geographical Information Systems",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79176",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG369"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
@@ -2018,13 +2252,18 @@
     "title": "Seminar on Cold Regions",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79179",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG281",
+        "GG282"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
@@ -2043,13 +2282,17 @@
     "title": "Paleoclimatology",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79190",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "GG281"
+      ]
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
@@ -2089,13 +2332,15 @@
     "title": "The Anatomy of Earth",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79204&cal=1&d=3244&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": []
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": 2,
       "lab": 2,
@@ -2111,9 +2356,11 @@
     "code": "GL102",
     "title": "The Surface of Earth",
     "credits": 0.5,
-    "calendarUrl": "",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79205&cal=1&d=3244&s=1170&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": []
+    },
     "exclusions": [],
     "syllabi": [],
     "description": "",
