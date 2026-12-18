@@ -1,6 +1,232 @@
 {
   "academicYear": "2026-2027",
   "lastVerified": "2026-12-15",
+  "termPatterns": {
+    "CLIM202": [
+      "Fall"
+    ],
+    "CLIM210": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "CLIM302": [
+      "Fall"
+    ],
+    "CLIM404": [
+      "Winter"
+    ],
+    "ES110": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "ES274": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "ES275": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "ES295": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "ES296": [
+      "Fall"
+    ],
+    "ES297": [
+      "Winter"
+    ],
+    "ES355": [
+      "Fall"
+    ],
+    "ES371": [
+      "Fall"
+    ],
+    "ES392": [
+      "Fall"
+    ],
+    "ES496": [
+      "Fall"
+    ],
+    "GESC151": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "GESC231": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "GESC251": [
+      "Fall"
+    ],
+    "GESC254": [
+      "Fall"
+    ],
+    "GESC258": [
+      "Winter"
+    ],
+    "GESC290": [
+      "Winter"
+    ],
+    "GESC360": [
+      "Winter"
+    ],
+    "GESC362": [
+      "Winter"
+    ],
+    "GESC391": [
+      "Fall",
+      "Winter"
+    ],
+    "GESC395": [
+      "Winter"
+    ],
+    "GESC398": [
+      "Fall",
+      "Winter"
+    ],
+    "GESC399": [
+      "Fall"
+    ],
+    "GESC451": [
+      "Fall"
+    ],
+    "GESC465": [
+      "Fall",
+      "Winter"
+    ],
+    "GESC466": [
+      "Fall"
+    ],
+    "GESC494": [
+      "Fall"
+    ],
+    "GESC498": [
+      "Winter"
+    ],
+    "GG101": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "GG102": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "GG250": [
+      "Winter"
+    ],
+    "GG260": [
+      "Fall"
+    ],
+    "GG265": [
+      "Fall"
+    ],
+    "GG270": [
+      "Fall"
+    ],
+    "GG271": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "GG281": [
+      "Fall"
+    ],
+    "GG282": [
+      "Winter"
+    ],
+    "GG294": [
+      "Fall"
+    ],
+    "GG333": [
+      "Fall"
+    ],
+    "GG336": [
+      "Fall"
+    ],
+    "GG351": [
+      "Winter"
+    ],
+    "GG354": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "GG355": [
+      "Fall"
+    ],
+    "GG361": [
+      "Fall"
+    ],
+    "GG365": [
+      "Winter"
+    ],
+    "GG366": [
+      "Fall"
+    ],
+    "GG367": [
+      "Fall"
+    ],
+    "GG368": [
+      "Winter"
+    ],
+    "GG369": [
+      "Winter"
+    ],
+    "GG381": [
+      "Winter"
+    ],
+    "GG389": [
+      "Winter"
+    ],
+    "GG468": [
+      "Winter"
+    ],
+    "GG469": [
+      "Fall"
+    ],
+    "GG481": [
+      "Winter"
+    ],
+    "GG486": [
+      "Fall",
+      "Winter"
+    ],
+    "GG489": [
+      "Fall",
+      "Winter"
+    ],
+    "GL101": [
+      "Fall"
+    ],
+    "GL102": [
+      "Winter"
+    ]
+  },
+  "onlineAnyTerm": [
+    "CLIM210",
+    "ES110",
+    "ES274",
+    "ES275",
+    "ES295",
+    "GESC151",
+    "GESC231",
+    "GG101",
+    "GG102",
+    "GG271",
+    "GG354"
+  ],
+  "patternSource": "GES-courses-term.xlsx, 2026-27 Term column; planning pattern only, not a future timetable guarantee",
   "records": [
     {
       "code": "GG281",
@@ -21,5 +247,5 @@
       "verifiedOn": "2026-12-15"
     }
   ],
-  "note": "No confirmed timetable imported. Do not interpret missing records as not offered."
+  "note": "Existing historical records preserved. Unlisted courses have unknown term availability. Online permits any term for planning."
 }
