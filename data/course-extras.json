@@ -1,0 +1,12 @@
+{
+  "courses": {
+    "GESC450": {
+      "duration": "full-year",
+      "termSequence": ["Fall", "Winter"],
+      "suggestedPrograms": ["BSc", "BA Geography"],
+      "image": "",
+      "imageAlt": ""
+    }
+  },
+  "note": "Confirm official GESC450 credits and prerequisites in courses.json. Full-year credit split uses half of the existing total credits in each semester."
+}
