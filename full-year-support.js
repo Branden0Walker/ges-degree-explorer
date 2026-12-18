@@ -29,7 +29,16 @@
    const matches=tag=>tag==='BSc'?(/bsc|bachelor of science/.test(label)):tag==='BA Geography'?(/geography/.test(label)&&/\bba\b|arts/.test(label)):label.includes(tag.toLowerCase());
    const preferred=Object.keys(extras.courses||{}).filter(code=>isFull(code)&&by[code]&&extra(code).suggestedPrograms?.some(matches));
    const base=templates.coreByProgram?.[prog.id]||[],suggestions=paths[document.getElementById('path').value]||[];
-   const priority=code=>{if(['ES110','GG101','GG102','GL101','GL102','MA100','MA101','CP102','CP104'].includes(code))return 0;if(['GESC251','GESC254','GESC258','GESC290','GG260','GG270','GG281','GG282','ES296','ES297'].includes(code))return 2;if(['GG369','GESC399','ES392'].includes(code))return 4;return Number((code.match(/\d/)||['3'])[0])>=4?6:4};
+   // Keep each course in its nominal academic year or later, never earlier.
+   // Administrators can explicitly override a course's earliest year in course-extras.json.
+   const earliest=code=>{
+     const override=Number(extra(code).earliestYear);
+     if(Number.isInteger(override)&&override>=1&&override<=4)return (override-1)*2;
+     const digits=String(code).match(/\d{3,4}/);
+     if(!digits)return 0;
+     const level=Number(digits[0][0]);
+     return level>=1&&level<=4?(level-1)*2:0;
+   };
    const next=Array.from({length:8},()=>[]),failures=[],autoAdded=new Set();
    const load=i=>next[i].reduce((n,k)=>n+partCredits(k),0);
    const placed=code=>next.some(arr=>arr.includes(code));
@@ -62,9 +71,8 @@
        }
        return true;
      };
-     const preferredStart=isFull(code)?6:priority(code);
      const candidates=[];
-     for(let i=Math.min(preferredStart,latest-1);i>=0;i--)if(canPlace(code,i))candidates.push(i);
+     for(let i=latest-1;i>=earliest(code);i--)if(canPlace(code,i))candidates.push(i);
      // For normal courses, prefer early eligible semesters; thesis prefers Year 4.
      if(!isFull(code))candidates.reverse();
      for(const i of candidates){
