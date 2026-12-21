@@ -634,12 +634,234 @@
     ]
   },
   {
-    "id": "bsc-archaeology-geography",
-    "name": "Honours BSc Archaeology and Heritage Studies and Geography",
-    "calendarUrl": "https://academic-calendar.wlu.ca/program.php?cal=1&d=3209&p=7413&s=1169&y=93",
-    "creditTarget": 20,
-    "coreExamplesNote": "Required named courses only; electives, thesis choice, and field school are additional requirements.",
-    "requiredCourses": [
+  "id": "bsc-archaeology-geography",
+  "name": "Honours BSc Archaeology and Heritage Studies and Geography",
+  "calendarUrl": "https://academic-calendar.wlu.ca/program.php?cal=1&d=3209&p=7413&s=1169&y=93",
+  "creditTarget": 20,
+  "coreExamples": [
+    "AR101",
+    "AR102",
+    "GG101",
+    "GG102",
+    "GL101",
+    "GL102",
+    "MA100",
+    "MA101",
+    "GESC251",
+    "GESC254",
+    "GESC258",
+    "GG281",
+    "GG282",
+    "AR219",
+    "AR336",
+    "AR344"
+  ],
+  "requiredCourses": [
+    "AR101",
+    "AR102",
+    "GG101",
+    "GG102",
+    "GL101",
+    "GL102",
+    "MA100",
+    "MA101",
+    "GESC251",
+    "GESC254",
+    "GESC258",
+    "GG281",
+    "GG282",
+    "AR219",
+    "AR336",
+    "AR344"
+  ],
+  "coreExamplesNote": "Required named courses only. AR219 is 1.0 credit in summer; electives and thesis alternatives are separate.",
+  "requirementsStatus": "2026/27 calendar-based; field school, thesis choice, GPA and no-double-counting require separate planner rules",
+  "seniorMinimum": 14,
+  "juniorMaximum": 6,
+  "requirementGroups": [
+    {
+      "id": "y1-bio-chem",
+      "name": "Year 1 Biology or Chemistry",
+      "credits": 1,
+      "eligibleCodes": [
+        "BI110",
+        "BI111",
+        "CH110",
+        "CH111"
+      ],
+      "note": "1.0 credit from listed courses."
+    },
+    {
+      "id": "y2-arch",
+      "name": "Year 2 Archaeology",
+      "credits": 1,
+      "eligibleCodes": [
+        "AR203",
+        "AR217",
+        "AR222",
+        "AR228",
+        "AR229",
+        "AR246",
+        "AR250",
+        "AR252"
+      ]
+    },
+    {
+      "id": "y2-science",
+      "name": "Year 2 Biology, Chemistry or Mathematics",
+      "credits": 0.5,
+      "eligiblePrefixes": [
+        "BI",
+        "CH",
+        "MA"
+      ],
+      "note": "Select 0.5 credit from eligible department courses; do not reuse a course."
+    },
+    {
+      "id": "y3-science",
+      "name": "Year 3 Biology, Chemistry or Mathematics",
+      "credits": 0.5,
+      "eligiblePrefixes": [
+        "BI",
+        "CH",
+        "MA"
+      ],
+      "note": "Select 0.5 credit from eligible department courses; do not reuse a course."
+    },
+    {
+      "id": "y3-methods",
+      "name": "Year 3 Geography Methods",
+      "credits": 1,
+      "eligibleCodes": [
+        "GG333",
+        "GG351",
+        "GG355",
+        "GESC360",
+        "GG361",
+        "GG368",
+        "GG369",
+        "GG380",
+        "GG469"
+      ]
+    },
+    {
+      "id": "y3-physical",
+      "name": "Year 3 Physical Geography",
+      "credits": 1,
+      "eligibleCodes": [
+        "GG335",
+        "GG336",
+        "GG381",
+        "GG382",
+        "GG384",
+        "GG385",
+        "GG387",
+        "GG389",
+        "GESC395",
+        "GG396",
+        "GESC399",
+        "GG480",
+        "GG481",
+        "GG486",
+        "GG489"
+      ]
+    },
+    {
+      "id": "y3-arch",
+      "name": "Year 3 Archaeology",
+      "credits": 1.5,
+      "eligibleCodes": [
+        "AR333",
+        "AR341",
+        "AR342",
+        "AR364",
+        "AR370",
+        "AR452",
+        "AR453",
+        "AR470",
+        "AR471"
+      ]
+    },
+    {
+      "id": "y4-geo",
+      "name": "Year 4 Geography",
+      "credits": 1.5,
+      "eligibleCodes": [
+        "GG333",
+        "GG335",
+        "GG336",
+        "GG351",
+        "GG355",
+        "GG361",
+        "GG368",
+        "GG369",
+        "GG380",
+        "GG381",
+        "GG382",
+        "GG383",
+        "GG384",
+        "GG385",
+        "GG386",
+        "GG387",
+        "GG388",
+        "GG389",
+        "GG395",
+        "GG396",
+        "GESC399",
+        "GG469",
+        "GG480",
+        "GG481",
+        "GG486",
+        "GG489"
+      ]
+    },
+    {
+      "id": "y4-arch",
+      "name": "Year 4 Archaeology",
+      "credits": 1.5,
+      "eligibleCodes": [
+        "AR333",
+        "AR341",
+        "AR342",
+        "AR364",
+        "AR370",
+        "AR452",
+        "AR453",
+        "AR470",
+        "AR471"
+      ]
+    },
+    {
+      "id": "y4-senior-science",
+      "name": "Year 4 senior Biology, Chemistry or Mathematics",
+      "credits": 0.5,
+      "eligiblePrefixes": [
+        "BI",
+        "CH",
+        "MA"
+      ],
+      "minLevel": 300
+    },
+    {
+      "id": "y4-elective",
+      "name": "Year 4 degree elective",
+      "credits": 0.5,
+      "note": "Any approved elective; planner must handle unrestricted group."
+    },
+    {
+      "id": "y4-capstone",
+      "name": "Year 4 thesis pathway: GESC450 OR AR460 and AR462",
+      "credits": 1,
+      "eligibleCodes": [
+        "GESC450",
+        "AR460",
+        "AR462"
+      ],
+      "note": "Alternative bundles. Must take GESC450 OR BOTH AR460 and AR462; cannot be enforced by simple eligibleCodes matching."
+    }
+  ],
+  "requiredCoursesByYear": {
+    "1": [
       "AR101",
       "AR102",
       "GG101",
@@ -647,218 +869,35 @@
       "GL101",
       "GL102",
       "MA100",
-      "MA101",
+      "MA101"
+    ],
+    "2": [
       "GESC251",
       "GESC254",
       "GESC258",
       "GG281",
       "GG282",
-      "AR219",
+      "AR219"
+    ],
+    "3": [
       "AR336",
       "AR344"
     ],
-    "coreExamples": [
-      "AR101",
-      "AR102",
-      "GG101",
-      "GG102",
-      "GL101",
-      "GL102",
-      "MA100",
-      "MA101",
-      "GESC251",
-      "GESC254",
-      "GESC258",
-      "GG281",
-      "GG282",
-      "AR219",
-      "AR336",
-      "AR344"
+    "4": []
+  },
+  "capstoneOptions": [
+    [
+      "GESC450"
     ],
-    "requirementsStatus": "2026/2027 calendar-based summary; thesis alternatives, field school, credit distribution and GPA require manual audit",
-    "seniorMinimum": 14,
-    "juniorMaximum": 6,
-    "requirementGroups": [
-      {
-        "id": "y1-bio-chem",
-        "name": "Year 1 Biology or Chemistry",
-        "credits": 1,
-        "eligibleCodes": [
-          "BI110",
-          "BI111",
-          "CH110",
-          "CH111"
-        ],
-        "note": "1.0 credit from listed courses; verify combinations and prerequisites."
-      },
-      {
-        "id": "y2-arch",
-        "name": "Year 2 Archaeology electives",
-        "credits": 1,
-        "eligibleCodes": [
-          "AR203",
-          "AR217",
-          "AR222",
-          "AR228",
-          "AR229",
-          "AR246",
-          "AR250",
-          "AR252"
-        ]
-      },
-      {
-        "id": "y2-science",
-        "name": "Year 2 Biology, Chemistry or Mathematics",
-        "credits": 0.5,
-        "eligiblePrefixes": [
-          "BI",
-          "CH",
-          "MA"
-        ],
-        "note": "0.5 credit in Biology, Chemistry, or Mathematics; planner prefix matching may include courses not approved for this requirement."
-      },
-      {
-        "id": "y3-geo-methods",
-        "name": "Year 3 Geography methods",
-        "credits": 1,
-        "eligibleCodes": [
-          "GG333",
-          "GG351",
-          "GG355",
-          "GESC360",
-          "GG361",
-          "GG368",
-          "GG369",
-          "GG380",
-          "GG469"
-        ]
-      },
-      {
-        "id": "y3-physical",
-        "name": "Year 3 Physical Geography",
-        "credits": 1,
-        "eligibleCodes": [
-          "GG335",
-          "GG336",
-          "GG381",
-          "GG382",
-          "GG384",
-          "GG385",
-          "GG387",
-          "GG389",
-          "GESC395",
-          "GG396",
-          "GESC399",
-          "GG480",
-          "GG481",
-          "GG486",
-          "GG489"
-        ]
-      },
-      {
-        "id": "y3-arch",
-        "name": "Year 3 Archaeology electives",
-        "credits": 1.5,
-        "eligibleCodes": [
-          "AR333",
-          "AR341",
-          "AR342",
-          "AR364",
-          "AR370",
-          "AR452",
-          "AR453",
-          "AR470",
-          "AR471"
-        ]
-      },
-      {
-        "id": "y3-science",
-        "name": "Year 3 Biology, Chemistry or Mathematics",
-        "credits": 0.5,
-        "eligiblePrefixes": [
-          "BI",
-          "CH",
-          "MA"
-        ]
-      },
-      {
-        "id": "y4-geo",
-        "name": "Year 4 Geography electives",
-        "credits": 1.5,
-        "eligibleCodes": [
-          "GG333",
-          "GG335",
-          "GG336",
-          "GG351",
-          "GG355",
-          "GG361",
-          "GG368",
-          "GG369",
-          "GG380",
-          "GG381",
-          "GG382",
-          "GG383",
-          "GG384",
-          "GG385",
-          "GG386",
-          "GG387",
-          "GG388",
-          "GG389",
-          "GG395",
-          "GG396",
-          "GESC399",
-          "GG469",
-          "GG480",
-          "GG481",
-          "GG486",
-          "GG489"
-        ]
-      },
-      {
-        "id": "y4-arch",
-        "name": "Year 4 Archaeology electives",
-        "credits": 1.5,
-        "eligibleCodes": [
-          "AR333",
-          "AR341",
-          "AR342",
-          "AR364",
-          "AR370",
-          "AR452",
-          "AR453",
-          "AR470",
-          "AR471"
-        ]
-      },
-      {
-        "id": "y4-senior-science",
-        "name": "Year 4 senior Biology, Chemistry or Mathematics",
-        "credits": 0.5,
-        "eligiblePrefixes": [
-          "BI",
-          "CH",
-          "MA"
-        ],
-        "minLevel": 300,
-        "note": "Must be senior credit; verify individual course eligibility."
-      },
-      {
-        "id": "y4-free-elective",
-        "name": "Year 4 free elective",
-        "credits": 0.5,
-        "note": "Any approved degree elective; no prefix restriction. Empty eligibility fields require special handling in planner."
-      },
-      {
-        "id": "y4-thesis-choice",
-        "name": "Year 4 thesis choice: GESC450 OR AR460 and AR462",
-        "credits": 1,
-        "eligibleCodes": [
-          "GESC450",
-          "AR460",
-          "AR462"
-        ],
-        "note": "CRITICAL: alternative bundles, not any two eligible half-credit courses. Choose GESC450 (full-year) OR both AR460 and AR462. This group cannot enforce that logic alone; implement a custom choice rule or manual audit."
-      }
+    [
+      "AR460",
+      "AR462"
+    ]
+  ],
+  "fieldSchoolRequired": true,
+  "progressionNotes": "Year 2: GPA >=5.00 in GG101/GG102 and AR101/AR102 groups, overall >=4.00. Later progression overall >=4.00. Graduation GG >=7.00, AR >=7.00, overall >=5.00."
+}
+
     ]
   }
 ]
