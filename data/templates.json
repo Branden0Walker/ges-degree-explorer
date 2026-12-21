@@ -86,7 +86,25 @@
       "ENVX240",
       "ENVX340",
       "ENVX460"
-    ]
+    ],
+    "bsc-archaeology-geography": [
+  "AR101",
+  "AR102",
+  "GG101",
+  "GG102",
+  "GL101",
+  "GL102",
+  "MA100",
+  "MA101",
+  "GESC251",
+  "GESC254",
+  "GESC258",
+  "GG281",
+  "GG282",
+  "AR219",
+  "AR336",
+  "AR344"
+]
   },
   "notes": "Templates place mandatory core courses and recommended pathway courses into suggested year bands, with remaining spaces explicitly left as elective placeholders. Semester offerings are unverified."
 }
