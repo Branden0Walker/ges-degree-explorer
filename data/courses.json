@@ -1054,7 +1054,12 @@
     "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?cal=1&d=3243&s=1170&y=93&c=79171",
     "officialDescriptionYear": "2026/27",
     "prerequisiteText": "GESC360 and registration status: Year 4 honours program.",
-    "prerequisiteTextStatus": "requires-manual-verification"
+    "prerequisiteTextStatus": "requires-manual-verification",
+    "fullYear": true,
+    "terms": [
+      "Fall",
+      "Winter"
+    ]
   },
   {
     "code": "GESC465",
@@ -3515,7 +3520,6 @@
     },
     "exclusions": [
       "AN460",
-      "AR460",
       "CL462",
       "NE462"
     ],
@@ -3534,7 +3538,7 @@
     "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78427&cal=1&d=3209&s=1169&y=93",
     "officialDescriptionYear": "2026/27",
     "prerequisiteText": "AR219 and AR460 (AR360), or permission of the department; review exclusions and alternatives.",
-    "exclusionReviewNote": "Calendar lists AR460 as both a prerequisite and an exclusion (historic equivalency). Confirm with advising before enforcing exclusion."
+    "exclusionReviewNote": "2026/27 calendar also lists AR460* among AR462 exclusions, while AR460 is a prerequisite. The legacy-starred exclusion is not machine-enforced; confirm interpretation with advising."
   },
   {
     "code": "BI110",
