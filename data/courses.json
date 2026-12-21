@@ -3045,5 +3045,535 @@
       "source": "",
       "verified": false
     }
+  },
+  {
+    "code": "AR101",
+    "title": "Invitation to Archaeology",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78415&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [
+      "AR100"
+    ],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "calendar-summary",
+    "contactHours": {
+      "lecture": 3,
+      "lab": null,
+      "tutorial": null,
+      "source": "2026/27 academic calendar",
+      "verified": true
+    },
+    "officialDescription": "Introduction to archaeological practice, field and laboratory techniques, and interpretation of evidence.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78415&cal=1&d=3209&s=1169&y=93",
+    "officialDescriptionYear": "2026/27"
+  },
+  {
+    "code": "AR102",
+    "title": "Doing Archaeology",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78416&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [
+      "AR100"
+    ],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "calendar-summary",
+    "contactHours": {
+      "lecture": 3,
+      "lab": 1.3,
+      "tutorial": null,
+      "source": "2026/27 academic calendar",
+      "verified": true
+    },
+    "officialDescription": "Archaeological methods, theory, excavation, recording and artifact analysis with weekly practical labs.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78416&cal=1&d=3209&s=1169&y=93",
+    "officialDescriptionYear": "2026/27"
+  },
+  {
+    "code": "AR219",
+    "title": "Introduction to Field Archaeology",
+    "credits": 1,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78417&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "calendar-summary",
+    "contactHours": {
+      "lecture": null,
+      "lab": 3,
+      "tutorial": null,
+      "source": "2026/27 academic calendar",
+      "verified": true
+    },
+    "officialDescription": "Summer field expedition providing practical archaeological fieldwork and interpretive methods.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78417&cal=1&d=3209&s=1169&y=93",
+    "officialDescriptionYear": "2026/27",
+    "terms": [
+      "Summer"
+    ],
+    "fieldCourse": true,
+    "prerequisiteText": "Permission of the department."
+  },
+  {
+    "code": "AR203",
+    "title": "AR203 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78429&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR217",
+    "title": "AR217 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78431&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR222",
+    "title": "AR222 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78448&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR228",
+    "title": "AR228 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78449&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR229",
+    "title": "AR229 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78450&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR246",
+    "title": "AR246 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78419&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR250",
+    "title": "AR250 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78440&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR252",
+    "title": "AR252 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78446&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR336",
+    "title": "Cultural Resource Management in Archaeology",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78420&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "AR101",
+        "AR102"
+      ]
+    },
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "calendar-summary",
+    "contactHours": {
+      "lecture": 3,
+      "lab": null,
+      "tutorial": null,
+      "source": "2026/27 academic calendar",
+      "verified": true
+    },
+    "officialDescription": "Cultural resource management, archaeological consulting, legislation and fieldwork practices.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78420&cal=1&d=3209&s=1169&y=93",
+    "officialDescriptionYear": "2026/27"
+  },
+  {
+    "code": "AR344",
+    "title": "Archaeological Science",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78430&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "AR101",
+        "AR102"
+      ]
+    },
+    "exclusions": [
+      "AR244"
+    ],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "calendar-summary",
+    "contactHours": {
+      "lecture": 3,
+      "lab": null,
+      "tutorial": null,
+      "source": "2026/27 academic calendar",
+      "verified": true
+    },
+    "officialDescription": "Scientific techniques in archaeological survey, chronology, materials and numerical analysis.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78430&cal=1&d=3209&s=1169&y=93",
+    "officialDescriptionYear": "2026/27"
+  },
+  {
+    "code": "AR333",
+    "title": "AR333 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78441&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR341",
+    "title": "AR341 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78421&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR342",
+    "title": "AR342 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78422&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR364",
+    "title": "AR364 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78453&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR370",
+    "title": "AR370 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78418&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR452",
+    "title": "Advanced Field Archaeology",
+    "credits": 1,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78425&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "AR219"
+      ]
+    },
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "calendar-summary",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    },
+    "officialDescription": "Advanced archaeological field techniques, recording, dating and artifact handling.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78425&cal=1&d=3209&s=1169&y=93",
+    "officialDescriptionYear": "2026/27",
+    "fieldCourse": true,
+    "prerequisiteText": "AR219 and permission of the department."
+  },
+  {
+    "code": "AR460",
+    "title": "Paradigms in Archaeology",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78423&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "AR101",
+        "AR102"
+      ]
+    },
+    "exclusions": [
+      "AR360"
+    ],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "calendar-summary",
+    "contactHours": {
+      "lecture": 3,
+      "lab": null,
+      "tutorial": null,
+      "source": "2026/27 academic calendar",
+      "verified": true
+    },
+    "officialDescription": "Theoretical approaches and paradigms used in archaeological research.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78423&cal=1&d=3209&s=1169&y=93",
+    "officialDescriptionYear": "2026/27"
+  },
+  {
+    "code": "AR462",
+    "title": "Capstone Seminar in Archaeology",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78427&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "requires-manual-verification",
+    "prerequisites": {
+      "all": [
+        "AR219",
+        "AR460"
+      ]
+    },
+    "exclusions": [
+      "AN460",
+      "AR460",
+      "CL462",
+      "NE462"
+    ],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "calendar-summary",
+    "contactHours": {
+      "lecture": 3,
+      "lab": null,
+      "tutorial": null,
+      "source": "2026/27 academic calendar",
+      "verified": true
+    },
+    "officialDescription": "Capstone seminar discussing contemporary archaeological research and theoretical approaches.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78427&cal=1&d=3209&s=1169&y=93",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "AR219 and AR460 (AR360), or permission of the department; review exclusions and alternatives.",
+    "exclusionReviewNote": "Calendar lists AR460 as both a prerequisite and an exclusion (historic equivalency). Confirm with advising before enforcing exclusion."
+  },
+  {
+    "code": "BI110",
+    "title": "Unifying Life Processes",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79331&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "GG486",
+    "title": "GG486 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79180&cal=1&d=3243&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   }
 ]
