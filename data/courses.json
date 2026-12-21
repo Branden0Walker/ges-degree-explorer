@@ -3,7 +3,7 @@
     "code": "BI111",
     "title": "Biological Diversity and Evolution",
     "credits": 0.5,
-    "calendarUrl": "",
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79332&cal=1&d=3247&s=1170&y=93",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
     "exclusions": [],
@@ -12,18 +12,23 @@
     "tags": [],
     "descriptionStatus": "pending",
     "contactHours": {
-      "lecture": null,
+      "lecture": 3,
       "lab": null,
       "tutorial": null,
       "source": "",
       "verified": false
-    }
+    },
+    "officialDescription": "Evolution, biodiversity, adaptation, and organismal form and function.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=79332&cal=1&d=3247&s=1170&y=93",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "At least one of Grade 12U Biology, Chemistry or Physics, or BI110",
+    "prerequisiteTextStatus": "verified"
   },
   {
     "code": "BI206",
     "title": "BI206 — title awaiting calendar verification",
     "credits": 0.5,
-    "calendarUrl": "",
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79368&cal=1&d=3247&s=1170&y=93",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
     "exclusions": [],
@@ -43,7 +48,7 @@
     "code": "BI256",
     "title": "BI256 — title awaiting calendar verification",
     "credits": 0.5,
-    "calendarUrl": "",
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79337&cal=1&d=3247&s=1170&y=93",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
     "exclusions": [],
@@ -63,7 +68,7 @@
     "code": "BI266",
     "title": "BI266 — title awaiting calendar verification",
     "credits": 0.5,
-    "calendarUrl": "",
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79338&cal=1&d=3247&s=1170&y=93",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
     "exclusions": [],
@@ -83,7 +88,7 @@
     "code": "BI276",
     "title": "BI276 — title awaiting calendar verification",
     "credits": 0.5,
-    "calendarUrl": "",
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79339&cal=1&d=3247&s=1170&y=93",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
     "exclusions": [],
@@ -103,7 +108,7 @@
     "code": "CH110",
     "title": "Fundamentals of Chemistry I",
     "credits": 0.5,
-    "calendarUrl": "",
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79374&cal=1&d=3248&s=1170&y=93",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
     "exclusions": [],
@@ -123,7 +128,7 @@
     "code": "CH111",
     "title": "Fundamentals of Chemistry II",
     "credits": 0.5,
-    "calendarUrl": "",
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79375&cal=1&d=3248&s=1170&y=93",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
     "exclusions": [],
@@ -143,7 +148,7 @@
     "code": "CH233",
     "title": "CH233 — title awaiting calendar verification",
     "credits": 0.5,
-    "calendarUrl": "",
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79384&cal=1&d=3248&s=1170&y=93",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
     "exclusions": [],
@@ -163,7 +168,7 @@
     "code": "CH234",
     "title": "CH234 — title awaiting calendar verification",
     "credits": 0.5,
-    "calendarUrl": "",
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79385&cal=1&d=3248&s=1170&y=93",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
     "exclusions": [],
@@ -183,7 +188,7 @@
     "code": "CH261",
     "title": "CH261 — title awaiting calendar verification",
     "credits": 0.5,
-    "calendarUrl": "",
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79418&cal=1&d=3248&s=1170&y=93",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
     "exclusions": [],
@@ -382,7 +387,7 @@
   },
   {
     "code": "ENVX120",
-    "title": "Environmental Science Core I",
+    "title": "Foundations of Environmental Science",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=82011&cal=1&d=3261&s=1170&y=93",
     "prerequisiteStatus": "unreviewed",
@@ -398,11 +403,16 @@
       "tutorial": null,
       "source": "",
       "verified": false
-    }
+    },
+    "officialDescription": "Introductory environmental science examining human-natural systems and biogeochemical processes.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=82011&cal=1&d=3261&s=1170&y=93",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "At least one of Grade 12U Biology, Chemistry, Physics, Earth and Space Sciences",
+    "prerequisiteTextStatus": "verified"
   },
   {
     "code": "ENVX240",
-    "title": "Environmental Science Core II",
+    "title": "Professional Skills Development I",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=82012&cal=1&d=3261&s=1170&y=93",
     "prerequisiteStatus": "verified",
@@ -422,11 +432,14 @@
       "tutorial": null,
       "source": "",
       "verified": false
-    }
+    },
+    "officialDescription": "Communication, teamwork, problem-solving, ethics and leadership in environmental science.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=82012&cal=1&d=3261&s=1170&y=93",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "ENVX340",
-    "title": "Environmental Science Core III",
+    "title": "Professional Skills Development II",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=82013&cal=1&d=3261&s=1170&y=93",
     "prerequisiteStatus": "verified",
@@ -446,11 +459,14 @@
       "tutorial": null,
       "source": "",
       "verified": false
-    }
+    },
+    "officialDescription": "Advanced communication, leadership, project management and collaboration.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=82013&cal=1&d=3261&s=1170&y=93",
+    "officialDescriptionYear": "2026/27"
   },
   {
     "code": "ENVX460",
-    "title": "Environmental Science Capstone",
+    "title": "Capstone Project",
     "credits": 1,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=82014&cal=1&d=3261&s=1170&y=93",
     "prerequisiteStatus": "verified",
@@ -470,7 +486,16 @@
       "tutorial": null,
       "source": "",
       "verified": false
-    }
+    },
+    "officialDescription": "Year-long team research or applied project integrating environmental science knowledge and skills.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=82014&cal=1&d=3261&s=1170&y=93",
+    "officialDescriptionYear": "2026/27",
+    "fullYear": true,
+    "terms": [
+      "Fall",
+      "Winter"
+    ],
+    "registrationRestriction": "Year 4 Honours Environmental Science"
   },
   {
     "code": "ES110",
@@ -2423,5 +2448,602 @@
     "officialDescriptionYear": "2026/27",
     "prerequisiteText": "MA100 or permission of the department.",
     "prerequisiteTextStatus": "requires-manual-verification"
+  },
+  {
+    "code": "BI300",
+    "title": "BI300 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79312&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI303",
+    "title": "BI303 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=81983&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI306",
+    "title": "BI306 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79313&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI307",
+    "title": "BI307 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79371&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI309",
+    "title": "BI309 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79333&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI356",
+    "title": "BI356 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79372&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI358",
+    "title": "BI358 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79350&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI363",
+    "title": "BI363 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79364&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI367",
+    "title": "BI367 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79329&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI368",
+    "title": "BI368 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79342&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI390",
+    "title": "BI390 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79328&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI391",
+    "title": "BI391 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79323&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI392",
+    "title": "BI392 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79334&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI393",
+    "title": "BI393 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79356&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI394",
+    "title": "BI394 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79359&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI400",
+    "title": "BI400 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79317&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI405",
+    "title": "BI405 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79318&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI456",
+    "title": "BI456 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79351&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI458",
+    "title": "BI458 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79348&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI463",
+    "title": "BI463 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79354&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI468",
+    "title": "BI468 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79341&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI475",
+    "title": "BI475 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79321&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI488",
+    "title": "BI488 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79352&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "CH262",
+    "title": "Analytical Chemistry II – Instrumental Analysis",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79419&cal=1&d=3248&s=1170&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "CH261"
+      ]
+    },
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": 3,
+      "lab": 4,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    },
+    "officialDescription": "Instrumental analytical methods including spectroscopy, mass spectrometry and chromatography.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=79419&cal=1&d=3248&s=1170&y=93",
+    "officialDescriptionYear": "2026/27"
+  },
+  {
+    "code": "CH360",
+    "title": "CH360 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79417&cal=1&d=3248&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "ENVX495",
+    "title": "Directed Study in Environmental Science",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79655&cal=1&d=3261&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    },
+    "officialDescription": "One-term individualized advanced study with faculty supervision.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=79655&cal=1&d=3261&s=1170&y=93",
+    "officialDescriptionYear": "2026/27",
+    "registrationRestriction": "Year 4 Honours Environmental Science and permission of program committee and instructor",
+    "irregularCourse": true
+  },
+  {
+    "code": "WASC302",
+    "title": "WASC302 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79662&cal=1&d=3265&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "WASC304",
+    "title": "Wetland Science",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79661&cal=1&d=3265&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": 3,
+      "lab": 3,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    },
+    "officialDescription": "Wetland hydrology, ecology, conservation, restoration and management.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=79661&cal=1&d=3265&s=1170&y=93",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "BI111 and one of CH111, CH131, GG101",
+    "prerequisiteTextStatus": "verified"
+  },
+  {
+    "code": "WASC401",
+    "title": "WASC401 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79664&cal=1&d=3265&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
   }
 ]
