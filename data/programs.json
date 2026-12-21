@@ -368,7 +368,7 @@
       "ENVX460"
     ],
     "creditTarget": 20,
-    "coreExamplesNote": "Selected required courses only; not a complete requirement audit",
+    "coreExamplesNote": "19 foundational courses (9.5 credits), three ENVX core courses (1.5 credits), and ENVX460 capstone (1.0 credit); 5.0 senior program electives and 3.0 degree electives.",
     "requiredCourses": [
       "BI111",
       "BI206",
@@ -394,24 +394,34 @@
       "ENVX340",
       "ENVX460"
     ],
-    "requirementsStatus": "calendar-based summary; manual review still required",
+    "requirementsStatus": "2026/2027 calendar: required courses and elective lists updated; distribution, prerequisites, year placement and degree audit need planner support",
     "seniorMinimum": 14,
     "juniorMaximum": 6,
     "requirementGroups": [
       {
         "id": "lab",
-        "name": "Group 1: Lab and field methods",
+        "name": "Group 1: Lab and Field Methods",
         "credits": 0.5,
         "eligibleCodes": [
+          "CH262",
+          "CH360",
+          "BI367",
+          "BI390",
+          "BI391",
+          "BI392",
+          "BI394",
           "GESC399",
-          "GG333"
+          "GG333",
+          "BI307",
+          "WASC304"
         ]
       },
       {
         "id": "quant",
-        "name": "Group 2: Quantitative methods",
+        "name": "Group 2: Quantitative Methods and Analysis",
         "credits": 0.5,
         "eligibleCodes": [
+          "BI393",
           "GG351",
           "GG355",
           "GG361",
@@ -432,27 +442,47 @@
           "GESC359",
           "GESC391",
           "GESC395",
-          "GESC398"
+          "GESC398",
+          "WASC401"
         ]
       },
       {
         "id": "ecology",
-        "name": "Group 4: Natural environments",
+        "name": "Group 4: Natural Environments, Ecology, Biodiversity, Conservation",
         "credits": 0.5,
         "eligibleCodes": [
+          "BI303",
+          "BI306",
+          "BI309",
+          "BI363",
+          "BI405",
+          "BI458",
+          "BI468",
+          "BI475",
+          "BI488",
           "GG385",
-          "GG387"
+          "GG387",
+          "WASC302",
+          "WASC304"
         ]
       },
       {
         "id": "physio",
-        "name": "Group 5: Environmental physiology",
+        "name": "Group 5: Environmental Physiology",
         "credits": 0.5,
-        "eligibleCodes": []
+        "eligibleCodes": [
+          "BI300",
+          "BI356",
+          "BI358",
+          "BI368",
+          "BI400",
+          "BI456",
+          "BI463"
+        ]
       },
       {
         "id": "process",
-        "name": "Group 6: Geographical processes",
+        "name": "Group 6: Geographical Processes",
         "credits": 0.5,
         "eligibleCodes": [
           "GG335",
@@ -465,25 +495,141 @@
         ]
       },
       {
-        "id": "senior-other",
-        "name": "Additional senior program electives",
-        "credits": 2,
-        "eligiblePrefixes": [
-          "BI",
-          "CH",
-          "GG",
-          "GESC",
-          "ES",
-          "CLIM",
-          "WASC"
+        "id": "extra-groups-1-3",
+        "name": "Additional elective from Groups 1–3",
+        "credits": 0.5,
+        "eligibleCodes": [
+          "CH262",
+          "CH360",
+          "BI367",
+          "BI390",
+          "BI391",
+          "BI392",
+          "BI394",
+          "GESC399",
+          "GG333",
+          "BI307",
+          "WASC304",
+          "BI393",
+          "GG351",
+          "GG355",
+          "GG361",
+          "GG368",
+          "GG389",
+          "GG468",
+          "GG469",
+          "CLIM302",
+          "CLIM404",
+          "ES392",
+          "GESC359",
+          "GESC391",
+          "GESC395",
+          "GESC398",
+          "WASC401"
         ],
-        "note": "Official program has additional group-distribution constraints; consult calendar."
+        "note": "Must be a different course from the first six group selections."
+      },
+      {
+        "id": "extra-groups-4-6",
+        "name": "Additional elective from Groups 4–6",
+        "credits": 0.5,
+        "eligibleCodes": [
+          "BI303",
+          "BI306",
+          "BI309",
+          "BI363",
+          "BI405",
+          "BI458",
+          "BI468",
+          "BI475",
+          "BI488",
+          "GG385",
+          "GG387",
+          "WASC302",
+          "WASC304",
+          "BI300",
+          "BI356",
+          "BI358",
+          "BI368",
+          "BI400",
+          "BI456",
+          "BI463",
+          "GG335",
+          "GG336",
+          "GG381",
+          "GG382",
+          "GG384",
+          "GG389",
+          "GG481"
+        ],
+        "note": "Must be a different course from the first six group selections."
+      },
+      {
+        "id": "extra-groups-1-6",
+        "name": "Additional electives from Groups 1–6 or ENVX495",
+        "credits": 1,
+        "eligibleCodes": [
+          "CH262",
+          "CH360",
+          "BI367",
+          "BI390",
+          "BI391",
+          "BI392",
+          "BI394",
+          "GESC399",
+          "GG333",
+          "BI307",
+          "WASC304",
+          "BI393",
+          "GG351",
+          "GG355",
+          "GG361",
+          "GG368",
+          "GG389",
+          "GG468",
+          "GG469",
+          "CLIM302",
+          "CLIM404",
+          "ES392",
+          "GESC359",
+          "GESC391",
+          "GESC395",
+          "GESC398",
+          "WASC401",
+          "BI303",
+          "BI306",
+          "BI309",
+          "BI363",
+          "BI405",
+          "BI458",
+          "BI468",
+          "BI475",
+          "BI488",
+          "GG385",
+          "GG387",
+          "WASC302",
+          "BI300",
+          "BI356",
+          "BI358",
+          "BI368",
+          "BI400",
+          "BI456",
+          "BI463",
+          "GG335",
+          "GG336",
+          "GG381",
+          "GG382",
+          "GG384",
+          "GG481",
+          "ENVX495"
+        ],
+        "note": "1.0 credit total. ENVX495 is a 0.5-credit course; remaining credits require another eligible course. No course may be double-counted."
       },
       {
         "id": "degree-electives",
         "name": "Degree electives",
         "credits": 3,
-        "note": "At least 1.0 senior and 0.5 outside Faculty of Science."
+        "note": "At least 1.0 credit senior and at least 0.5 credit outside Faculty of Science; requires separate audit."
       }
     ]
   },
