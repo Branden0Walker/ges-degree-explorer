@@ -487,4 +487,169 @@
       }
     ]
   }
+  {
+  "id": "bsc-archaeology-geography",
+  "name": "Honours BSc Archaeology and Heritage Studies and Geography",
+  "calendarUrl": "https://academic-calendar.wlu.ca/program.php?cal=1&d=3209&p=7413&s=1169&y=93",
+  "coreExamples": [
+    "AR101",
+    "AR102",
+    "GG101",
+    "GG102",
+    "GL101",
+    "GL102",
+    "MA100",
+    "MA101",
+    "GESC251",
+    "GESC254",
+    "GESC258",
+    "GG281",
+    "GG282",
+    "AR219",
+    "AR336",
+    "AR344"
+  ],
+  "requiredCourses": [
+    "AR101",
+    "AR102",
+    "GG101",
+    "GG102",
+    "GL101",
+    "GL102",
+    "MA100",
+    "MA101",
+    "GESC251",
+    "GESC254",
+    "GESC258",
+    "GG281",
+    "GG282",
+    "AR219",
+    "AR336",
+    "AR344"
+  ],
+  "requirementGroups": [
+    {
+      "name": "Year 1 Biology or Chemistry",
+      "credits": 1.0,
+      "eligibleCodes": [
+        "BI110",
+        "BI111",
+        "CH110",
+        "CH111"
+      ]
+    },
+    {
+      "name": "Year 2 Archaeology",
+      "credits": 1.0,
+      "eligibleCodes": [
+        "AR203",
+        "AR217",
+        "AR222",
+        "AR228",
+        "AR229",
+        "AR246",
+        "AR250",
+        "AR252"
+      ]
+    },
+    {
+      "name": "Year 3 Geography Methods",
+      "credits": 1.0,
+      "eligibleCodes": [
+        "GG333",
+        "GG351",
+        "GG355",
+        "GESC360",
+        "GG361",
+        "GG368",
+        "GG369",
+        "GG380",
+        "GG469"
+      ]
+    },
+    {
+      "name": "Year 3 Physical Geography",
+      "credits": 1.0,
+      "eligibleCodes": [
+        "GG335",
+        "GG336",
+        "GG381",
+        "GG382",
+        "GG384",
+        "GG385",
+        "GG387",
+        "GG389",
+        "GESC395",
+        "GG396",
+        "GESC399",
+        "GG480",
+        "GG481",
+        "GG486",
+        "GG489"
+      ]
+    },
+    {
+      "name": "Year 3 Archaeology",
+      "credits": 1.5,
+      "eligibleCodes": [
+        "AR333",
+        "AR341",
+        "AR342",
+        "AR364",
+        "AR370",
+        "AR452",
+        "AR453",
+        "AR470",
+        "AR471"
+      ]
+    },
+    {
+      "name": "Year 4 Geography",
+      "credits": 1.5,
+      "eligibleCodes": [
+        "GG333",
+        "GG335",
+        "GG336",
+        "GG351",
+        "GG355",
+        "GG361",
+        "GG368",
+        "GG369",
+        "GG380",
+        "GG381",
+        "GG382",
+        "GG383",
+        "GG384",
+        "GG385",
+        "GG386",
+        "GG387",
+        "GG388",
+        "GG389",
+        "GG395",
+        "GG396",
+        "GESC399",
+        "GG469",
+        "GG480",
+        "GG481",
+        "GG486",
+        "GG489"
+      ]
+    },
+    {
+      "name": "Year 4 Archaeology",
+      "credits": 1.5,
+      "eligibleCodes": [
+        "AR333",
+        "AR341",
+        "AR342",
+        "AR364",
+        "AR370",
+        "AR452",
+        "AR453",
+        "AR470",
+        "AR471"
+      ]
+    }
+  ]
+}
 ]
