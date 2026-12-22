@@ -1,5 +1,527 @@
 [
   {
+    "code": "AR101",
+    "title": "Invitation to Archaeology",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78415&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [
+      "AR100"
+    ],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "calendar-summary",
+    "contactHours": {
+      "lecture": 3,
+      "lab": null,
+      "tutorial": null,
+      "source": "2026/27 academic calendar",
+      "verified": true
+    },
+    "officialDescription": "Introduction to archaeological practice, field and laboratory techniques, and interpretation of evidence.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78415&cal=1&d=3209&s=1169&y=93",
+    "officialDescriptionYear": "2026/27"
+  },
+  {
+    "code": "AR102",
+    "title": "Doing Archaeology",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78416&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [
+      "AR100"
+    ],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "calendar-summary",
+    "contactHours": {
+      "lecture": 3,
+      "lab": 1.3,
+      "tutorial": null,
+      "source": "2026/27 academic calendar",
+      "verified": true
+    },
+    "officialDescription": "Archaeological methods, theory, excavation, recording and artifact analysis with weekly practical labs.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78416&cal=1&d=3209&s=1169&y=93",
+    "officialDescriptionYear": "2026/27"
+  },
+  {
+    "code": "AR203",
+    "title": "AR203 — Becoming Human",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78429&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": []
+    },
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR217",
+    "title": "AR217 — In Small Things Forgotten: Artifact Analysis",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78431&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "AN103",
+        "AN104"
+      ]
+    },
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR219",
+    "title": "Introduction to Field Archaeology",
+    "credits": 1,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78417&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "calendar-summary",
+    "contactHours": {
+      "lecture": null,
+      "lab": 3,
+      "tutorial": null,
+      "source": "2026/27 academic calendar",
+      "verified": true
+    },
+    "officialDescription": "Summer field expedition providing practical archaeological fieldwork and interpretive methods.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78417&cal=1&d=3209&s=1169&y=93",
+    "officialDescriptionYear": "2026/27",
+    "terms": [
+      "Summer"
+    ],
+    "fieldCourse": true,
+    "prerequisiteText": "Permission of the department."
+  },
+  {
+    "code": "AR222",
+    "title": "AR222 — Archaeology of North America",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78448&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": []
+    },
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR228",
+    "title": "AR228 — Who Owns the Past?",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78449&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": []
+    },
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR229",
+    "title": "AR229 — Indigenous Archaeology",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78450&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR246",
+    "title": "AR246 — Environmental Archaeology",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78419&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": []
+    },
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR250",
+    "title": "AR250 — Digital Heritage and Archaeology",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78440&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "department-authored",
+    "contactHours": {
+      "lecture": 3,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR252",
+    "title": "AR252 — Life in the Stonehenge Era",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78446&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "department-authored",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR333",
+    "title": "AR333 — Archaeology of Disasters",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78441&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "department-authored",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR336",
+    "title": "Cultural Resource Management in Archaeology",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78420&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "AR101",
+        "AR102"
+      ]
+    },
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "calendar-summary",
+    "contactHours": {
+      "lecture": 3,
+      "lab": null,
+      "tutorial": null,
+      "source": "2026/27 academic calendar",
+      "verified": true
+    },
+    "officialDescription": "Cultural resource management, archaeological consulting, legislation and fieldwork practices.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78420&cal=1&d=3209&s=1169&y=93",
+    "officialDescriptionYear": "2026/27"
+  },
+  {
+    "code": "AR341",
+    "title": "AR341 — Analytical Archaeology and Data Management",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78421&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "department-authored",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR342",
+    "title": "AR342 — Built Heritage",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78422&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "department-authored",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR344",
+    "title": "Archaeological Science",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78430&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "AR101",
+        "AR102"
+      ]
+    },
+    "exclusions": [
+      "AR244"
+    ],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "calendar-summary",
+    "contactHours": {
+      "lecture": 3,
+      "lab": null,
+      "tutorial": null,
+      "source": "2026/27 academic calendar",
+      "verified": true
+    },
+    "officialDescription": "Scientific techniques in archaeological survey, chronology, materials and numerical analysis.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78430&cal=1&d=3209&s=1169&y=93",
+    "officialDescriptionYear": "2026/27"
+  },
+  {
+    "code": "AR364",
+    "title": "AR364 — Investigating Archaeological Landscapes",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78453&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "department-authored",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR370",
+    "title": "AR370 — Introduction to Osteology",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78418&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "department-authored",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "AR452",
+    "title": "Advanced Field Archaeology",
+    "credits": 1,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78425&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "AR219"
+      ]
+    },
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "calendar-summary",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    },
+    "officialDescription": "Advanced archaeological field techniques, recording, dating and artifact handling.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78425&cal=1&d=3209&s=1169&y=93",
+    "officialDescriptionYear": "2026/27",
+    "fieldCourse": true,
+    "prerequisiteText": "AR219 and permission of the department."
+  },
+  {
+    "code": "AR460",
+    "title": "Paradigms in Archaeology",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78423&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "AR101",
+        "AR102"
+      ]
+    },
+    "exclusions": [
+      "AR360"
+    ],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "calendar-summary",
+    "contactHours": {
+      "lecture": 3,
+      "lab": null,
+      "tutorial": null,
+      "source": "2026/27 academic calendar",
+      "verified": true
+    },
+    "officialDescription": "Theoretical approaches and paradigms used in archaeological research.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78423&cal=1&d=3209&s=1169&y=93",
+    "officialDescriptionYear": "2026/27"
+  },
+  {
+    "code": "AR462",
+    "title": "Capstone Seminar in Archaeology",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78427&cal=1&d=3209&s=1169&y=93",
+    "prerequisiteStatus": "requires-manual-verification",
+    "prerequisites": {
+      "all": [
+        "AR219",
+        "AR460"
+      ]
+    },
+    "exclusions": [
+      "AN460",
+      "CL462",
+      "NE462"
+    ],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "calendar-summary",
+    "contactHours": {
+      "lecture": 3,
+      "lab": null,
+      "tutorial": null,
+      "source": "2026/27 academic calendar",
+      "verified": true
+    },
+    "officialDescription": "Capstone seminar discussing contemporary archaeological research and theoretical approaches.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78427&cal=1&d=3209&s=1169&y=93",
+    "officialDescriptionYear": "2026/27",
+    "prerequisiteText": "AR219 and AR460 (AR360), or permission of the department; review exclusions and alternatives.",
+    "exclusionReviewNote": "2026/27 calendar also lists AR460* among AR462 exclusions, while AR460 is a prerequisite. The legacy-starred exclusion is not machine-enforced; confirm interpretation with advising."
+  },
+  {
+    "code": "BI110",
+    "title": "Unifying Life Processes",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79331&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
     "code": "BI111",
     "title": "Biological Diversity and Evolution",
     "credits": 0.5,
@@ -105,6 +627,466 @@
     }
   },
   {
+    "code": "BI300",
+    "title": "BI300 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79312&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI303",
+    "title": "BI303 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=81983&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI306",
+    "title": "BI306 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79313&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI307",
+    "title": "BI307 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79371&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI309",
+    "title": "BI309 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79333&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI356",
+    "title": "BI356 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79372&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI358",
+    "title": "BI358 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79350&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI363",
+    "title": "BI363 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79364&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI367",
+    "title": "BI367 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79329&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI368",
+    "title": "BI368 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79342&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI390",
+    "title": "BI390 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79328&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI391",
+    "title": "BI391 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79323&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI392",
+    "title": "BI392 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79334&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI393",
+    "title": "BI393 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79356&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI394",
+    "title": "BI394 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79359&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI400",
+    "title": "BI400 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79317&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI405",
+    "title": "BI405 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79318&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI456",
+    "title": "BI456 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79351&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI458",
+    "title": "BI458 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79348&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI463",
+    "title": "BI463 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79354&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI468",
+    "title": "BI468 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79341&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI475",
+    "title": "BI475 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79321&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "BI488",
+    "title": "BI488 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79352&cal=1&d=3247&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
     "code": "CH110",
     "title": "Fundamentals of Chemistry I",
     "credits": 0.5,
@@ -189,6 +1171,53 @@
     "title": "CH261 — title awaiting calendar verification",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79418&cal=1&d=3248&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
+    "code": "CH262",
+    "title": "Analytical Chemistry II – Instrumental Analysis",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79419&cal=1&d=3248&s=1170&y=93",
+    "prerequisiteStatus": "verified",
+    "prerequisites": {
+      "all": [
+        "CH261"
+      ]
+    },
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": 3,
+      "lab": 4,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    },
+    "officialDescription": "Instrumental analytical methods including spectroscopy, mass spectrometry and chromatography.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=79419&cal=1&d=3248&s=1170&y=93",
+    "officialDescriptionYear": "2026/27"
+  },
+  {
+    "code": "CH360",
+    "title": "CH360 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79417&cal=1&d=3248&s=1170&y=93",
     "prerequisiteStatus": "unreviewed",
     "prerequisites": null,
     "exclusions": [],
@@ -496,6 +1525,31 @@
       "Winter"
     ],
     "registrationRestriction": "Year 4 Honours Environmental Science"
+  },
+  {
+    "code": "ENVX495",
+    "title": "Directed Study in Environmental Science",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79655&cal=1&d=3261&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    },
+    "officialDescription": "One-term individualized advanced study with faculty supervision.",
+    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=79655&cal=1&d=3261&s=1170&y=93",
+    "officialDescriptionYear": "2026/27",
+    "registrationRestriction": "Year 4 Honours Environmental Science and permission of program committee and instructor",
+    "irregularCourse": true
   },
   {
     "code": "ES110",
@@ -2308,6 +3362,26 @@
     "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
+    "code": "GG486",
+    "title": "GG486 — title awaiting calendar verification",
+    "credits": 0.5,
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79180&cal=1&d=3243&s=1170&y=93",
+    "prerequisiteStatus": "unreviewed",
+    "prerequisites": null,
+    "exclusions": [],
+    "syllabi": [],
+    "description": "",
+    "tags": [],
+    "descriptionStatus": "pending",
+    "contactHours": {
+      "lecture": null,
+      "lab": null,
+      "tutorial": null,
+      "source": "",
+      "verified": false
+    }
+  },
+  {
     "code": "GG489",
     "title": "Paleoclimatology",
     "credits": 0.5,
@@ -2455,549 +3529,21 @@
     "prerequisiteTextStatus": "requires-manual-verification"
   },
   {
-    "code": "BI300",
-    "title": "BI300 — title awaiting calendar verification",
+    "code": "WASC302",
+    "title": "WASC302 — Limnology",
     "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79312&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI303",
-    "title": "BI303 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=81983&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI306",
-    "title": "BI306 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79313&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI307",
-    "title": "BI307 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79371&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI309",
-    "title": "BI309 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79333&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI356",
-    "title": "BI356 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79372&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI358",
-    "title": "BI358 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79350&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI363",
-    "title": "BI363 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79364&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI367",
-    "title": "BI367 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79329&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI368",
-    "title": "BI368 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79342&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI390",
-    "title": "BI390 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79328&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI391",
-    "title": "BI391 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79323&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI392",
-    "title": "BI392 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79334&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI393",
-    "title": "BI393 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79356&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI394",
-    "title": "BI394 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79359&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI400",
-    "title": "BI400 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79317&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI405",
-    "title": "BI405 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79318&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI456",
-    "title": "BI456 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79351&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI458",
-    "title": "BI458 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79348&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI463",
-    "title": "BI463 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79354&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI468",
-    "title": "BI468 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79341&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI475",
-    "title": "BI475 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79321&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "BI488",
-    "title": "BI488 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79352&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "CH262",
-    "title": "Analytical Chemistry II – Instrumental Analysis",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79419&cal=1&d=3248&s=1170&y=93",
+    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79662&cal=1&d=3265&s=1170&y=93",
     "prerequisiteStatus": "verified",
     "prerequisites": {
       "all": [
-        "CH261"
+        "BI111"
       ]
     },
     "exclusions": [],
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": 3,
-      "lab": 4,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    },
-    "officialDescription": "Instrumental analytical methods including spectroscopy, mass spectrometry and chromatography.",
-    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=79419&cal=1&d=3248&s=1170&y=93",
-    "officialDescriptionYear": "2026/27"
-  },
-  {
-    "code": "CH360",
-    "title": "CH360 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79417&cal=1&d=3248&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "ENVX495",
-    "title": "Directed Study in Environmental Science",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79655&cal=1&d=3261&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    },
-    "officialDescription": "One-term individualized advanced study with faculty supervision.",
-    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=79655&cal=1&d=3261&s=1170&y=93",
-    "officialDescriptionYear": "2026/27",
-    "registrationRestriction": "Year 4 Honours Environmental Science and permission of program committee and instructor",
-    "irregularCourse": true
-  },
-  {
-    "code": "WASC302",
-    "title": "WASC302 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79662&cal=1&d=3265&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
@@ -3033,7 +3579,7 @@
   },
   {
     "code": "WASC401",
-    "title": "WASC401 — title awaiting calendar verification",
+    "title": "WASC401 — Water Policy and Legislation",
     "credits": 0.5,
     "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79664&cal=1&d=3265&s=1170&y=93",
     "prerequisiteStatus": "unreviewed",
@@ -3042,536 +3588,7 @@
     "syllabi": [],
     "description": "",
     "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "AR101",
-    "title": "Invitation to Archaeology",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78415&cal=1&d=3209&s=1169&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [
-      "AR100"
-    ],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "calendar-summary",
-    "contactHours": {
-      "lecture": 3,
-      "lab": null,
-      "tutorial": null,
-      "source": "2026/27 academic calendar",
-      "verified": true
-    },
-    "officialDescription": "Introduction to archaeological practice, field and laboratory techniques, and interpretation of evidence.",
-    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78415&cal=1&d=3209&s=1169&y=93",
-    "officialDescriptionYear": "2026/27"
-  },
-  {
-    "code": "AR102",
-    "title": "Doing Archaeology",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78416&cal=1&d=3209&s=1169&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [
-      "AR100"
-    ],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "calendar-summary",
-    "contactHours": {
-      "lecture": 3,
-      "lab": 1.3,
-      "tutorial": null,
-      "source": "2026/27 academic calendar",
-      "verified": true
-    },
-    "officialDescription": "Archaeological methods, theory, excavation, recording and artifact analysis with weekly practical labs.",
-    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78416&cal=1&d=3209&s=1169&y=93",
-    "officialDescriptionYear": "2026/27"
-  },
-  {
-    "code": "AR219",
-    "title": "Introduction to Field Archaeology",
-    "credits": 1,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78417&cal=1&d=3209&s=1169&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "calendar-summary",
-    "contactHours": {
-      "lecture": null,
-      "lab": 3,
-      "tutorial": null,
-      "source": "2026/27 academic calendar",
-      "verified": true
-    },
-    "officialDescription": "Summer field expedition providing practical archaeological fieldwork and interpretive methods.",
-    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78417&cal=1&d=3209&s=1169&y=93",
-    "officialDescriptionYear": "2026/27",
-    "terms": [
-      "Summer"
-    ],
-    "fieldCourse": true,
-    "prerequisiteText": "Permission of the department."
-  },
-  {
-    "code": "AR203",
-    "title": "AR203 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78429&cal=1&d=3209&s=1169&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "AR217",
-    "title": "AR217 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78431&cal=1&d=3209&s=1169&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "AR222",
-    "title": "AR222 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78448&cal=1&d=3209&s=1169&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "AR228",
-    "title": "AR228 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78449&cal=1&d=3209&s=1169&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "AR229",
-    "title": "AR229 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78450&cal=1&d=3209&s=1169&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "AR246",
-    "title": "AR246 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78419&cal=1&d=3209&s=1169&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "AR250",
-    "title": "AR250 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78440&cal=1&d=3209&s=1169&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "AR252",
-    "title": "AR252 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78446&cal=1&d=3209&s=1169&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "AR336",
-    "title": "Cultural Resource Management in Archaeology",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78420&cal=1&d=3209&s=1169&y=93",
-    "prerequisiteStatus": "verified",
-    "prerequisites": {
-      "all": [
-        "AR101",
-        "AR102"
-      ]
-    },
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "calendar-summary",
-    "contactHours": {
-      "lecture": 3,
-      "lab": null,
-      "tutorial": null,
-      "source": "2026/27 academic calendar",
-      "verified": true
-    },
-    "officialDescription": "Cultural resource management, archaeological consulting, legislation and fieldwork practices.",
-    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78420&cal=1&d=3209&s=1169&y=93",
-    "officialDescriptionYear": "2026/27"
-  },
-  {
-    "code": "AR344",
-    "title": "Archaeological Science",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78430&cal=1&d=3209&s=1169&y=93",
-    "prerequisiteStatus": "verified",
-    "prerequisites": {
-      "all": [
-        "AR101",
-        "AR102"
-      ]
-    },
-    "exclusions": [
-      "AR244"
-    ],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "calendar-summary",
-    "contactHours": {
-      "lecture": 3,
-      "lab": null,
-      "tutorial": null,
-      "source": "2026/27 academic calendar",
-      "verified": true
-    },
-    "officialDescription": "Scientific techniques in archaeological survey, chronology, materials and numerical analysis.",
-    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78430&cal=1&d=3209&s=1169&y=93",
-    "officialDescriptionYear": "2026/27"
-  },
-  {
-    "code": "AR333",
-    "title": "AR333 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78441&cal=1&d=3209&s=1169&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "AR341",
-    "title": "AR341 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78421&cal=1&d=3209&s=1169&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "AR342",
-    "title": "AR342 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78422&cal=1&d=3209&s=1169&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "AR364",
-    "title": "AR364 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78453&cal=1&d=3209&s=1169&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "AR370",
-    "title": "AR370 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78418&cal=1&d=3209&s=1169&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "AR452",
-    "title": "Advanced Field Archaeology",
-    "credits": 1,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78425&cal=1&d=3209&s=1169&y=93",
-    "prerequisiteStatus": "verified",
-    "prerequisites": {
-      "all": [
-        "AR219"
-      ]
-    },
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "calendar-summary",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    },
-    "officialDescription": "Advanced archaeological field techniques, recording, dating and artifact handling.",
-    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78425&cal=1&d=3209&s=1169&y=93",
-    "officialDescriptionYear": "2026/27",
-    "fieldCourse": true,
-    "prerequisiteText": "AR219 and permission of the department."
-  },
-  {
-    "code": "AR460",
-    "title": "Paradigms in Archaeology",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78423&cal=1&d=3209&s=1169&y=93",
-    "prerequisiteStatus": "verified",
-    "prerequisites": {
-      "all": [
-        "AR101",
-        "AR102"
-      ]
-    },
-    "exclusions": [
-      "AR360"
-    ],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "calendar-summary",
-    "contactHours": {
-      "lecture": 3,
-      "lab": null,
-      "tutorial": null,
-      "source": "2026/27 academic calendar",
-      "verified": true
-    },
-    "officialDescription": "Theoretical approaches and paradigms used in archaeological research.",
-    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78423&cal=1&d=3209&s=1169&y=93",
-    "officialDescriptionYear": "2026/27"
-  },
-  {
-    "code": "AR462",
-    "title": "Capstone Seminar in Archaeology",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=78427&cal=1&d=3209&s=1169&y=93",
-    "prerequisiteStatus": "requires-manual-verification",
-    "prerequisites": {
-      "all": [
-        "AR219",
-        "AR460"
-      ]
-    },
-    "exclusions": [
-      "AN460",
-      "CL462",
-      "NE462"
-    ],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "calendar-summary",
-    "contactHours": {
-      "lecture": 3,
-      "lab": null,
-      "tutorial": null,
-      "source": "2026/27 academic calendar",
-      "verified": true
-    },
-    "officialDescription": "Capstone seminar discussing contemporary archaeological research and theoretical approaches.",
-    "officialDescriptionSource": "https://academic-calendar.wlu.ca/course.php?c=78427&cal=1&d=3209&s=1169&y=93",
-    "officialDescriptionYear": "2026/27",
-    "prerequisiteText": "AR219 and AR460 (AR360), or permission of the department; review exclusions and alternatives.",
-    "exclusionReviewNote": "2026/27 calendar also lists AR460* among AR462 exclusions, while AR460 is a prerequisite. The legacy-starred exclusion is not machine-enforced; confirm interpretation with advising."
-  },
-  {
-    "code": "BI110",
-    "title": "Unifying Life Processes",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79331&cal=1&d=3247&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
-    "contactHours": {
-      "lecture": null,
-      "lab": null,
-      "tutorial": null,
-      "source": "",
-      "verified": false
-    }
-  },
-  {
-    "code": "GG486",
-    "title": "GG486 — title awaiting calendar verification",
-    "credits": 0.5,
-    "calendarUrl": "https://academic-calendar.wlu.ca/course.php?c=79180&cal=1&d=3243&s=1170&y=93",
-    "prerequisiteStatus": "unreviewed",
-    "prerequisites": null,
-    "exclusions": [],
-    "syllabi": [],
-    "description": "",
-    "tags": [],
-    "descriptionStatus": "pending",
+    "descriptionStatus": "department-authored",
     "contactHours": {
       "lecture": null,
       "lab": null,
