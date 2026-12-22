@@ -1,1 +1,11 @@
-{"records": []}
+{
+  "records": [
+    {
+      "code": "GG480",
+      "status": "inactive",
+      "academicYear": null,
+      "reason": "Not scheduled",
+      "reviewedOn": "2026-12-22"
+    }
+  ]
+}
